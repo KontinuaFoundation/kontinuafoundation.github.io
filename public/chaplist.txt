@@ -1,238 +1,266 @@
 01	?
 	Introduction to the Kontinua Sequence
-	Matter and Energy
-	Conservation of Mass and Energy
-	Mass, Weight, and Gravity
-	Introductory Motion Concepts
-	Force, Mass, and Acceleration
+	Mass and Weight
+	Kinematics
+	Forces and Motion
 	Friction
 	Units and Conversions
 	The Greek Alphabet
 02	?
-	Atomic and Molecular Mass
-	Chemical Reactions
+	Atoms and Matter
+	Atomic Mass and Chemical Reactions
 	Buoyancy
-	Heat
 	Work and Energy
+	Work, Kinetic Energy, and Power
 	Simple Machines
 03	?
-	Basic Statistics
-	Basic Statistics in Spreadsheets
 	Introduction to Python
+	Basic Statistics and Spreadsheets
+	Introduction to Data Visualization
 	Sets and Logic
 	Proofs
 	Introduction to Electricity
 	DC Circuit Analysis
 04	?
-	Fertilizer
-	Concrete
-	Metals
-	Advanced Python Syntax and Libraries
-	Angles
-	Introduction to Triangles
-	Pythagorean Theorem
+	Concrete, Metals, and Fertilizer
+	Advanced Python Syntax
+	Making Plots with matplotlib
+	Sorting and Big-O Notation
+	Testing and Debugging
+	Version Control with Git
 05	?
+	Triangles, Angles, and Parallels
 	Congruence
-	Parallel and Perpendicular
 	Circles
 	Functions and Their Graphs
-	Transforming Functions
+	Inverses and Transformations
+	Solving Quadratics
+	Number Theory and Cryptography
 06	?
+	Right-Triangle Trigonometry
 	Trigonometric Functions
 	Trigonometric Identities
-	Volumes of Common Solids
+	Volumes
 	Conic Sections
 	Vectors
 07	?
-	Falling Bodies
-	Kinematics
+	Inclined Planes
 	Projectile Motion
-	Free Body Diagrams
-	Inclined planes
 	Momentum
-08	?
-	Boats
-	Sailboats
+	Boats and Sailing
+	Fluids in Motion: Bernoulli's Principle
 	Airplanes
+	Drones, Helicopters, and Rockets
+08	?
 	Data Tables and pandas
-	Rotorcraft
-09	?
 	Atmospheric Pressure
-	Solving Quadratics
 	Complex Numbers
 	Introduction to Sequences
-10	?
-	Exponents
-	Compound Interest
-	Logarithms
-	Exponential Decay
+	Exponentials and Logarithms
+09	?
 	Inverse Trigonometric Functions
-	Laws, Paradoxes, Thought Experiments, and the Illusions
-11	?
-	Introduction to Data Visualization
+	Laws, Paradoxes, Thought Experiments, and Illusions
+	Monte Carlo Simulation
 	Numerical Methods of Describing Data
+	Shape, Position, and Outliers
 	Introduction to Graphs
-	The Dot Product
+10	?
 	Manufacturing
 	Introduction to Waves
 	Sound
-	Applying Numerical Methods to Bivariate Data
+	Scatter Plots and Correlation
+	The Regression Line
 	Data Analysis with jamovi
-12	?
+	Transforming Nonlinear Data with Logarithms
+11	?
 	Charge
+	Electric Potential
+	Magnetism and Forces on Charges
 	Alternating Current
 	Electromagnetic Induction
-	Electric Motor
+	Electric Motors and Generators
 	Drag
-13	?
+12	?
 	Electromagnetic Waves
-	Reflection and Photons
-	Refraction
-	Lenses
-14	?
+	Interference, Diffraction, and the Doppler Effect
+	Optics
+	Photons
+	Special Relativity
+	Nuclear Physics and Radioactivity
+13	?
 	Cognitive Biases 1
-	Longitude and Latitude
 	Sampling Data
 	Data tables in SQL
 	Advanced SQL and Database Management
 	Diodes, Rectifiers, and Photovoltaics
-15	?
 	How Cameras Work
 	How Eyes Work
+14	?
 	Images in Python
-	Representing Natural Numbers
-	Floating Point Arithmetic
-16	?
-	Introduction to Polynomials
+	Polynomials I: Basics and Operations
 	Python Lists
-	Adding and Subtracting Polynomials
-	Multiplying Polynomials
-	Multiplying Polynomials in Python
-	Differentiating Polynomials
 	Python Classes
-	Common Polynomial Products
-	Factoring Polynomials
-	Practice with Polynomials
-17	?
-	Graphing Polynomials
-	Interpolating with Polynomials
+	Polynomials II: Factoring
 	Rational Functions
-	Partial Fractions
-	Limits
+	Polynomials III: Graphing and Interpolation
+15	?
+	Limits and Continuity
+	Limit Laws, the Squeeze Theorem, and the Intermediate Value Theorem
 	Parametric Functions
-	Vector-valued Functions
-	Circular Motion
-	Oscillations
-18	?
+	Uniform Circular Motion and Centripetal Force
+	Circular Motion in Action
+	Torque and Equilibrium
+	Moment of Inertia and Angular Momentum
+16	?
+	Springs and Simple Harmonic Motion
+	Pendulums and Alternating Current
 	Orbits
-	Circular Motion, continued
-	Rocketry
 	Simulation with Vectors
 	Tides and Eclipses
 	Polar Coordinates
-19	?
-	Differentiation
-	Derivatives
+	The Definition of the Derivative
+17	?
+	Differentiating Polynomials
 	Rules for Finding Derivatives
+	Applications of Derivatives
 	First and Second Derivatives and the Shape of a Function
+	Vector-valued Functions
 	Experimental Design
-20	?
+	Experimental Designs
+18	?
 	Optimization
 	Implicit Differentiation
 	Related Rates
-	Multivariate Functions and Partial Derivatives
-	Partial Derivatives and Gradients
-21	?
+	Multivariate Functions
+	Partial Derivatives
+	Gradients
+	Optimization with Gradients
+19	?
+	Lagrange Multipliers
 	Introduction to Linear Algebra
 	Vectors and Matrices
 	Linear Combinations of Vectors
-	Systems of Equations as Matrices
-	Applications of Matrices in System Form
+	Matrices and Systems
 	Linear Independence and Dependence
 	Subspaces
-22	?
-	Span
+20	?
+	Lines and Planes in Three Dimensions
 	Determinants and Inverse Matrices
-	Cross Product
 	Matrices as Transformations
 	Eigenvectors and Eigenvalues
 	Projections
-23	?
 	The Gram-Schmidt Process
 	Singular Value Decomposition
+21	?
 	Tackling Difficult Problems: Positive Semidefinite Matrices
+	Data Representation
+	Floating Point and Data Compression
 	Introduction to C
 	Linked Lists and C++ transition
 	Bitmaps
-24	?
-	Stacks
-	Queues
-	Priority Queues
+	Stacks and Queues
+22	?
 	Hash Tables
+	Recursion
 	Trees
 	Tree Traversal
 	Finding Shortest Paths
+	Priority Queues
+	Dynamic Programming
+23	?
 	Other Graph Algorithms and Proofs
-25	?
-	Making Web Requests with HTTP
-	Using and Creating APIs
-	Data Compression and Decompression
-	Dealing with JSON and XML
-26	?
+	How the Internet Works
 	HTML
-	Introduction to Text
-27	?
-	Alphabets and Accents
-	Making Plots with matplotlib
-	Geocoding and Reverse Geocoding
-28	?
-	Making a Map
-	Introduction to Discrete Probability
-	Beginning Combinatorics
-	Permutations and Sorting
-	Statistical Inferences for Proportions
-	Statistical Inferences for Means
-	Statistical Inferences for Slopes
-	Statistical Tables
-29	?
+	Web APIs
+	Building a Web API
+	CSS and JavaScript
+	Digital Logic: From Transistors to Adders
+24	?
+	Maps and Location Data
+	Discrete Probability and Random Variables
+	Counting
+	Binomial and Geometric Distributions
+	Poisson and Exponential Distributions
 	Conditional Probability
+25	?
 	Bayes' Theorem
 	Introduction to Markov Chains
 	Antiderivatives
-	Riemann Sums
-	Stemming and Lemmatization
-30	?
+	Riemann Sums and Sigma Notation
+	Riemann Sums in Code and Practice
+26	?
 	Definite Integrals
 	The Fundamental Theorem of Calculus
 	Arc Lengths
-	Continuous Probability Distributions
-31	?
-	The Physics of Gases
-	Kinetic Energy and Temperature of a Gas
-	Phases of Matter
+	Continuous Distributions
+	The Normal Distribution
+	Sampling Distributions and the Central Limit Theorem
+	Simulation-Based Inference
+27	?
+	Statistical Inferences for Proportions
+	Statistical Inferences for Means
+	Inference for Two Means
+	Inference for Two Proportions
+	Regression Basics for the Slope
+	Statistical Inferences for Slopes
+	Evaluating the Fit of a Linear Regression Model
+	Statistical Inferences: Chi-Square Distribution
+28	?
+	Temperature and the Gas Laws
+	Heat and Phases of Matter
 	The Piston Engine
-32	?
+	Entropy and the Second Law of Thermodynamics
 	u-Substitution
+	Methods of Integration
+	Integration by Parts
+29	?
 	Calculus with Polar Coordinates
 	Differential Equations
 	Slope Fields
-33	?
+	Numerical Root Finding
 	Euler's Method
 	Sequences in Calculus
+30	?
 	Series
 	Convergence Tests for Series
-34	?
+	Ratio, Root, and Strategy Tests
 	Power Series
+	Taylor and Maclaurin Series
+	Euler's Formula and the Complex Exponential
+31	?
+	Fourier Series and Signals
 	Population Proportion Statistics
-	The Normal Distribution
 	Change of Variables
-	Volumes with Integrals
-35	?
 	Double Integrals over Rectangular Regions
 	Double Integrals Over Non-Rectangular Regions
-	Applications of Double Integrals
+32	?
+	Double Integrals in Other Coordinate Systems
+	Mass, Charge, and Center of Mass
+	Moments, Surface Area, and Average Value
 	Multivariate Distributions
-36	?
-	The Multivariate Normal Distribution
 	Numerical Double Integration
+	Triple Integrals
+33	?
+	Classification and Regression
+	The Training, Validation, and Testing Process
+	Preparing Data for Models
+	Least Squares
+	Linear Regression and Gradient Descent
+34	?
+	Logistic Regression
+	Evaluating Classification Systems
+	The k-Nearest Neighbor Classifier
+	Stemming and Lemmatization
 	Bayesian Classifiers
+	Bayesian Networks
+35	?
+	Decision Trees for Classification
+	Bagging and Random Forests
+	Boosting
+	Generalized Linear Models
+	Clustering with k-Means
+36	?
+	Neural Networks for Regression
+	Neural Networks for Classification
+	Deep Learning
+	Statistical Tables

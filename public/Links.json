@@ -7,86 +7,6 @@
     "title": "The Kontinua Foundation Director's Cut",
     "date": "2026-12-28T05:21"
   },
-  "https://simple.wikipedia.org/wiki/Chemical_reaction": {
-    "title": "Chemical reaction - Simple English Wikipedia, the free encyclopedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://manoa.hawaii.edu/exploringourfluidearth/chemical/chemistry-and-seawater/atoms-molecules-and-compounds": {
-    "title": "Atoms, Molecules, and Compounds | manoa.hawaii.edu/ExploringOurFluidEarth",
-    "date": "2026-07-27T07:42"
-  },
-  "https://youtu.be/DkAXO--BYEw": {
-    "title": "Difference between an Atom, a Molecule and a Compound",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Gravity": {
-    "title": "Gravity - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/7gf6YpdvtE0": {
-    "title": "Newtonian Gravity: Crash Course Physics #8",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Periodic_table": {
-    "title": "Periodic table - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/wXRHz5ZEIK0?si=Ys-Nk_7D0qVLzvP6": {
-    "title": "The Periodic Table Explained",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Lewis_structure": {
-    "title": "Lewis structure - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Sk7W2VgbhOg?si=lvbzcxOK9uWu3e_5": {
-    "title": "Lewis Dot Structures",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Conservation_law": {
-    "title": "Conservation law - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/2S6e11NBwiw?si=1vfDL_b3A8BOh35k": {
-    "title": "The law of conservation of mass - Todd Ramsey",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence": {
-    "title": "Mass\u2013energy equivalence - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/OTK9JrKC6EY?si=Z-prgT1I2DI9exkm": {
-    "title": "Conservation of Energy: Free Fall, Springs, and Pendulums",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Chemical_compound": {
-    "title": "Chemical compound - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://tpt.pbslearningmedia.org/resource/compounds-science-trek/compounds-science-trek/": {
-    "title": "Compounds: Compound Basics | Science Trek | Grades 6-8 Science Teaching and Lesson Resources",
-    "date": "2026-12-28T05:21"
-  },
-  "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction": {
-    "title": "6.2 Friction - University Physics Volume 1 | OpenStax",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Friction": {
-    "title": "Friction - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/System#Engineering_and_physics": {
-    "title": "System - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/TFP6SvWPOQc?si=7IBhmxd55CUNG_d5": {
-    "title": "Open System, Closed System and Isolated System - Thermodynamics & Physics",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/zmdxMlb88Fs?si=ZtzG3rhv-3iPtZUc": {
-    "title": "How to Balance Chemical Equations in 5 Easy Steps: Balancing Equations Tutorial",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/Mass": {
     "title": "Mass - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -111,14 +31,6 @@
     "title": "Physics - What Is The Difference Between Mass and Weight?",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation": {
-    "title": "Newton's law of universal gravitation - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/PIpnGilqefE": {
-    "title": "Newton's law of gravitation | Physics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/Center_of_mass": {
     "title": "Center of mass - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -137,6 +49,22 @@
   },
   "https://youtu.be/2uszSnvzBEU": {
     "title": "Center of Mass Physics Problems - Basic Introduction",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation": {
+    "title": "Newton's law of universal gravitation - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/PIpnGilqefE": {
+    "title": "Newton's law of gravitation | Physics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/7gf6YpdvtE0": {
+    "title": "Newtonian Gravity: Crash Course Physics #8",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Gravity": {
+    "title": "Gravity - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Position_(geometry)": {
@@ -167,12 +95,84 @@
     "title": "Motion Diagram",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Force": {
-    "title": "Force - Wikipedia",
+  "https://en.wikipedia.org/wiki/Kinematics": {
+    "title": "Kinematics - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/JGO_zDWmkvk": {
-    "title": "Newton's 3 Laws, with a bicycle - Joshua Manley",
+  "https://youtu.be/hpWuZh6oTew?si=OW3TrqNC7mIOHKQD": {
+    "title": "Kinematics Part 1: Horizontal Motion",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/24x235Nputs?si=TL220ntmj4lll5g0": {
+    "title": "The Kinematic Equations (Physics)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/dHjWVlfNraM?si=7EkrVq8UMTuATUnp": {
+    "title": "Kinematics In One Dimension - Physics",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/RDRDoBqYT7s?si=snIoLElsVNo9EHLq": {
+    "title": "Equations of Motion",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/ZT1pwB8FFsg?si=qikd2wEz_UHuBhgT": {
+    "title": "How to Remember/Derive the Kinematics Equations",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Sy_7PkoTCtA?si=Q6pwMe40F3n30Qyp": {
+    "title": "Motion problems with integrals: displacement vs. distance | AP Calculus AB | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Gravitational_acceleration": {
+    "title": "Gravitational acceleration - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/BVgemK1Y2wA?si=J-bSghhuPjlMuup5": {
+    "title": "Free Fall Physics Problems - Acceleration Due To Gravity",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Kinematics#Kinematics_of_a_particle_trajectory_in_a_non-rotating_frame_of_reference": {
+    "title": "Kinematics - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/nUb7xfkc0Ac?si=quWkxyzlo1ek27cD": {
+    "title": "Velocity Time Graphs, Acceleration & Position Time Graphs - Physics",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Velocity#Instantaneous_velocity": {
+    "title": "Velocity - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/ybgEUwM3Lmc?si=-SbLWCSNkh_RcjBn": {
+    "title": "Motion Graphs: Transforming Position to Velocity to Acceleration vs Time",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/1eRimU5befo?si=JOD1W5HpNjJvkK6A": {
+    "title": "Projectile Motion: 3 methods to answer ALL questions!",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/sTp4cI9VyCU?si=uUGol4_s_aZqwMdG": {
+    "title": "Total final velocity for projectile | Two-dimensional motion | Physics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Acceleration#Instantaneous_acceleration": {
+    "title": "Acceleration - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://ngpd.nikon.com/en/glossary/air-resistance.html": {
+    "title": "Air Resistance\uff5cGlossary\uff5cDigital Manufacturing, Nikon Corporation",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=S3E88rXqO1g": {
+    "title": "Introduction to air resistance",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Free_fall": {
+    "title": "Free fall - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/BVgemK1Y2wA?si=0fZwXIbum4B4IHCV": {
+    "title": "Free Fall Physics Problems - Acceleration Due To Gravity",
     "date": "2026-12-28T05:21"
   },
   "https://www.khanacademy.org/science/mechanics-essentials/xafb2c8d81b6e70e3:how-to-analyze-car-crashes-using-skid-mark-analysis/xafb2c8d81b6e70e3:how-to-find-the-acceleration-from-a-speedometer/v/acceleration#:~:text=Acceleration%20(a)%20is%20the%20change,includes%20both%20magnitude%20and%20direction.": {
@@ -185,6 +185,14 @@
   },
   "https://youtu.be/FtcblX04CcA?si=90oUwhFpSMjEQUkh": {
     "title": "How to Solve for Acceleration (Easy)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Force": {
+    "title": "Force - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/JGO_zDWmkvk": {
+    "title": "Newton's 3 Laws, with a bicycle - Joshua Manley",
     "date": "2026-12-28T05:21"
   },
   "https://www.youtube.com/watch?v=ou9YMWlJgkE": {
@@ -227,6 +235,54 @@
     "title": "Newton's Third Law of Motion - Action and Reaction Forces",
     "date": "2026-12-28T05:21"
   },
+  "https://www.physicsclassroom.com/class/newtlaws/Lesson-2/Drawing-Free-Body-Diagrams": {
+    "title": "Physics Tutorial - Newton's Laws - Forces and Its Representation - Drawing Free-Body Diagrams",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Free_body_diagram": {
+    "title": "Free body diagram - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://stickmanphysics.com/stickman-physics-home/forces/incline-planes/": {
+    "title": "Incline Planes: Forces on Angled Surfaces - StickMan Physics",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=KYz6HH9wZ8g": {
+    "title": "Breaking down forces for free body diagrams | Physics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/52R61aSWHg0?si=T19wOM9dhG9s7k8Y": {
+    "title": "Free Body Diagrams - Tension, Friction, Inclined Planes, & Net Force",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/29YPIvj1zjc?si=SBH8Ugevbsyk5PGZ": {
+    "title": "Introduction to Free Body Diagrams",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/nDis6HbXxjg?si=epOxfWRX3bS-oino": {
+    "title": "Free-Body Diagrams",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/MaabUHLIIXA?si=yhq0Y8DxbEUvYRX0": {
+    "title": "Types of forces and free body diagrams | Physics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/tL8akcL5eM0?si=zDqCEsGryzhftWdt": {
+    "title": "Free body diagrams",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/KYz6HH9wZ8g?si=h3jFWiBqZmWnhZP2": {
+    "title": "Breaking down forces for free body diagrams | Physics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/F5oqJ5t-pa4?si=tlDE5gkVJ5mTl3bI": {
+    "title": "Tension Force Physics Problems",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/pA9Uc_rJNiA?si=LeLn3OhVCdHVPnq6": {
+    "title": "5 Steps to Help Solve any Free Body Diagram Problem",
+    "date": "2026-12-28T05:21"
+  },
   "https://www.khanacademy.org/science/mechanics-essentials/xafb2c8d81b6e70e3:could-a-coin-dropped-from-a-tall-building-kill-you/xafb2c8d81b6e70e3:why-do-you-feel-heavier-in-a-lift-when-it-starts-moving-up/a/what-is-normal-force": {
     "title": "Client Challenge",
     "date": "2026-12-28T05:21"
@@ -241,6 +297,10 @@
   },
   "https://youtu.be/Ui0YZv58DPc?si=bmOs3ymVMyPg_C_6": {
     "title": "Normal force || Visual Explanation || Types of forces || PART 3 ||  Physics ||",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Friction": {
+    "title": "Friction - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://youtu.be/RIBeeW1DSZg?si=YVOuAtBaIFpmcAuy": {
@@ -317,6 +377,54 @@
   },
   "https://youtu.be/_AWZZP3J5Nw?si=SpUnIR0d83cHEUDQ": {
     "title": "Greek Alphabet Symbols List - College Math, Chemistry, & Physics",
+    "date": "2026-12-28T05:21"
+  },
+  "https://simple.wikipedia.org/wiki/Chemical_reaction": {
+    "title": "Chemical reaction - Simple English Wikipedia, the free encyclopedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://manoa.hawaii.edu/exploringourfluidearth/chemical/chemistry-and-seawater/atoms-molecules-and-compounds": {
+    "title": "Atoms, Molecules, and Compounds | manoa.hawaii.edu/ExploringOurFluidEarth",
+    "date": "2026-12-28T06:42"
+  },
+  "https://youtu.be/DkAXO--BYEw": {
+    "title": "Difference between an Atom, a Molecule and a Compound",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Periodic_table": {
+    "title": "Periodic table - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/wXRHz5ZEIK0?si=Ys-Nk_7D0qVLzvP6": {
+    "title": "The Periodic Table Explained",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Lewis_structure": {
+    "title": "Lewis structure - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Sk7W2VgbhOg?si=lvbzcxOK9uWu3e_5": {
+    "title": "Lewis Dot Structures",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Conservation_law": {
+    "title": "Conservation law - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/2S6e11NBwiw?si=1vfDL_b3A8BOh35k": {
+    "title": "The law of conservation of mass - Todd Ramsey",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Chemical_compound": {
+    "title": "Chemical compound - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://tpt.pbslearningmedia.org/resource/compounds-science-trek/compounds-science-trek/": {
+    "title": "Compounds: Compound Basics | Science Trek | Grades 6-8 Science Teaching and Lesson Resources",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/zmdxMlb88Fs?si=ZtzG3rhv-3iPtZUc": {
+    "title": "How to Balance Chemical Equations in 5 Easy Steps: Balancing Equations Tutorial",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Atomic_mass": {
@@ -407,30 +515,6 @@
     "title": "Archimedes Principle, Buoyant Force, Basic Introduction - Buoyancy & Density - Fluid Statics",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/bRZwzy0xvhM?si=3x5mCkkTCmxbnOwZ": {
-    "title": "Heat Transfer - Conduction, Convection, and Radiation",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Thermal_equilibrium": {
-    "title": "Thermal equilibrium - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://cstephenmurray.com/Acrobatfiles/aphysics/NotesAndExamples/HeatAndThermo/ThermalEquilibriumProblems.pdf": {
-    "title": "ThermalEquilibriumProblems.pdf",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/FSfgxwYJsF4?si=XInkSthIYeYVmtOi": {
-    "title": "thermal equilibrium Example Problem",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Heat_capacity": {
-    "title": "Heat capacity - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/IoHXMaiwT80?si=d9JaFMs3N0fDh153": {
-    "title": "What Is The Difference Between Specific Heat Capacity, Heat Capacity, and Molar Heat Capacity",
-    "date": "2026-12-28T05:21"
-  },
   "https://simple.wikipedia.org/wiki/Energy": {
     "title": "Energy - Simple English Wikipedia, the free encyclopedia",
     "date": "2026-12-28T05:21"
@@ -499,16 +583,12 @@
     "title": "Energy 101: Electricity Generation",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Kinetic_energy": {
-    "title": "Kinetic energy - Wikipedia",
+  "https://en.wikipedia.org/wiki/Potential_energy": {
+    "title": "Potential energy - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://youtu.be/DyaVgHGssos?si=TYkpX3tiNwOlfvjt": {
     "title": "Kinetic Energy and Potential Energy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Potential_energy": {
-    "title": "Potential energy - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Conservation_of_energy": {
@@ -517,6 +597,30 @@
   },
   "https://youtu.be/OTK9JrKC6EY?si=sTTkp2cJpqyz0div": {
     "title": "Conservation of Energy: Free Fall, Springs, and Pendulums",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence": {
+    "title": "Mass\u2013energy equivalence - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/OTK9JrKC6EY?si=Z-prgT1I2DI9exkm": {
+    "title": "Conservation of Energy: Free Fall, Springs, and Pendulums",
+    "date": "2026-12-28T05:21"
+  },
+  "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction": {
+    "title": "6.2 Friction - University Physics Volume 1 | OpenStax",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/System#Engineering_and_physics": {
+    "title": "System - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/TFP6SvWPOQc?si=7IBhmxd55CUNG_d5": {
+    "title": "Open System, Closed System and Isolated System - Thermodynamics & Physics",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Kinetic_energy": {
+    "title": "Kinetic energy - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Efficiency#In_physics": {
@@ -575,9 +679,9 @@
     "title": "Geometry of involute gears | What is an involute | module | pitch circle | simply explained",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=gt_Ofn95ML0 ": {
+  "https://www.youtube.com/watch?v=gt_Ofn95ML0": {
     "title": "Spur Gear Design 2  - Involute of the circle",
-    "date": "2026-07-27T07:42"
+    "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Hydraulics": {
     "title": "Hydraulics - Wikipedia",
@@ -613,6 +717,70 @@
   },
   "https://www.youtube.com/watch?v=E8EWTOdOvKg": {
     "title": "Simple machines: Pulleys",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.w3schools.com/python/default.asp": {
+    "title": "Python Tutorial",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.w3schools.com/python/python_intro.asp": {
+    "title": "Introduction to Python",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.w3schools.com/python/python_syntax.asp": {
+    "title": "Python Syntax",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.w3schools.com/python/python_reference.asp": {
+    "title": "Python Reference",
+    "date": "2026-12-28T05:21"
+  },
+  "https://codehs.com/textbook/intropython_textbook/": {
+    "title": "Textbook: Intro to Python Textbook | CodeHS",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/fWjsdhR3z3c": {
+    "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Gx5qb1uHss4": {
+    "title": "10 Important Python Concepts In 20 Minutes",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/YKSpANU8jPE": {
+    "title": "How to Install Python - The Right Way",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/I72uD8ED73U": {
+    "title": "5 Good Python Habits",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/kqtD5dpn9C8": {
+    "title": "Python for Beginners - Learn Coding with Python in 1 Hour",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Ro_MScTDfU4": {
+    "title": "Learn Python in Only 30 Minutes (Beginner Tutorial)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/x7X9w_GIm1s?si=sDkTG2-hZhoxLo47": {
+    "title": "Python in 100 Seconds",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Gx5qb1uHss4?si=YTT8pzB4-y1OTfhP": {
+    "title": "10 Important Python Concepts In 20 Minutes",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/gOMW_n2-2Mw": {
+    "title": "Python lists, sets, and tuples explained \ud83c\udf4d",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=PNSIWjWAA7o": {
+    "title": "All Python Syntax in 25 Minutes \u2013 Tutorial",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/K5KVEU3aaeQ": {
+    "title": "Python Full Course for Beginners",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Sampling_(statistics)": {
@@ -727,68 +895,116 @@
     "title": "What is a spreadsheet? 60-second ELI5",
     "date": "2026-12-28T05:21"
   },
-  "https://www.w3schools.com/python/default.asp": {
-    "title": "Python Tutorial",
+  "https://en.wikipedia.org/wiki/Infographic#Data_visualization": {
+    "title": "Infographic - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://www.w3schools.com/python/python_intro.asp": {
-    "title": "Introduction to Python",
+  "https://www.youtube.com/watch?v=EqeVXI4WNHM": {
+    "title": "Identifying individuals, variables and categorical variables in a data set | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://www.w3schools.com/python/python_syntax.asp": {
-    "title": "Python Syntax",
+  "https://www.youtube.com/watch?v=PUvUQMQ7xQk": {
+    "title": "Density Curves | Modeling data distributions | AP Statistics | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://www.w3schools.com/python/python_reference.asp": {
-    "title": "Python Reference",
+  "https://en.wikipedia.org/wiki/Bar_chart": {
+    "title": "Bar chart - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://codehs.com/textbook/intropython_textbook/": {
-    "title": "Textbook: Intro to Python Textbook | CodeHS",
+  "https://www.youtube.com/watch?v=kiQ6MUQZHSs": {
+    "title": "Reading bar graphs | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/fWjsdhR3z3c": {
-    "title": "Learn Python in Less than 10 Minutes for Beginners (Fast & Easy)",
+  "https://www.youtube.com/watch?v=woUQ9LLaees": {
+    "title": "Creating a bar chart | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/Gx5qb1uHss4": {
-    "title": "10 Important Python Concepts In 20 Minutes",
+  "https://www.youtube.com/watch?v=uftnBXB98l8": {
+    "title": "Interpreting bar graphs (colors) | Math | 3rd grade | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/YKSpANU8jPE": {
-    "title": "How to Install Python - The Right Way",
+  "https://en.wikipedia.org/wiki/Line_chart": {
+    "title": "Line chart - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/I72uD8ED73U": {
-    "title": "5 Good Python Habits",
+  "https://www.youtube.com/watch?v=36v2EXZRzUE": {
+    "title": "Reading line graphs | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/kqtD5dpn9C8": {
-    "title": "Python for Beginners - Learn Coding with Python in 1 Hour",
+  "https://en.wikipedia.org/wiki/Pie_chart": {
+    "title": "Pie chart - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/Ro_MScTDfU4": {
-    "title": "Learn Python in Only 30 Minutes (Beginner Tutorial)",
+  "https://www.youtube.com/watch?v=4JqH55rLGKY": {
+    "title": "Reading pie graphs (circle graphs) | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/x7X9w_GIm1s?si=sDkTG2-hZhoxLo47": {
-    "title": "Python in 100 Seconds",
+  "https://en.wikipedia.org/wiki/Dot_plot_(statistics)": {
+    "title": "Dot plot (statistics) - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/Gx5qb1uHss4?si=YTT8pzB4-y1OTfhP": {
-    "title": "10 Important Python Concepts In 20 Minutes",
+  "https://www.youtube.com/watch?v=Pv1_xIg54C8": {
+    "title": "Examining Dotplots [AP Statistics]",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/gOMW_n2-2Mw": {
-    "title": "Python lists, sets, and tuples explained \ud83c\udf4d",
+  "https://www.youtube.com/watch?v=sU9jifDdeBo": {
+    "title": "Dotplots, Comparative Dotplots, SOCS - AP Statistics - Avon High School",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=PNSIWjWAA7o": {
-    "title": "All Python Syntax in 25 Minutes \u2013 Tutorial",
+  "https://www.youtube.com/watch?v=4L92rn_Z7D4": {
+    "title": "How to Make a Dotplot | Statistics Exercises",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/K5KVEU3aaeQ": {
-    "title": "Python Full Course for Beginners",
+  "https://en.wikipedia.org/wiki/Stem-and-leaf_display": {
+    "title": "Stem-and-leaf display - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=HR1x578yYIc": {
+    "title": "Examining Stem and Leaf Plots [AP Statistics]",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=c0-B53OtO_8": {
+    "title": "Create a Stem-and-Leaf Plot - AP Stats",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=OXE2VWfx-V0": {
+    "title": "AP Statistics: Chapter 1, Video #5 - Dotplots & Stemplots",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=gSEYtAjuZ-Y": {
+    "title": "How to create a histogram | Data and statistics | 6th grade | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=c02vjunQsJM": {
+    "title": "How to interpret a histogram | Data and statistics | 6th grade | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=Y53_8WRrPzg": {
+    "title": "Classifying shapes of distributions | AP Statistics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Ogive_(statistics)": {
+    "title": "Ogive (statistics) - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=2-vNVL-HJxM": {
+    "title": "Cumulative Relative Frequency Graphs (Ogives) [AP Statistics]",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=TwGYLQ-DNdc": {
+    "title": "Analyzing a cumulative relative frequency graph | AP Statistics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=IvmBCDY35Uw": {
+    "title": "How to Create an Ogive (Cumulative Frequency Curve)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Scatter_plot": {
+    "title": "Scatter plot - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=sHbX58y5D4U": {
+    "title": "Constructing a scatter plot | Regression | Probability and Statistics | Khan Academy",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Logic": {
@@ -1029,7 +1245,7 @@
   },
   "https://www.youtube.com/watch_videos?video_ids=_6OJMBj2_Ek%2CcAAJUHwh9F4%2CHQKy1KJpSVc%2CmrJP82ZZiag%2CGDzBE6vz5r0%2Co0fG_lnVhHw%2C1_hFKRDDP_o%2C3ZTGwcHQfLY%2CPu97IiO_yDI%2CT-xMCFOwllE%2CfrbLIoqDIO8%2CdCXu8Ju_fdY%2C7j1lMs7fcIQ%2CwTPnV7YfaGQ%2C7fPZMA6KBRU%2CJc16Ob-yoDs%2CDQaPOIQLEUo&type=0&title=Manufacturing+Series+%E2%80%A2+Top+episodes+for+you": {
     "title": " - YouTube",
-    "date": "2026-12-28T05:21"
+    "date": "2026-12-28T06:42"
   },
   "https://youtu.be/5mXS-MTjSiw?si=GuvcSmQjzTUd1wYI": {
     "title": "The Haber-Bosch Process: Industrial Ammonia Synthesis",
@@ -1045,7 +1261,7 @@
   },
   "https://youtu.be/8Qi00nO3thA?si=wB3cqXKZTvPoEtkl": {
     "title": " - YouTube",
-    "date": "2026-12-28T05:21"
+    "date": "2026-12-28T06:42"
   },
   "https://youtu.be/L4OLBNXMdHk?si=pnoBCpgd8v-wtQxM": {
     "title": "MinuteCement - Introduction to cement chemistry",
@@ -1121,6 +1337,33 @@
   },
   "https://www.youtube.com/watch?v=fDKIpRe8GW4": {
     "title": "Binary search in 4 minutes",
+    "date": "2026-12-28T05:21"
+  },
+  "https://users.csc.calpoly.edu/~junrui/3300/notes/20/index.html": {
+    "title": "https://users.csc.calpoly.edu/~junrui/3300/notes/20/index.html"
+  },
+  "https://matplotlib.org/": {
+    "title": "Matplotlib \u2014 Visualization with Python",
+    "date": "2026-12-28T05:21"
+  },
+  "https://pypi.org/project/matplotlib/": {
+    "title": "matplotlib \u00b7 PyPI",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Matplotlib": {
+    "title": "Matplotlib - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.geeksforgeeks.org/data-visualization/python-data-visualization-tutorial/": {
+    "title": "Python - Data visualization Tutorial - GeeksforGeeks",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/3Xc3CA655Y4": {
+    "title": "Matplotlib Crash Course",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/UO98lJQ3QGI": {
+    "title": "Matplotlib Tutorial (Part 1): Creating and Customizing Our First Plots",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Angle": {
@@ -1247,6 +1490,26 @@
     "title": "Distance Formula",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)": {
+    "title": "Vector (mathematics and physics) - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/_YkIivLaVJs?si=v0yNGlukCS93OVwT": {
+    "title": "Introduction to Vectors",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Parallel_(geometry)": {
+    "title": "Parallel (geometry) - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/e4o7X6LyX-I?si=jD9VsF91zrrblro4": {
+    "title": "Parallel and Perpendicular Lines, Transversals, Alternate Interior Angles, Alternate Exterior Angles",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Perpendicular": {
+    "title": "Perpendicular - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Congruence_(geometry)#:~:text=In%20geometry%2C%20two%20figures%20or,mirror%20image%20of%20the%20other.": {
     "title": "Congruence (geometry) - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -1285,26 +1548,6 @@
   },
   "https://youtu.be/GqHWdTLL8Qw?si=4ErLnOgJ2oyeiXGD": {
     "title": "Translations Reflections and Rotations - Geometric Transformations!",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Vector_(mathematics_and_physics)": {
-    "title": "Vector (mathematics and physics) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/_YkIivLaVJs?si=v0yNGlukCS93OVwT": {
-    "title": "Introduction to Vectors",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Parallel_(geometry)": {
-    "title": "Parallel (geometry) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/e4o7X6LyX-I?si=jD9VsF91zrrblro4": {
-    "title": "Parallel and Perpendicular Lines, Transversals, Alternate Interior Angles, Alternate Exterior Angles",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Perpendicular": {
-    "title": "Perpendicular - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Circumference": {
@@ -1483,6 +1726,90 @@
     "title": "Transformations of Functions | Precalculus",
     "date": "2026-12-28T05:21"
   },
+  "https://www.khanacademy.org/test-prep/v2-sat-math/x0fcc98a58ba3bea7:advanced-math-easier/x0fcc98a58ba3bea7:solving-quadratic-equations-easier/a/v2-sat-lesson-solving-quadratic-equations": {
+    "title": "Client Challenge",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Quadratic_equation": {
+    "title": "Quadratic equation - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/RweAgQwLdMs": {
+    "title": "Example: Solving simple quadratic | Quadratic equations | Algebra I | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/qeByhTF8WEw?si=vn9Ux6NUjTXHLb2Y": {
+    "title": "How To Solve Quadratic Equations By Factoring - Quick & Simple! | Algebra Online Course",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/aUKaxKwOUvU?si=Xh1sCuXoT56n9XlE": {
+    "title": "Quadratic Equations | Solve by factoring | Free Math Videos",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/IlNAJl36-10?si=On1jsIMUHFcQcW4Z": {
+    "title": "How To Solve Quadratic Equations Using The Quadratic Formula",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=05MdLfhmbyU": {
+    "title": "Quadratic Word Problems (practice problems)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Quadratic_formula": {
+    "title": "Quadratic formula - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/D6NYI41jnes?si=EJ4omga5PGI6cPNf": {
+    "title": "Factoring vs  Completing the Square vs Quadratic Formula",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/i7idZfS8t8w?si=FBsGwexo8VetKgqz": {
+    "title": "How to use the quadratic formula | Polynomial and rational functions | Algebra II | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/ApzMwQ2yfUE?si=sr6qIUK0LAioIoY_": {
+    "title": "How To Prove The Quadratic Formula By Completing The Square",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=VOXYMRcWbF8": {
+    "title": "The Quadratic Formula Song - With Harmony",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Quadratic_equation#Factoring_by_inspection": {
+    "title": "Quadratic equation - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/aUKaxKwOUvU?si=QYVEBRZsUa-rYPan": {
+    "title": "Quadratic Equations | Solve by factoring | Free Math Videos",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/GuwofNeT9ok?si=L6t2IoFNZMqwue7J": {
+    "title": "Solving Quadratics by Factoring",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/1WpUUS3t_aI?si=ElCCTCctCa7QBeLf": {
+    "title": "How to Factor",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Number_theory": {
+    "title": "Number theory - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/RSA_(cryptosystem)": {
+    "title": "RSA cryptosystem - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Trigonometry": {
+    "title": "Trigonometry - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Law_of_sines": {
+    "title": "Law of sines - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Law_of_cosines": {
+    "title": "Law of cosines - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Sine_and_cosine#Unit_circle_definition": {
     "title": "Sine and cosine - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -1497,7 +1824,7 @@
   },
   "https://www.youtube.com/live/yBw67Fb31Cs?si=zhE0I6tF8O-3_Hhy&t=909": {
     "title": " - YouTube",
-    "date": "2026-12-28T05:21"
+    "date": "2026-12-28T06:42"
   },
   "https://en.wikipedia.org/wiki/Differentiation_rules#Derivatives_of_trigonometric_functions": {
     "title": "Differentiation rules - Wikipedia",
@@ -1647,6 +1974,62 @@
     "title": "Client Challenge",
     "date": "2026-12-28T05:21"
   },
+  "https://saxocellphone.github.io/Three/": {
+    "title": "A solids of revolution graphing calculator",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Solid_of_revolution": {
+    "title": "Solid of revolution - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://mathworld.wolfram.com/SolidofRevolution.html": {
+    "title": "Solid of Revolution -- from Wolfram MathWorld",
+    "date": "2026-12-28T05:21"
+  },
+  "https://math.libretexts.org/Courses/Monroe_Community_College/MTH_211_Calculus_II/Chapter_6:_Applications_of_Integration/6.3:_Volumes_of_Revolution:_The_Shell_Method": {
+    "title": "6.3: Volumes of Revolution: The Shell Method - Mathematics LibreTexts",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/QLHJl2_aM5Q": {
+    "title": "Calculating the Volume of a Solid of Revolution by Integration",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/SAHSVg7Jw_A": {
+    "title": "Disk & Washer Method - Calculus",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/R_aqSL-q6_8": {
+    "title": "Solid of Revolution (part 1)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/BeVQKkUJCVg": {
+    "title": "Volume of the Solid of Revolution, the Disc Method!",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/A_vSMlXH3sg": {
+    "title": "Surface Area of Solid of Revolution (about x-axis, formula explained)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/vhMl755vR5Q": {
+    "title": "Solid of revolution between two functions (leading up to the washer method) | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/F2psxMnGdUw": {
+    "title": "Solid of Revolution (part 6)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Thvc2s9aUP4": {
+    "title": "Generalizing the washer method | Applications of definite integrals | AP Calculus AB | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/NIdqkwocNuE": {
+    "title": "Solid of Revolution (part 5)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/playlist?list=PLmSVcQyBfnTbrUkROBSzU8t1l0gdxxAAI": {
+    "title": "https://www.youtube.com/playlist?list=PLmSVcQyBfnTbrUkROBSzU8t1l0gdxxAAI",
+    "date": "2026-07-27T07:42"
+  },
   "https://en.wikipedia.org/wiki/Conic_section": {
     "title": "Conic section - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -1779,84 +2162,112 @@
     "title": "How To Find The Unit Vector",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Gravitational_acceleration": {
-    "title": "Gravitational acceleration - Wikipedia",
+  "https://www.mathsisfun.com/algebra/vectors-dot-product.html": {
+    "title": "Dot Product",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/BVgemK1Y2wA?si=J-bSghhuPjlMuup5": {
-    "title": "Free Fall Physics Problems - Acceleration Due To Gravity",
+  "https://en.wikipedia.org/wiki/Dot_product": {
+    "title": "Dot product - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Kinematics#Kinematics_of_a_particle_trajectory_in_a_non-rotating_frame_of_reference": {
-    "title": "Kinematics - Wikipedia",
+  "https://www.youtube.com/watch?v=0iNrGpwZwog": {
+    "title": "The Vector Dot Product",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/nUb7xfkc0Ac?si=quWkxyzlo1ek27cD": {
-    "title": "Velocity Time Graphs, Acceleration & Position Time Graphs - Physics",
+  "https://youtu.be/VzX8KJKFhlM?si=yNqkljSK2IQreEhJ": {
+    "title": "Dot Product of Two Vectors",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Velocity#Instantaneous_velocity": {
-    "title": "Velocity - Wikipedia",
+  "https://youtu.be/Te8eL5r7aJs?si=kSX2TGG_wuI3P47i": {
+    "title": "Calculus 3 - The Dot Product",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/ybgEUwM3Lmc?si=-SbLWCSNkh_RcjBn": {
-    "title": "Motion Graphs: Transforming Position to Velocity to Acceleration vs Time",
+  "https://youtu.be/TBpDMLCC2uY?si=0KBZdpvHCZwBREDo": {
+    "title": "The real world applications of the dot product",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/1eRimU5befo?si=JOD1W5HpNjJvkK6A": {
-    "title": "Projectile Motion: 3 methods to answer ALL questions!",
+  "https://youtu.be/hho9a0_y7KY?si=QYTNgzLGdFWht7QA": {
+    "title": "Physics 1 - Vectors (12 of 21) Product Of Vectors: Dot Product",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/sTp4cI9VyCU?si=uUGol4_s_aZqwMdG": {
-    "title": "Total final velocity for projectile | Two-dimensional motion | Physics | Khan Academy",
+  "https://www.youtube.com/watch?v=5cWB52I-SF0": {
+    "title": "Linear Algebra: Introduction to Vectors",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Acceleration#Instantaneous_acceleration": {
-    "title": "Acceleration - Wikipedia",
+  "https://en.wikipedia.org/wiki/Cross_product": {
+    "title": "Cross product - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://ngpd.nikon.com/en/glossary/air-resistance.html": {
-    "title": "Air Resistance\uff5cGlossary\uff5cDigital Manufacturing, Nikon Corporation",
+  "https://betterexplained.com/articles/cross-product/": {
+    "title": "Vector Calculus: Understanding the Cross Product \u2013 BetterExplained",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=S3E88rXqO1g": {
-    "title": "Introduction to air resistance",
+  "https://en.wikipedia.org/wiki/Orthogonality_(mathematics)": {
+    "title": "Orthogonality (mathematics) - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Free_fall": {
-    "title": "Free fall - Wikipedia",
+  "https://en.wikipedia.org/wiki/Triple_product#Vector_triple_product": {
+    "title": "Triple product - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/BVgemK1Y2wA?si=0fZwXIbum4B4IHCV": {
-    "title": "Free Fall Physics Problems - Acceleration Due To Gravity",
+  "https://www.3blue1brown.com/lessons/cross-products#title": {
+    "title": "Cross products | 3Blue1Brown",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Kinematics": {
-    "title": "Kinematics - Wikipedia",
+  "https://youtu.be/eu6i7WJeinw": {
+    "title": "Cross products | Chapter 10, Essence of linear algebra",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/hpWuZh6oTew?si=OW3TrqNC7mIOHKQD": {
-    "title": "Kinematics Part 1: Horizontal Motion",
+  "https://youtu.be/pWbOisq1MJU": {
+    "title": "Cross Product of Two Vectors Explained!",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/24x235Nputs?si=TL220ntmj4lll5g0": {
-    "title": "The Kinematic Equations (Physics)",
+  "https://youtu.be/9yFkrh7-igc": {
+    "title": "30.2 Cross Product",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/dHjWVlfNraM?si=7EkrVq8UMTuATUnp": {
-    "title": "Kinematics In One Dimension - Physics",
+  "https://youtu.be/E34CftP455k": {
+    "title": "Dot vs. cross product | Physics | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/RDRDoBqYT7s?si=snIoLElsVNo9EHLq": {
-    "title": "Equations of Motion",
+  "https://youtu.be/pJzmiywagfY": {
+    "title": "Cross product introduction | Vectors and spaces | Linear Algebra | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/ZT1pwB8FFsg?si=qikd2wEz_UHuBhgT": {
-    "title": "How to Remember/Derive the Kinematics Equations",
+  "https://youtu.be/qqfhgStQ-cA": {
+    "title": "Calculus 3 Lecture 11.4:  The Cross Product",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/Sy_7PkoTCtA?si=Q6pwMe40F3n30Qyp": {
-    "title": "Motion problems with integrals: displacement vs. distance | AP Calculus AB | Khan Academy",
+  "https://youtu.be/zGyfiOqiR4s": {
+    "title": "Right-hand rule for vector cross product",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Inclined_plane#Inclined_plane_with_friction": {
+    "title": "Inclined plane - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=9yCRWwWdFBYm": {
+    "title": " - YouTube",
+    "date": "2026-12-28T06:42"
+  },
+  "https://youtu.be/ufgY237M5KQ": {
+    "title": "Introduction to Inclined Planes",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/TC23wD34C7k": {
+    "title": "Inclined plane force components | Forces and Newton's laws of motion | Physics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Np_wqlUXrNY": {
+    "title": "Inclined Planes",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/vWzjhKifwcU": {
+    "title": "Introductory Static Friction on an Incline Problem",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/eUpZ0yyFNyc": {
+    "title": "Introductory Kinetic Friction on an Incline Problem",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Projectile_motion": {
@@ -1897,82 +2308,6 @@
   },
   "https://youtu.be/uEnUG_1TYxc": {
     "title": "introduction to projectile motion",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.physicsclassroom.com/class/newtlaws/Lesson-2/Drawing-Free-Body-Diagrams": {
-    "title": "Physics Tutorial - Newton's Laws - Forces and Its Representation - Drawing Free-Body Diagrams",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Free_body_diagram": {
-    "title": "Free body diagram - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://stickmanphysics.com/stickman-physics-home/forces/incline-planes/": {
-    "title": "Incline Planes: Forces on Angled Surfaces - StickMan Physics",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=KYz6HH9wZ8g": {
-    "title": "Breaking down forces for free body diagrams | Physics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/52R61aSWHg0?si=T19wOM9dhG9s7k8Y": {
-    "title": "Free Body Diagrams - Tension, Friction, Inclined Planes, & Net Force",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/29YPIvj1zjc?si=SBH8Ugevbsyk5PGZ": {
-    "title": "Introduction to Free Body Diagrams",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/nDis6HbXxjg?si=epOxfWRX3bS-oino": {
-    "title": "Free-Body Diagrams",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/MaabUHLIIXA?si=yhq0Y8DxbEUvYRX0": {
-    "title": "Types of forces and free body diagrams | Physics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/tL8akcL5eM0?si=zDqCEsGryzhftWdt": {
-    "title": "Free body diagrams",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/KYz6HH9wZ8g?si=h3jFWiBqZmWnhZP2": {
-    "title": "Breaking down forces for free body diagrams | Physics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/F5oqJ5t-pa4?si=tlDE5gkVJ5mTl3bI": {
-    "title": "Tension Force Physics Problems",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/pA9Uc_rJNiA?si=LeLn3OhVCdHVPnq6": {
-    "title": "5 Steps to Help Solve any Free Body Diagram Problem",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Inclined_plane#Inclined_plane_with_friction": {
-    "title": "Inclined plane - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=9yCRWwWdFBYm": {
-    "title": " - YouTube",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/ufgY237M5KQ": {
-    "title": "Introduction to Inclined Planes",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/TC23wD34C7k": {
-    "title": "Inclined plane force components | Forces and Newton's laws of motion | Physics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Np_wqlUXrNY": {
-    "title": "Inclined Planes",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/vWzjhKifwcU": {
-    "title": "Introductory Static Friction on an Incline Problem",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/eUpZ0yyFNyc": {
-    "title": "Introductory Kinetic Friction on an Incline Problem",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Momentum": {
@@ -2087,6 +2422,10 @@
     "title": "Physics of Windsurfing",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Bernoulli%27s_principle": {
+    "title": "Bernoulli's principle - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
   "https://howthingsfly.si.edu/forces-flight/four-forces": {
     "title": "The Four Forces | How Things Fly",
     "date": "2026-12-28T05:21"
@@ -2155,22 +2494,6 @@
     "title": "Puller vs Pusher Aircraft - Which is More Efficient?",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Pandas_(software)": {
-    "title": "pandas (software) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://pandas.pydata.org/docs/": {
-    "title": "pandas documentation \u2014 pandas 3.1.2 documentation",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/KHoEbRH46Zk": {
-    "title": "NumPy vs Pandas",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/dcqPhpY7tWk": {
-    "title": "What is Pandas? Why and How to Use Pandas in Python",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/V/STOL": {
     "title": "V/STOL - Wikipedia",
     "date": "2026-10-18T21:46"
@@ -2186,6 +2509,9 @@
   "https://andrew.gibiansky.com/downloads/pdf/Quadcopter%20Dynamics,%20Simulation,%20and%20Control.pdf": {
     "title": "Quadcopter%20Dynamics,%20Simulation,%20and%20Control.pdf",
     "date": "2026-10-18T21:46"
+  },
+  "https://zbotic.in/drone-motor-vs-drone-propeller-how-they-work-together/?srsltid=AfmBOorJ5RhrAi1amqkxjtrvfdxlSBE-1dskOVM5UReb3DK1C82V4YjP": {
+    "title": "https://zbotic.in/drone-motor-vs-drone-propeller-how-they-work-together/?srsltid=AfmBOorJ5RhrAi1amqkxjtrvfdxlSBE-1dskOVM5UReb3DK1C82V4YjP"
   },
   "https://youtu.be/hywBEaGiO4k?si=_0_FOrITZUwdhn5T": {
     "title": "Exploring Drone Aerodynamics With Computers",
@@ -2231,6 +2557,46 @@
     "title": "How Does A Helicopter Work: Everything You Need To Know About Helicopters",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Rocket": {
+    "title": "Rocket - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Rocket_engine": {
+    "title": "Rocket engine - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Multistage_rocket": {
+    "title": "Multistage rocket - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=lddKvb2JgHo": {
+    "title": "What do Rockets push in Space, where there is no Air?",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/IJtOXekIQv4": {
+    "title": "The How and Why of Rockets' Staging",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/shorts/6QjCXpfiOtw": {
+    "title": "Estes Saturn V Launch - YouTube",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Pandas_(software)": {
+    "title": "pandas (software) - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://pandas.pydata.org/docs/": {
+    "title": "pandas documentation \u2014 pandas 3.1.2 documentation",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/KHoEbRH46Zk": {
+    "title": "NumPy vs Pandas",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/dcqPhpY7tWk": {
+    "title": "What is Pandas? Why and How to Use Pandas in Python",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Atmospheric_pressure": {
     "title": "Atmospheric pressure - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -2261,70 +2627,6 @@
   },
   "https://www.youtube.com/watch?v=o3-Acl_5U30": {
     "title": "How do Toilets Work?",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.khanacademy.org/test-prep/v2-sat-math/x0fcc98a58ba3bea7:advanced-math-easier/x0fcc98a58ba3bea7:solving-quadratic-equations-easier/a/v2-sat-lesson-solving-quadratic-equations": {
-    "title": "Client Challenge",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Quadratic_equation": {
-    "title": "Quadratic equation - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/RweAgQwLdMs": {
-    "title": "Example: Solving simple quadratic | Quadratic equations | Algebra I | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/qeByhTF8WEw?si=vn9Ux6NUjTXHLb2Y": {
-    "title": "How To Solve Quadratic Equations By Factoring - Quick & Simple! | Algebra Online Course",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/aUKaxKwOUvU?si=Xh1sCuXoT56n9XlE": {
-    "title": "Quadratic Equations | Solve by factoring | Free Math Videos",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/IlNAJl36-10?si=On1jsIMUHFcQcW4Z": {
-    "title": "How To Solve Quadratic Equations Using The Quadratic Formula",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=05MdLfhmbyU": {
-    "title": "Quadratic Word Problems (practice problems)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Quadratic_formula": {
-    "title": "Quadratic formula - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/D6NYI41jnes?si=EJ4omga5PGI6cPNf": {
-    "title": "Factoring vs  Completing the Square vs Quadratic Formula",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/i7idZfS8t8w?si=FBsGwexo8VetKgqz": {
-    "title": "How to use the quadratic formula | Polynomial and rational functions | Algebra II | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/ApzMwQ2yfUE?si=sr6qIUK0LAioIoY_": {
-    "title": "How To Prove The Quadratic Formula By Completing The Square",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=VOXYMRcWbF8": {
-    "title": "The Quadratic Formula Song - With Harmony",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Quadratic_equation#Factoring_by_inspection": {
-    "title": "Quadratic equation - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/aUKaxKwOUvU?si=QYVEBRZsUa-rYPan": {
-    "title": "Quadratic Equations | Solve by factoring | Free Math Videos",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/GuwofNeT9ok?si=L6t2IoFNZMqwue7J": {
-    "title": "Solving Quadratics by Factoring",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/1WpUUS3t_aI?si=ElCCTCctCa7QBeLf": {
-    "title": "How to Factor",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Complex_number": {
@@ -2431,42 +2733,6 @@
     "title": "Fractional Exponents",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Compound_interest": {
-    "title": "Compound interest - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Rm6UdfRs3gw?si=dC_0QINSgUTLALLr": {
-    "title": "Compound interest introduction | Interest and debt | Finance & Capital Markets | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/GtaoP0skPWc?si=NLpFKeR5lL1ItpaZ": {
-    "title": "Introduction to interest | Interest and debt | Finance & Capital Markets | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/mec-QpjQMXY?si=TxjkxdswVLmpR9-G": {
-    "title": "The rule of 72 for compound interest | Interest and debt | Finance & Capital Markets | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/o5QRdHH8aeQ?si=72aIpDdhekDo-tED": {
-    "title": "Formula for continuously compounding interest | Finance & Capital Markets | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Exponential_growth": {
-    "title": "Exponential growth - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Exponential_function": {
-    "title": "Exponential function - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/6WMZ7J0wwMI?si=uf0LGSHpe5avTeXZ": {
-    "title": "Exponential growth functions | Exponential and logarithmic functions | Algebra II | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Kas0tIxDvrg?si=SK7HT51H6nllrGP5": {
-    "title": "Exponential growth and epidemics",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/Logarithm": {
     "title": "Logarithm - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -2529,6 +2795,42 @@
   },
   "https://youtu.be/opjJ-3Tkfyg?si=kylOlX2YGW9Scx2f": {
     "title": "Nuclear Half Life: Intro and Explanation",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Compound_interest": {
+    "title": "Compound interest - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Rm6UdfRs3gw?si=dC_0QINSgUTLALLr": {
+    "title": "Compound interest introduction | Interest and debt | Finance & Capital Markets | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/GtaoP0skPWc?si=NLpFKeR5lL1ItpaZ": {
+    "title": "Introduction to interest | Interest and debt | Finance & Capital Markets | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/mec-QpjQMXY?si=TxjkxdswVLmpR9-G": {
+    "title": "The rule of 72 for compound interest | Interest and debt | Finance & Capital Markets | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/o5QRdHH8aeQ?si=72aIpDdhekDo-tED": {
+    "title": "Formula for continuously compounding interest | Finance & Capital Markets | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Exponential_growth": {
+    "title": "Exponential growth - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Exponential_function": {
+    "title": "Exponential function - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/6WMZ7J0wwMI?si=uf0LGSHpe5avTeXZ": {
+    "title": "Exponential growth functions | Exponential and logarithmic functions | Algebra II | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Kas0tIxDvrg?si=SK7HT51H6nllrGP5": {
+    "title": "Exponential growth and epidemics",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Inverse_trigonometric_functions": {
@@ -2619,9 +2921,9 @@
     "title": "How SIMPSON'S PARADOX explains weird COVID19 statistics",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=OUQVhnuTMVU ": {
+  "https://www.youtube.com/watch?v=OUQVhnuTMVU": {
     "title": "Closer Look at the Birthday Paradox - Numberphile",
-    "date": "2026-07-27T07:42"
+    "date": "2026-12-28T05:21"
   },
   "https://youtu.be/mZBwsm6B280": {
     "title": "Bertrand's Paradox (with 3blue1brown) - Numberphile",
@@ -2633,7 +2935,7 @@
   },
   "https://www.youtube.com/watch?v=BjLzIfDpGhs": {
     "title": " - YouTube",
-    "date": "2026-12-28T05:21"
+    "date": "2026-12-28T06:42"
   },
   "https://youtu.be/mS5eEhLN57s": {
     "title": "Can you solve the troll\u2019s paradox riddle? - Dan Finkel",
@@ -2655,116 +2957,8 @@
     "title": "Schr\u00f6dinger's Cat",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Infographic#Data_visualization": {
-    "title": "Infographic - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=EqeVXI4WNHM": {
-    "title": "Identifying individuals, variables and categorical variables in a data set | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=PUvUQMQ7xQk": {
-    "title": "Density Curves | Modeling data distributions | AP Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Bar_chart": {
-    "title": "Bar chart - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=kiQ6MUQZHSs": {
-    "title": "Reading bar graphs | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=woUQ9LLaees": {
-    "title": "Creating a bar chart | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=uftnBXB98l8": {
-    "title": "Interpreting bar graphs (colors) | Math | 3rd grade | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Line_chart": {
-    "title": "Line chart - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=36v2EXZRzUE": {
-    "title": "Reading line graphs | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Pie_chart": {
-    "title": "Pie chart - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=4JqH55rLGKY": {
-    "title": "Reading pie graphs (circle graphs) | Applying mathematical reasoning | Pre-Algebra | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Dot_plot_(statistics)": {
-    "title": "Dot plot (statistics) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=Pv1_xIg54C8": {
-    "title": "Examining Dotplots [AP Statistics]",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=sU9jifDdeBo": {
-    "title": "Dotplots, Comparative Dotplots, SOCS - AP Statistics - Avon High School",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=4L92rn_Z7D4": {
-    "title": "How to Make a Dotplot | Statistics Exercises",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Stem-and-leaf_display": {
-    "title": "Stem-and-leaf display - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=HR1x578yYIc": {
-    "title": "Examining Stem and Leaf Plots [AP Statistics]",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=c0-B53OtO_8": {
-    "title": "Create a Stem-and-Leaf Plot - AP Stats",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=OXE2VWfx-V0": {
-    "title": "AP Statistics: Chapter 1, Video #5 - Dotplots & Stemplots",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=gSEYtAjuZ-Y": {
-    "title": "How to create a histogram | Data and statistics | 6th grade | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=c02vjunQsJM": {
-    "title": "How to interpret a histogram | Data and statistics | 6th grade | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=Y53_8WRrPzg": {
-    "title": "Classifying shapes of distributions | AP Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Ogive_(statistics)": {
-    "title": "Ogive (statistics) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=2-vNVL-HJxM": {
-    "title": "Cumulative Relative Frequency Graphs (Ogives) [AP Statistics]",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=TwGYLQ-DNdc": {
-    "title": "Analyzing a cumulative relative frequency graph | AP Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=IvmBCDY35Uw": {
-    "title": "How to Create an Ogive (Cumulative Frequency Curve)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Scatter_plot": {
-    "title": "Scatter plot - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=sHbX58y5D4U": {
-    "title": "Constructing a scatter plot | Regression | Probability and Statistics | Khan Academy",
+  "https://en.wikipedia.org/wiki/Monte_Carlo_method": {
+    "title": "Monte Carlo method - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Summation": {
@@ -2841,38 +3035,6 @@
   },
   "https://youtu.be/J21ZvWWrWwg": {
     "title": "Great Ideas in Theoretical Computer Science: Graphs: The Basics (Spring 2015)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.mathsisfun.com/algebra/vectors-dot-product.html": {
-    "title": "Dot Product",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Dot_product": {
-    "title": "Dot product - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=0iNrGpwZwog": {
-    "title": "The Vector Dot Product",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/VzX8KJKFhlM?si=yNqkljSK2IQreEhJ": {
-    "title": "Dot Product of Two Vectors",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Te8eL5r7aJs?si=kSX2TGG_wuI3P47i": {
-    "title": "Calculus 3 - The Dot Product",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/TBpDMLCC2uY?si=0KBZdpvHCZwBREDo": {
-    "title": "The real world applications of the dot product",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/hho9a0_y7KY?si=QYTNgzLGdFWht7QA": {
-    "title": "Physics 1 - Vectors (12 of 21) Product Of Vectors: Dot Product",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=5cWB52I-SF0": {
-    "title": "Linear Algebra: Introduction to Vectors",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Manufacturing": {
@@ -3151,6 +3313,58 @@
     "title": "Linear regression \u2014 jamovi",
     "date": "2026-10-08T19:42"
   },
+  "https://en.wikipedia.org/wiki/Semi-log_plot": {
+    "title": "Semi-log plot - Wikipedia",
+    "date": "2026-10-20T17:25"
+  },
+  "https://en.wikipedia.org/wiki/Log_transformation_(statistics)": {
+    "title": "Log transformation (statistics) - Wikipedia",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=ielmPWcf1M4": {
+    "title": "Exponential Model Regression Transformed Data Example",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=2zDXKhw4OfA": {
+    "title": "Log Transformation Part 1",
+    "date": "2026-10-20T17:25"
+  },
+  "https://en.wikipedia.org/wiki/Log%E2%80%93log_plot": {
+    "title": "Log\u2013log plot - Wikipedia",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=DXJAzt4jF3k": {
+    "title": "Chapter 06.04: Lesson: Power Model Regression Transformed Data Example Part 1 of 2",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=_nTu2e_aBZo": {
+    "title": "Log Transformations with TI-84",
+    "date": "2026-10-20T17:25"
+  },
+  "https://en.wikipedia.org/wiki/Nonlinear_regression": {
+    "title": "Nonlinear regression - Wikipedia",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=A1H4j97paI4": {
+    "title": "Transforming nonlinear data | More on regression | AP Statistics | Khan Academy",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=mA1t3ul1aTQ": {
+    "title": "Exponential & Power Models: Transforming Bivariate Data with Logs",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.codecademy.com/article/log-transformation-in-linear-regression-when-and-how-to-use-it": {
+    "title": "Log Transformation in Linear Regression: When and How to Use It | Codecademy",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=gHrM6E9FgKY": {
+    "title": "Python:  Exponential Regression",
+    "date": "2026-10-20T17:25"
+  },
+  "https://www.youtube.com/watch?v=8cGEs1DIV_I": {
+    "title": "Understanding Log Transformation in Data Science for Beginners",
+    "date": "2026-10-20T17:25"
+  },
   "https://en.wikipedia.org/wiki/Electric_charge": {
     "title": "Electric charge - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -3347,24 +3561,20 @@
     "title": "Electromagnetic waves | Physics | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Photon": {
-    "title": "Photon - Wikipedia",
+  "https://en.wikipedia.org/wiki/Wave_interference": {
+    "title": "Wave interference - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Photonics": {
-    "title": "Photonics - Wikipedia",
+  "https://en.wikipedia.org/wiki/Double-slit_experiment": {
+    "title": "Double-slit experiment - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/73XdlgzSKws": {
-    "title": "What the HECK is a Photon?!",
+  "https://en.wikipedia.org/wiki/Diffraction": {
+    "title": "Diffraction - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/F1GaTizdcb8": {
-    "title": "How do you produce a single photon?",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=-LECEvusk8E": {
-    "title": "Photoelectric Effect, Work Function, Threshold Frequency, Wavelength, Speed & Kinetic Energy, Electr",
+  "https://en.wikipedia.org/wiki/Doppler_effect": {
+    "title": "Doppler effect - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Reflection_(physics)": {
@@ -3463,6 +3673,41 @@
     "title": "Refractive index - Wikipedia",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Photon": {
+    "title": "Photon - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.thoughtco.com/what-is-a-photon-definition-and-properties-2699039": {
+    "title": "https://www.thoughtco.com/what-is-a-photon-definition-and-properties-2699039"
+  },
+  "https://en.wikipedia.org/wiki/Photonics": {
+    "title": "Photonics - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/73XdlgzSKws": {
+    "title": "What the HECK is a Photon?!",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/F1GaTizdcb8": {
+    "title": "How do you produce a single photon?",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=-LECEvusk8E": {
+    "title": "Photoelectric Effect, Work Function, Threshold Frequency, Wavelength, Speed & Kinetic Energy, Electr",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Special_relativity": {
+    "title": "Special relativity - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Radioactive_decay": {
+    "title": "Radioactive decay - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Nuclear_binding_energy": {
+    "title": "Nuclear binding energy - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Cognitive_bias#:~:text=A%20cognitive%20bias%20is%20a,their%20behavior%20in%20the%20world.": {
     "title": "Cognitive bias - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -3473,50 +3718,6 @@
   },
   "https://youtu.be/vKA4w2O61Xo?si=T4mPeF5pwWhUt4x9": {
     "title": "The Most Common Cognitive Bias",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Geographic_coordinate_system": {
-    "title": "Geographic coordinate system - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Latitude": {
-    "title": "Latitude - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Longitude": {
-    "title": "Longitude - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/swKBi6hHHMA": {
-    "title": "Latitude and Longitude",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/lUMlmRzkuuY": {
-    "title": "How to read Latitude and Longitude Coordinates",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Haversine_formula": {
-    "title": "Haversine formula - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Earth_radius": {
-    "title": "Earth radius - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Spherical_Earth": {
-    "title": "Spherical Earth - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/a4L-coX4HLY": {
-    "title": "Creating Geodesics on a Sphere",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/hcXbLRPq5vc": {
-    "title": "Classical spherical trigonometry | Universal Hyperbolic Geometry 36 | NJ Wildberger",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/WcWbUIQMxXE": {
-    "title": "Why Planes Don't Fly Straight",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Sampling_frame": {
@@ -3577,7 +3778,7 @@
   },
   "https://www.youtube.com/live/ZA25WHO62ZA?si=TtFkOZ_ynuypoyQN": {
     "title": " - YouTube",
-    "date": "2026-12-28T05:21"
+    "date": "2026-12-28T06:42"
   },
   "https://youtu.be/vHYeChEf2lA": {
     "title": "CS50 SQL - Lecture 0 - Querying",
@@ -3591,9 +3792,9 @@
     "title": "Entity\u2013relationship model - Wikipedia",
     "date": "2026-10-12T22:43"
   },
-  "https://mermaid.ai/open-source/syntax/entityRelationshipDiagram.html": {
-    "title": "Entity Relationship Diagrams | Mermaid",
-    "date": "2026-10-12T22:43"
+  "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model#Crow's_foot_notation": {
+    "title": "Entity\u2013relationship model - Wikipedia",
+    "date": "2026-12-28T05:21"
   },
   "https://youtu.be/p4gTbKcOXqk?si=QpZb8XwUMjE1Pky-": {
     "title": "New to Mermaid? Here's Everything You Need to Know",
@@ -3705,7 +3906,7 @@
   },
   "https://youtu.be/ImkLfI5g4xk": {
     "title": " - YouTube",
-    "date": "2026-12-28T05:21"
+    "date": "2026-12-28T06:42"
   },
   "https://www.youtube.com/playlist?list=PLjHf9jaFs8XXcmtNSUxoaENoWX4GD9oHB": {
     "title": "https://www.youtube.com/playlist?list=PLjHf9jaFs8XXcmtNSUxoaENoWX4GD9oHB",
@@ -3775,158 +3976,6 @@
     "title": "Image processing with Python, NumPy | note.nkmk.me",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Hindu-Arabic_numeral_system": {
-    "title": "Hindu\u2013Arabic numeral system - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Decimal": {
-    "title": "Decimal - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/FFDMzbrEXaE": {
-    "title": "Number Systems Introduction - Decimal, Binary, Octal & Hexadecimal",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Octal": {
-    "title": "Octal - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/WkScocdUtbE": {
-    "title": "Octal to Binary Conversion | Computer Science",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Hexadecimal": {
-    "title": "Hexadecimal - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Web_colors": {
-    "title": "Web colors - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://yizzle.com/whatthehex/?n=10": {
-    "title": "What the Hex?",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/c56x1aj2CPA": {
-    "title": "How Do HEX Color Codes Work? (in 60 seconds)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/bt4zavZCrLg": {
-    "title": "Read and Write in Hexadecimal, The Easy Way!",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=6cJd7eyYBFs": {
-    "title": "HEX CODE for Dummies (The Non-Technical Guide) (Base-16)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Binary_number": {
-    "title": "Binary number - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/LpuPe81bc2w": {
-    "title": "Binary Numbers and Base Systems as Fast as Possible",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/zDNaUi2cjv4": {
-    "title": "Binary Explained in 01100100 Seconds",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/1GSjbWt0c9M": {
-    "title": "Representing Numbers and Letters with Binary: Crash Course Computer Science #4",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Ieq8AR8krrA": {
-    "title": "How to Read and Write Binary (In 5 Minutes)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=Xpk67YzOn5w": {
-    "title": "Why Do Computers Use 1s and 0s? Binary and Transistors Explained.",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Bit": {
-    "title": "Bit - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Bit_array": {
-    "title": "Bit array - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Byte": {
-    "title": "Byte - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Computer_memory": {
-    "title": "Computer memory - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/TQCr9RV7twk": {
-    "title": "Memory & Storage: Crash Course Computer Science #19",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/p3q5zWCw8J4": {
-    "title": "How computer memory works - Kanawat Senanan",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/cF6YkH-8vFk": {
-    "title": "CS50 2019 - Lecture 4 - Memory",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/fpnE6UAfbtU": {
-    "title": "Registers and RAM: Crash Course Computer Science #6",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Floating-point_arithmetic": {
-    "title": "Floating-point arithmetic - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=pQs_wx8eoQ8": {
-    "title": "Why Computers are Bad at Algebra | Infinite Series",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=iE1grioxWS4": {
-    "title": "Why Floats Will Drive You Crazy(happens to everyone!)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=sXxwr66Y79Y": {
-    "title": "The binary number system",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=FD6m-5iNWqI": {
-    "title": "Bits, Bytes and Binary Numbers",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Significand": {
-    "title": "Significand - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=GyRVOqweHtY": {
-    "title": "9618 - A Level - Floating Point Representation (4 easy steps)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/IEEE_754": {
-    "title": "IEEE 754 - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=owtK58XiPGo": {
-    "title": "IEEE 754: Introduction to Floating Point Format",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=ILKjj30pb9E": {
-    "title": "Single Precision and Double Precision floating point representation | IEEE 754 Floating point",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Machine_epsilon": {
-    "title": "Machine epsilon - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=TlhsIeoFlDw": {
-    "title": "Machine epsilon",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=Aa4_3ZPH_HE": {
-    "title": "Chapter 01.05: Lesson: Accuracy of Floating Point Binary Numbers: The Machine Epsilon",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/Monomial": {
     "title": "Monomial - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -3953,14 +4002,6 @@
   },
   "https://youtu.be/Rxx4HepHI_E": {
     "title": "Polynomials - Classifying Monomials, Binomials & Trinomials - Degree & Leading Coefficient",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Array_(data_type)": {
-    "title": "Array (data type) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=tw7ror9x32s": {
-    "title": "Introduction To Lists In Python (Python Tutorial #4)",
     "date": "2026-12-28T05:21"
   },
   "https://www.mathsisfun.com/algebra/polynomials-adding-subtracting.html": {
@@ -4047,62 +4088,6 @@
     "title": "Multiplying Binomials by the FOIL Method",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Derivative": {
-    "title": "Derivative - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/N2PpRnFqnqY": {
-    "title": "Derivative as a concept | Derivatives introduction | AP Calculus AB | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/EzePYR390dw": {
-    "title": "Introduction to Calculus (Derivatives)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/FLAm7Hqm-58": {
-    "title": "Derivatives for Beginners - Basic Introduction",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/5yfh5cf4-0w": {
-    "title": "Calculus 1 - Derivatives",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.khanacademy.org/math/old-ap-calculus-ab/ab-derivative-rules/ab-diff-negative-fraction-powers/a/power-rule-review": {
-    "title": "Client Challenge",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=bRZmfc1YFsQ": {
-    "title": "Power rule | Derivative rules | AP Calculus AB | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/9Yz-RCdS2Tg": {
-    "title": "The Power Rule For Derivatives",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/P7ZSricgAvY": {
-    "title": "Derivatives - Power Rule",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.w3schools.com/python/python_classes.asp": {
-    "title": "Python Classes",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/yYALsys-P_w": {
-    "title": " - YouTube",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/an6wd3dpEjA": {
-    "title": " - YouTube",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/ZDa-Z5JzLYM": {
-    "title": "Python OOP Tutorial 1: Classes and Instances",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/wfcWRAxRVBA": {
-    "title": "Classes and Objects with Python - Part 1 (Python Tutorial #9)",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/Difference_of_two_squares": {
     "title": "Difference of two squares - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -4155,6 +4140,34 @@
     "title": "Binomial theorem | Polynomial and rational functions | Algebra II | Khan Academy",
     "date": "2026-10-05T07:23"
   },
+  "https://en.wikipedia.org/wiki/Array_(data_type)": {
+    "title": "Array (data type) - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=tw7ror9x32s": {
+    "title": "Introduction To Lists In Python (Python Tutorial #4)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.w3schools.com/python/python_classes.asp": {
+    "title": "Python Classes",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/yYALsys-P_w": {
+    "title": " - YouTube",
+    "date": "2026-12-28T06:42"
+  },
+  "https://youtu.be/an6wd3dpEjA": {
+    "title": " - YouTube",
+    "date": "2026-12-28T06:42"
+  },
+  "https://youtu.be/ZDa-Z5JzLYM": {
+    "title": "Python OOP Tutorial 1: Classes and Instances",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/wfcWRAxRVBA": {
+    "title": "Classes and Objects with Python - Part 1 (Python Tutorial #9)",
+    "date": "2026-12-28T05:21"
+  },
   "https://www.mathsisfun.com/algebra/factoring.html": {
     "title": "Factoring in Algebra",
     "date": "2026-12-28T05:21"
@@ -4173,42 +4186,6 @@
   },
   "https://www.youtube.com/watch?v=FoTD41xzF5Q": {
     "title": "Factoring completely with a common factor | Algebra 1 | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Zero_of_a_function": {
-    "title": "Zero of a function - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/a5x4lwnvHM0": {
-    "title": "How To Graph Polynomial Functions Using End Behavior, Multiplicity & Zeros",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/bb0seGYHUiQ": {
-    "title": "How To Find The Polynomial Function From a Graph",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtube.com/playlist?list=PL0G-Nd0V5ZMrKn3ed9LXqp9n4avvpYwEd&si=ud-r-XBKeEN17-oq": {
-    "title": "https://youtube.com/playlist?list=PL0G-Nd0V5ZMrKn3ed9LXqp9n4avvpYwEd&si=ud-r-XBKeEN17-oq",
-    "date": "2026-07-27T07:42"
-  },
-  "https://youtu.be/CHEtGgTexHI": {
-    "title": "Graphing Higher-Degree Polynomials: The Leading Coefficient Test and Finding Zeros",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Polynomial_interpolation": {
-    "title": "Polynomial interpolation - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Numerical_Methods_%28Chasnov%29/05%3A_Interpolation/5.01%3A_Polynomial_Interpolation": {
-    "title": "5.1: Polynomial Interpolation - Mathematics LibreTexts",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Lagrange_polynomial": {
-    "title": "Lagrange polynomial - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=n_04eJJQsp0": {
-    "title": "Lagrange Polynomial Interpolation (Step-by-Step Example)",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Rational_function": {
@@ -4261,6 +4238,42 @@
   },
   "https://youtu.be/fgPviiv_oZs": {
     "title": "the cover-up method & why it works! (for partial fractions decomposition)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Zero_of_a_function": {
+    "title": "Zero of a function - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/a5x4lwnvHM0": {
+    "title": "How To Graph Polynomial Functions Using End Behavior, Multiplicity & Zeros",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/bb0seGYHUiQ": {
+    "title": "How To Find The Polynomial Function From a Graph",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtube.com/playlist?list=PL0G-Nd0V5ZMrKn3ed9LXqp9n4avvpYwEd&si=ud-r-XBKeEN17-oq": {
+    "title": "https://youtube.com/playlist?list=PL0G-Nd0V5ZMrKn3ed9LXqp9n4avvpYwEd&si=ud-r-XBKeEN17-oq",
+    "date": "2026-07-27T07:42"
+  },
+  "https://youtu.be/CHEtGgTexHI": {
+    "title": "Graphing Higher-Degree Polynomials: The Leading Coefficient Test and Finding Zeros",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Polynomial_interpolation": {
+    "title": "Polynomial interpolation - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Numerical_Methods_%28Chasnov%29/05%3A_Interpolation/5.01%3A_Polynomial_Interpolation": {
+    "title": "5.1: Polynomial Interpolation - Mathematics LibreTexts",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Lagrange_polynomial": {
+    "title": "Lagrange polynomial - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=n_04eJJQsp0": {
+    "title": "Lagrange Polynomial Interpolation (Step-by-Step Example)",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Limit_of_a_function": {
@@ -4415,38 +4428,6 @@
     "title": "AP Precalculus \u2013 4.3 Parametric Functions and Rates of Change",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Vector-valued_function": {
-    "title": "Vector-valued function - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://tutorial.math.lamar.edu/classes/calciii/VectorFunctions.aspx": {
-    "title": "Calculus III - Vector Functions",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.geogebra.org/3d?lang=en": {
-    "title": "3D Calculator - GeoGebra",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/40r56pX4mqA": {
-    "title": "3D Curves and their Tangents | Intro to Vector-Valued Functions",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/FThlJQMQ9f4": {
-    "title": "Vector-Valued Functions (Introduction)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/vcwvzUVLPw0": {
-    "title": "Vector valued function derivative example | Multivariable Calculus | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/FYMn61HLw1k": {
-    "title": "Differential of a vector valued function | Multivariable Calculus | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/sBldw95xMD4": {
-    "title": "Position vector valued functions | Multivariable Calculus | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
   "https://courses.lumenlearning.com/suny-physics/chapter/6-1-rotation-angle-and-angular-velocity/": {
     "title": "Rotation Angle and Angular Velocity | Physics",
     "date": "2026-12-28T05:21"
@@ -4517,90 +4498,6 @@
   },
   "https://www.youtube.com/watch?v=0q0L7Fj4dk8": {
     "title": "Everything You Need To Know About Pendulums: Physics Help Room",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Oscillation": {
-    "title": "Oscillation - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Hooke%27s_law": {
-    "title": "Hooke's law - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/_7JPHNCT1Qo": {
-    "title": "23.4 Potential Energy of a Spring",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/gZ_KnZHCn4M": {
-    "title": "Simple Harmonic Motion: Hooke's Law",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/iz1CdTUOies": {
-    "title": "Work done by a Spring - Deriving Elastic Potential Energy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/flCA41BG7Do": {
-    "title": "Determining the Spring Constant, k, with a Vertically Hanging Mass",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/CTd1uVq5-l8": {
-    "title": "Mechanical Vibrations: Underdamped vs Overdamped vs Critically Damped",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Z52emur7Rko": {
-    "title": "Undamped Mechanical Vibrations & Hooke's Law // Simple Harmonic Motion",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/S782ktnm0Tk": {
-    "title": "Second order differential equation for spring-mass systems",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/CYyOHGOPTXc": {
-    "title": "Horizontal vs. Vertical Mass-Spring System",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/7KZdpF2NBaw": {
-    "title": "Phasor diagram (& its applications) | Alternating currents | Physics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Orbit": {
-    "title": "Orbit - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits": {
-    "title": "Types of orbits",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/QIaAleG0Eb4": {
-    "title": "Speed of a Satellite in Circular Orbit, Orbital Velocity, Period, Centripetal Force, Physics Problem",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/tI8OqpkOVzs": {
-    "title": "Geosynchronous Orbits are WEIRD",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/KBcxuM-qXec": {
-    "title": "The Moon's Orbit is WEIRD",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=bcvnfQlz1x4": {
-    "title": "The Only Video Needed to Understand Orbital Mechanics",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Escape_velocity": {
-    "title": "Escape velocity - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/ut7szD4QJaU": {
-    "title": "Escape velocity",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/_mPKRbRs_Jg": {
-    "title": "Deriving Escape Velocity of Planet Earth",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion": {
-    "title": "Kepler's laws of planetary motion - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Torque": {
@@ -4699,28 +4596,88 @@
     "title": "Conservation of Angular Momentum Theory and Worked Example | Doc Physics",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Rocket": {
-    "title": "Rocket - Wikipedia",
+  "https://en.wikipedia.org/wiki/Oscillation": {
+    "title": "Oscillation - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Rocket_engine": {
-    "title": "Rocket engine - Wikipedia",
+  "https://en.wikipedia.org/wiki/Hooke%27s_law": {
+    "title": "Hooke's law - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Multistage_rocket": {
-    "title": "Multistage rocket - Wikipedia",
+  "https://youtu.be/_7JPHNCT1Qo": {
+    "title": "23.4 Potential Energy of a Spring",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=lddKvb2JgHo": {
-    "title": "What do Rockets push in Space, where there is no Air?",
+  "https://youtu.be/gZ_KnZHCn4M": {
+    "title": "Simple Harmonic Motion: Hooke's Law",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/IJtOXekIQv4": {
-    "title": "The How and Why of Rockets' Staging",
+  "https://youtu.be/iz1CdTUOies": {
+    "title": "Work done by a Spring - Deriving Elastic Potential Energy",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/shorts/6QjCXpfiOtw": {
-    "title": "Estes Saturn V Launch - YouTube",
+  "https://youtu.be/flCA41BG7Do": {
+    "title": "Determining the Spring Constant, k, with a Vertically Hanging Mass",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/CTd1uVq5-l8": {
+    "title": "Mechanical Vibrations: Underdamped vs Overdamped vs Critically Damped",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Z52emur7Rko": {
+    "title": "Undamped Mechanical Vibrations & Hooke's Law // Simple Harmonic Motion",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/S782ktnm0Tk": {
+    "title": "Second order differential equation for spring-mass systems",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/CYyOHGOPTXc": {
+    "title": "Horizontal vs. Vertical Mass-Spring System",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/7KZdpF2NBaw": {
+    "title": "Phasor diagram (& its applications) | Alternating currents | Physics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Orbit": {
+    "title": "Orbit - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits": {
+    "title": "Types of orbits",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/QIaAleG0Eb4": {
+    "title": "Speed of a Satellite in Circular Orbit, Orbital Velocity, Period, Centripetal Force, Physics Problem",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/tI8OqpkOVzs": {
+    "title": "Geosynchronous Orbits are WEIRD",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/KBcxuM-qXec": {
+    "title": "The Moon's Orbit is WEIRD",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=bcvnfQlz1x4": {
+    "title": "The Only Video Needed to Understand Orbital Mechanics",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Escape_velocity": {
+    "title": "Escape velocity - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/ut7szD4QJaU": {
+    "title": "Escape velocity",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/_mPKRbRs_Jg": {
+    "title": "Deriving Escape Velocity of Planet Earth",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion": {
+    "title": "Kepler's laws of planetary motion - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Barycenter_(astronomy)": {
@@ -4863,6 +4820,10 @@
     "title": "The paradox of the derivative | Chapter 2, Essence of calculus",
     "date": "2026-12-28T05:21"
   },
+  "https://youtu.be/N2PpRnFqnqY": {
+    "title": "Derivative as a concept | Derivatives introduction | AP Calculus AB | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
   "https://youtu.be/fml0-ELYLaE": {
     "title": "Continuity and Differentiability",
     "date": "2026-12-28T05:21"
@@ -4879,60 +4840,36 @@
     "title": "Alternate Form of The Limit Definition of the Derivative - Calculus",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/L'H%C3%B4pital's_rule": {
-    "title": "L'H\u00f4pital's rule - Wikipedia",
+  "https://en.wikipedia.org/wiki/Derivative": {
+    "title": "Derivative - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Indeterminate_form": {
-    "title": "Indeterminate form - Wikipedia",
+  "https://youtu.be/EzePYR390dw": {
+    "title": "Introduction to Calculus (Derivatives)",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/Gh48aOvWcxw": {
-    "title": "L'hopital's rule",
+  "https://youtu.be/FLAm7Hqm-58": {
+    "title": "Derivatives for Beginners - Basic Introduction",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/kfF40MiS7zA?t=593": {
-    "title": "Limits, L'H\u00f4pital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus",
+  "https://youtu.be/5yfh5cf4-0w": {
+    "title": "Calculus 1 - Derivatives",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/g45quDrSA6g": {
-    "title": "Understanding Limits and L'Hospital's Rule",
+  "https://www.khanacademy.org/math/old-ap-calculus-ab/ab-derivative-rules/ab-diff-negative-fraction-powers/a/power-rule-review": {
+    "title": "Client Challenge",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/thEnl_gCjXA": {
-    "title": "L'hospital's Rule Indeterminate Forms, Limits at Infinity, Ln, Trig & Exponential Functions Calculus",
+  "https://www.youtube.com/watch?v=bRZmfc1YFsQ": {
+    "title": "Power rule | Derivative rules | AP Calculus AB | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/oEEXnyupzdo": {
-    "title": "Indeterminate Forms",
+  "https://youtu.be/9Yz-RCdS2Tg": {
+    "title": "The Power Rule For Derivatives",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/Zd7wd24jeok": {
-    "title": "Calculus 2 Lecture 6.7:  Evaluating Limits of Indeterminate Forms",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Mean_value_theorem": {
-    "title": "Mean value theorem - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/SL2RobwU_M4": {
-    "title": "Mean Value Theorem",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/6hri9k_2R8o": {
-    "title": "Mean value theorem | Existence theorems | AP Calculus AB | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/qW89xdGfSzw": {
-    "title": "Calculus 1 Lecture 3.2:  A BRIEF Discussion of Rolle's Theorem and Mean-Value Theorem.",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/UUyAoEQtToI": {
-    "title": "Conditions for MVT: table | Existence theorems | AP Calculus AB | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=S_YIUXy-WFM": {
-    "title": "Mean value theorem example: polynomial | Existence theorems | AP Calculus AB | Khan Academy",
+  "https://youtu.be/P7ZSricgAvY": {
+    "title": "Derivatives - Power Rule",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Product_rule": {
@@ -5011,6 +4948,62 @@
     "title": "Visualizing the chain rule and product rule | Chapter 4, Essence of calculus",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/L'H%C3%B4pital's_rule": {
+    "title": "L'H\u00f4pital's rule - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Indeterminate_form": {
+    "title": "Indeterminate form - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Gh48aOvWcxw": {
+    "title": "L'hopital's rule",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/kfF40MiS7zA?t=593": {
+    "title": "Limits, L'H\u00f4pital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/g45quDrSA6g": {
+    "title": "Understanding Limits and L'Hospital's Rule",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/thEnl_gCjXA": {
+    "title": "L'hospital's Rule Indeterminate Forms, Limits at Infinity, Ln, Trig & Exponential Functions Calculus",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/oEEXnyupzdo": {
+    "title": "Indeterminate Forms",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Zd7wd24jeok": {
+    "title": "Calculus 2 Lecture 6.7:  Evaluating Limits of Indeterminate Forms",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Mean_value_theorem": {
+    "title": "Mean value theorem - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/SL2RobwU_M4": {
+    "title": "Mean Value Theorem",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/6hri9k_2R8o": {
+    "title": "Mean value theorem | Existence theorems | AP Calculus AB | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/qW89xdGfSzw": {
+    "title": "Calculus 1 Lecture 3.2:  A BRIEF Discussion of Rolle's Theorem and Mean-Value Theorem.",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/UUyAoEQtToI": {
+    "title": "Conditions for MVT: table | Existence theorems | AP Calculus AB | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=S_YIUXy-WFM": {
+    "title": "Mean value theorem example: polynomial | Existence theorems | AP Calculus AB | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Second_derivative#Concavity": {
     "title": "Second derivative - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -5081,6 +5074,38 @@
   },
   "https://youtu.be/MUQfl385Yug": {
     "title": "Finding critical points | Using derivatives to analyze functions | AP Calculus AB | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Vector-valued_function": {
+    "title": "Vector-valued function - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://tutorial.math.lamar.edu/classes/calciii/VectorFunctions.aspx": {
+    "title": "Calculus III - Vector Functions",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.geogebra.org/3d?lang=en": {
+    "title": "3D Calculator - GeoGebra",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/40r56pX4mqA": {
+    "title": "3D Curves and their Tangents | Intro to Vector-Valued Functions",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/FThlJQMQ9f4": {
+    "title": "Vector-Valued Functions (Introduction)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/vcwvzUVLPw0": {
+    "title": "Vector valued function derivative example | Multivariable Calculus | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/FYMn61HLw1k": {
+    "title": "Differential of a vector valued function | Multivariable Calculus | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/sBldw95xMD4": {
+    "title": "Position vector valued functions | Multivariable Calculus | Khan Academy",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Confounding": {
@@ -5373,7 +5398,7 @@
   },
   "https://youtu.be/Kp7sSp5Kn7o": {
     "title": " - YouTube",
-    "date": "2026-12-28T05:21"
+    "date": "2026-12-28T06:42"
   },
   "https://youtu.be/AXH9Xm6Rbfc": {
     "title": "Partial Derivatives and the Gradient of a Function",
@@ -5437,6 +5462,10 @@
   },
   "https://youtu.be/2XraaWefBd8": {
     "title": "Lec 12: Gradient; directional derivative; tangent plane | MIT 18.02 Multivariable Calculus, Fall 07",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Lagrange_multiplier": {
+    "title": "Lagrange multiplier - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Linear_algebra": {
@@ -5579,6 +5608,26 @@
     "title": "Linear Algebra - Lecture 7 - Linear Combinations and Vector Equations",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Linear_span": {
+    "title": "Linear span - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/k7RM-ot2NWY": {
+    "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/OpcznwRgUaY": {
+    "title": "Linear Algebra Example: Span Questions",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/9kW6zFK5E5c": {
+    "title": "Span and linear independence example | Vectors and spaces | Linear Algebra | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/SzZaQnzstfE": {
+    "title": "The Vector Space of Polynomials: Span, Linear Independence, and Basis",
+    "date": "2026-12-28T05:21"
+  },
   "https://www.math.ucdavis.edu/~linear/old/notes3.pdf": {
     "title": "notes3.pdf",
     "date": "2026-12-28T05:21"
@@ -5695,26 +5744,6 @@
     "title": "Introduction to the null space of a matrix | Vectors and spaces | Linear Algebra | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Linear_span": {
-    "title": "Linear span - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/k7RM-ot2NWY": {
-    "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/OpcznwRgUaY": {
-    "title": "Linear Algebra Example: Span Questions",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/9kW6zFK5E5c": {
-    "title": "Span and linear independence example | Vectors and spaces | Linear Algebra | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/SzZaQnzstfE": {
-    "title": "The Vector Space of Polynomials: Span, Linear Independence, and Basis",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/Determinant": {
     "title": "Determinant - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -5813,54 +5842,6 @@
   },
   "https://youtu.be/aja1jSY9lq4": {
     "title": "Inverse Matrices",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Cross_product": {
-    "title": "Cross product - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://betterexplained.com/articles/cross-product/": {
-    "title": "Vector Calculus: Understanding the Cross Product \u2013 BetterExplained",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Orthogonality_(mathematics)": {
-    "title": "Orthogonality (mathematics) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Triple_product#Vector_triple_product": {
-    "title": "Triple product - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.3blue1brown.com/lessons/cross-products#title": {
-    "title": "Cross products | 3Blue1Brown",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/eu6i7WJeinw": {
-    "title": "Cross products | Chapter 10, Essence of linear algebra",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/pWbOisq1MJU": {
-    "title": "Cross Product of Two Vectors Explained!",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/9yFkrh7-igc": {
-    "title": "30.2 Cross Product",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/E34CftP455k": {
-    "title": "Dot vs. cross product | Physics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/pJzmiywagfY": {
-    "title": "Cross product introduction | Vectors and spaces | Linear Algebra | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/qqfhgStQ-cA": {
-    "title": "Calculus 3 Lecture 11.4:  The Cross Product",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/zGyfiOqiR4s": {
-    "title": "Right-hand rule for vector cross product",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Transformation_matrix": {
@@ -6047,6 +6028,234 @@
     "title": "Symmetric Matrices and Positive Definiteness",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/ASCII": {
+    "title": "ASCII - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=MijmeoH9LT4": {
+    "title": "Characters, Symbols and the Unicode Miracle - Computerphile",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/H4l42nbYmrU": {
+    "title": "ASCII Code and Binary",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=fW-pDkDvcfE": {
+    "title": "FPS using ASCII chars test",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Newline": {
+    "title": "Newline - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Carriage_return": {
+    "title": "Carriage return - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/eaT3YOQEKfA": {
+    "title": "What is \\n (backslash n)? Newline and Multiline Explained (with Python).",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/UTF-8": {
+    "title": "UTF-8 - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-3/#G7404": {
+    "title": "Chapter 3 \u2013 Unicode 16.0.0",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/GMF2Z1EZHXk": {
+    "title": "How Computers Store Text - ASCII, Unicode, UTF-8, UTF-16, and UTF-32",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/DntKZ9xJ1sM": {
+    "title": "ASCII, Unicode, UTF-8: Explained Simply",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Greek_diacritics": {
+    "title": "Greek diacritics - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Alphabet": {
+    "title": "Alphabet - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Character_encoding": {
+    "title": "Character encoding - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Hindu-Arabic_numeral_system": {
+    "title": "Hindu\u2013Arabic numeral system - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Decimal": {
+    "title": "Decimal - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/FFDMzbrEXaE": {
+    "title": "Number Systems Introduction - Decimal, Binary, Octal & Hexadecimal",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Octal": {
+    "title": "Octal - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/WkScocdUtbE": {
+    "title": "Octal to Binary Conversion | Computer Science",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Hexadecimal": {
+    "title": "Hexadecimal - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Web_colors": {
+    "title": "Web colors - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://yizzle.com/whatthehex/?n=10": {
+    "title": "What the Hex?",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/c56x1aj2CPA": {
+    "title": "How Do HEX Color Codes Work? (in 60 seconds)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/bt4zavZCrLg": {
+    "title": "Read and Write in Hexadecimal, The Easy Way!",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=6cJd7eyYBFs": {
+    "title": "HEX CODE for Dummies (The Non-Technical Guide) (Base-16)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Binary_number": {
+    "title": "Binary number - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/LpuPe81bc2w": {
+    "title": "Binary Numbers and Base Systems as Fast as Possible",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/zDNaUi2cjv4": {
+    "title": "Binary Explained in 01100100 Seconds",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/1GSjbWt0c9M": {
+    "title": "Representing Numbers and Letters with Binary: Crash Course Computer Science #4",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/Ieq8AR8krrA": {
+    "title": "How to Read and Write Binary (In 5 Minutes)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=Xpk67YzOn5w": {
+    "title": "Why Do Computers Use 1s and 0s? Binary and Transistors Explained.",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Bit": {
+    "title": "Bit - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Bit_array": {
+    "title": "Bit array - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Byte": {
+    "title": "Byte - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Computer_memory": {
+    "title": "Computer memory - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/TQCr9RV7twk": {
+    "title": "Memory & Storage: Crash Course Computer Science #19",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/p3q5zWCw8J4": {
+    "title": "How computer memory works - Kanawat Senanan",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/cF6YkH-8vFk": {
+    "title": "CS50 2019 - Lecture 4 - Memory",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/fpnE6UAfbtU": {
+    "title": "Registers and RAM: Crash Course Computer Science #6",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=sXxwr66Y79Y": {
+    "title": "The binary number system",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=FD6m-5iNWqI": {
+    "title": "Bits, Bytes and Binary Numbers",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Floating-point_arithmetic": {
+    "title": "Floating-point arithmetic - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=pQs_wx8eoQ8": {
+    "title": "Why Computers are Bad at Algebra | Infinite Series",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=iE1grioxWS4": {
+    "title": "Why Floats Will Drive You Crazy(happens to everyone!)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Significand": {
+    "title": "Significand - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=GyRVOqweHtY": {
+    "title": "9618 - A Level - Floating Point Representation (4 easy steps)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/IEEE_754": {
+    "title": "IEEE 754 - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=owtK58XiPGo": {
+    "title": "IEEE 754: Introduction to Floating Point Format",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=ILKjj30pb9E": {
+    "title": "Single Precision and Double Precision floating point representation | IEEE 754 Floating point",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Machine_epsilon": {
+    "title": "Machine epsilon - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=TlhsIeoFlDw": {
+    "title": "Machine epsilon",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=Aa4_3ZPH_HE": {
+    "title": "Chapter 01.05: Lesson: Accuracy of Floating Point Binary Numbers: The Machine Epsilon",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Entropy_(information_theory)": {
+    "title": "Entropy (information theory) - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Data_compression": {
+    "title": "Data compression - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/OtDxDvCpPL4": {
+    "title": "Compression: Crash Course Computer Science #21",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/guo8if4Yxhw": {
+    "title": "Data Compression as Fast As Possible",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/NLtt4S9ErIA": {
+    "title": "gzip file compression in 100 Seconds",
+    "date": "2026-12-28T05:21"
+  },
   "https://github.com/AllAlgorithms/c": {
     "title": "GitHub - AllAlgorithms/c: Implementation of All \u25b2lgorithms in C Programming Language \u00b7 GitHub",
     "date": "2026-12-28T05:21"
@@ -6107,14 +6316,6 @@
     "title": "Bitmap - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://retrocomputing.stackexchange.com/questions/3023/why-bgr-color-order": {
-    "title": "history - Why BGR color order - Retrocomputing Stack Exchange",
-    "date": "2026-07-27T07:42"
-  },
-  "https://stackoverflow.com/questions/367449/what-exactly-is-bgr-color-space": {
-    "title": "opencv - What exactly is BGR color space? - Stack Overflow",
-    "date": "2026-07-27T07:42"
-  },
   "https://www.youtube.com/watch?v=kpHFFFu9qeU": {
     "title": "How Bitmap File Format Works (.bmp)",
     "date": "2026-12-28T05:21"
@@ -6149,34 +6350,6 @@
   },
   "https://www.youtube.com/watch?v=D6gu-_tmEpQ": {
     "title": "Queues in 3 minutes",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Binary_search": {
-    "title": "Binary search - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/MFhxShGxHWc": {
-    "title": "Binary Search Algorithm in 100 Seconds",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/fDKIpRe8GW4": {
-    "title": "Binary search in 4 minutes",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/eVuPCG5eIr4": {
-    "title": "Binary Search Animated",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/P3YID7liBug": {
-    "title": "Algorithms: Binary Search",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/T98PIp4omUA": {
-    "title": "Binary Search - CS50 Shorts",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/sSYQ1H9-Vks": {
-    "title": "Linear search vs Binary search",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Hash_table#Hash_function": {
@@ -6261,6 +6434,10 @@
   },
   "https://youtu.be/K1a2Bk8NrYQ": {
     "title": "Understanding B-Trees: The Data Structure Behind Modern Databases",
+    "date": "2026-12-28T05:21"
+  },
+  "https://bplustree.app/": {
+    "title": "B+ Tree Visualization",
     "date": "2026-12-28T05:21"
   },
   "https://github.com/msambol/dsa/blob/master/search/breadth_first_search.py": {
@@ -6367,6 +6544,42 @@
     "title": "4.4 Bellman Ford Algorithm - Single Source Shortest Path - Dynamic Programming",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Binary_search": {
+    "title": "Binary search - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/MFhxShGxHWc": {
+    "title": "Binary Search Algorithm in 100 Seconds",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/fDKIpRe8GW4": {
+    "title": "Binary search in 4 minutes",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/eVuPCG5eIr4": {
+    "title": "Binary Search Animated",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/P3YID7liBug": {
+    "title": "Algorithms: Binary Search",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/T98PIp4omUA": {
+    "title": "Binary Search - CS50 Shorts",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/sSYQ1H9-Vks": {
+    "title": "Linear search vs Binary search",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Dynamic_programming": {
+    "title": "Dynamic programming - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Longest_common_subsequence": {
+    "title": "Longest common subsequence - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
   "https://www.youtube.com/watch?v=cplfcGZmX7I": {
     "title": "Prim's algorithm in 2 minutes",
     "date": "2026-12-28T05:21"
@@ -6386,6 +6599,9 @@
   "https://en.wikipedia.org/wiki/A*_search_algorithm": {
     "title": "A* search algorithm - Wikipedia",
     "date": "2026-12-28T05:21"
+  },
+  "https://www.datacamp.com/tutorial/a-star-algorithm": {
+    "title": "https://www.datacamp.com/tutorial/a-star-algorithm"
   },
   "https://youtu.be/-L-WgKMFuhE": {
     "title": "A* Pathfinding (E01: algorithm explanation)",
@@ -6459,97 +6675,21 @@
     "title": "Properties in Graph Theory: Complete, Connected, Subgraph, Induced Subgraph",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/HTTP": {
-    "title": "HTTP - Wikipedia",
+  "https://en.wikipedia.org/wiki/Internet_protocol_suite": {
+    "title": "Internet protocol suite - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://www.w3schools.com/tags/ref_httpmethods.asp": {
-    "title": "HTTP Request Methods",
+  "https://en.wikipedia.org/wiki/Routing": {
+    "title": "Routing - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=eesqK59rhGA": {
-    "title": "The Http and the Web | Http Explained | Request-Response Cycle",
+  "https://en.wikipedia.org/wiki/Domain_Name_System": {
+    "title": "Domain Name System - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=iYM2zFP3Zn0&t=85s": {
-    "title": "HTTP Crash Course & Exploration",
+  "https://docs.python.org/3/library/ipaddress.html": {
+    "title": "ipaddress \u2014 IPv4/IPv6 manipulation library \u2014 Python 3.15.3 documentation",
     "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=keeqnciDVOo": {
-    "title": "Computer Networking in 100 Seconds",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=UBUNrFtufWo": {
-    "title": "Session vs Token Authentication in 100 Seconds",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.geeksforgeeks.org/advance-java/know-the-difference-between-rest-api-and-restful-api/": {
-    "title": "Difference Between REST API and RESTful API - GeeksforGeeks",
-    "date": "2026-12-28T05:21"
-  },
-  "https://blog.postman.com/what-is-an-api-endpoint/": {
-    "title": "What Is an API Endpoint? | Postman Blog",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/zsYIw6RXjfM": {
-    "title": "Create A Python API in 12 Minutes",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/-MTSQjw5DrM": {
-    "title": "RESTful APIs in 100 Seconds // Build an API from Scratch with Node.js Express",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/-mN3VyJuCjM": {
-    "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3",
-    "date": "2026-12-28T05:21"
-  },
-  "https://developer.ibm.com/articles/what-is-curl-command/": {
-    "title": "What is cURL? A complete guide to the cURL command for API testing",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Entropy_(information_theory)": {
-    "title": "Entropy (information theory) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Data_compression": {
-    "title": "Data compression - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/OtDxDvCpPL4": {
-    "title": "Compression: Crash Course Computer Science #21",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/guo8if4Yxhw": {
-    "title": "Data Compression as Fast As Possible",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/NLtt4S9ErIA": {
-    "title": "gzip file compression in 100 Seconds",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/JSON": {
-    "title": "JSON - Wikipedia",
-    "date": "2026-07-27T07:42"
-  },
-  "https://youtu.be/iiADhChRriM": {
-    "title": "Learn JSON in 10 Minutes",
-    "date": "2026-07-27T07:42"
-  },
-  "https://youtu.be/N-4prIh7t38": {
-    "title": "JSON API: Explained in 4 minutes (+ EXAMPLES)",
-    "date": "2026-07-27T07:42"
-  },
-  "https://en.wikipedia.org/wiki/XML": {
-    "title": "XML - Wikipedia",
-    "date": "2026-07-27T07:42"
-  },
-  "https://en.wikipedia.org/wiki/XML_schema": {
-    "title": "XML schema - Wikipedia",
-    "date": "2026-07-27T07:42"
-  },
-  "https://youtu.be/1JblVElt5K0": {
-    "title": "What is XML | XML Beginner Tutorial | Learn XML with Demo in 10 min",
-    "date": "2026-07-27T07:42"
   },
   "https://en.wikipedia.org/wiki/HTML": {
     "title": "HTML - Wikipedia",
@@ -6627,84 +6767,124 @@
     "title": "Learn HTML \u2013 Full Tutorial for Beginners",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/ASCII": {
-    "title": "ASCII - Wikipedia",
+  "https://en.wikipedia.org/wiki/HTTP": {
+    "title": "HTTP - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=MijmeoH9LT4": {
-    "title": "Characters, Symbols and the Unicode Miracle - Computerphile",
+  "https://www.w3schools.com/tags/ref_httpmethods.asp": {
+    "title": "HTTP Request Methods",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/H4l42nbYmrU": {
-    "title": "ASCII Code and Binary",
+  "https://www.youtube.com/watch?v=eesqK59rhGA": {
+    "title": "The Http and the Web | Http Explained | Request-Response Cycle",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=fW-pDkDvcfE": {
-    "title": "FPS using ASCII chars test",
+  "https://www.youtube.com/watch?v=iYM2zFP3Zn0&t=85s": {
+    "title": "HTTP Crash Course & Exploration",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Newline": {
-    "title": "Newline - Wikipedia",
+  "https://www.youtube.com/watch?v=keeqnciDVOo": {
+    "title": "Computer Networking in 100 Seconds",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Carriage_return": {
-    "title": "Carriage return - Wikipedia",
+  "https://www.youtube.com/watch?v=UBUNrFtufWo": {
+    "title": "Session vs Token Authentication in 100 Seconds",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/eaT3YOQEKfA": {
-    "title": "What is \\n (backslash n)? Newline and Multiline Explained (with Python).",
+  "https://www.geeksforgeeks.org/advance-java/know-the-difference-between-rest-api-and-restful-api/": {
+    "title": "Difference Between REST API and RESTful API - GeeksforGeeks",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/UTF-8": {
-    "title": "UTF-8 - Wikipedia",
+  "https://blog.postman.com/what-is-an-api-endpoint/": {
+    "title": "What Is an API Endpoint? | Postman Blog",
     "date": "2026-12-28T05:21"
   },
-  "https://www.unicode.org/versions/Unicode16.0.0/core-spec/chapter-3/#G7404": {
-    "title": "Chapter 3 \u2013 Unicode 16.0.0",
+  "https://youtu.be/zsYIw6RXjfM": {
+    "title": "Create A Python API in 12 Minutes",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/GMF2Z1EZHXk": {
-    "title": "How Computers Store Text - ASCII, Unicode, UTF-8, UTF-16, and UTF-32",
+  "https://youtu.be/-MTSQjw5DrM": {
+    "title": "RESTful APIs in 100 Seconds // Build an API from Scratch with Node.js Express",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/DntKZ9xJ1sM": {
-    "title": "ASCII, Unicode, UTF-8: Explained Simply",
+  "https://youtu.be/-mN3VyJuCjM": {
+    "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Greek_diacritics": {
-    "title": "Greek diacritics - Wikipedia",
+  "https://developer.ibm.com/articles/what-is-curl-command/": {
+    "title": "What is cURL? A complete guide to the cURL command for API testing",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Alphabet": {
-    "title": "Alphabet - Wikipedia",
+  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics": {
+    "title": "CSS styling basics - Learn web development | MDN",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Character_encoding": {
-    "title": "Character encoding - Wikipedia",
+  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting": {
+    "title": "Dynamic scripting with JavaScript - Learn web development | MDN",
     "date": "2026-12-28T05:21"
   },
-  "https://matplotlib.org/": {
-    "title": "Matplotlib \u2014 Visualization with Python",
+  "https://css-tricks.com/snippets/css/a-guide-to-flexbox/": {
+    "title": "A Complete Guide to CSS Flexbox | CSS-Tricks",
     "date": "2026-12-28T05:21"
   },
-  "https://pypi.org/project/matplotlib/": {
-    "title": "matplotlib \u00b7 PyPI",
+  "https://expressjs.com/en/starter/static-files.html": {
+    "title": "Serving static files in Express \u00b7 Express.js",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Matplotlib": {
-    "title": "Matplotlib - Wikipedia",
+  "https://en.wikipedia.org/wiki/Logic_gate": {
+    "title": "Logic gate - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://www.geeksforgeeks.org/data-visualization/python-data-visualization-tutorial/": {
-    "title": "Python - Data visualization Tutorial - GeeksforGeeks",
+  "https://en.wikipedia.org/wiki/Adder_(electronics)": {
+    "title": "Adder (electronics) - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/3Xc3CA655Y4": {
-    "title": "Matplotlib Crash Course",
+  "https://nandgame.com": {
+    "title": "NandGame - Build a computer from scratch.",
     "date": "2026-12-28T05:21"
   },
-  "https://youtu.be/UO98lJQ3QGI": {
-    "title": "Matplotlib Tutorial (Part 1): Creating and Customizing Our First Plots",
+  "https://en.wikipedia.org/wiki/Geographic_coordinate_system": {
+    "title": "Geographic coordinate system - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Latitude": {
+    "title": "Latitude - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Longitude": {
+    "title": "Longitude - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/swKBi6hHHMA": {
+    "title": "Latitude and Longitude",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/lUMlmRzkuuY": {
+    "title": "How to read Latitude and Longitude Coordinates",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Haversine_formula": {
+    "title": "Haversine formula - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Earth_radius": {
+    "title": "Earth radius - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Spherical_Earth": {
+    "title": "Spherical Earth - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/a4L-coX4HLY": {
+    "title": "Creating Geodesics on a Sphere",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/hcXbLRPq5vc": {
+    "title": "Classical spherical trigonometry | Universal Hyperbolic Geometry 36 | NJ Wildberger",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/WcWbUIQMxXE": {
+    "title": "Why Planes Don't Fly Straight",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Address_geocoding": {
@@ -6831,6 +7011,10 @@
     "title": "Discrete uniform distribution",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Random_variable": {
+    "title": "Random variable - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Combinatorics": {
     "title": "Combinatorics - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -6895,9 +7079,9 @@
     "title": "3. Calculating factorials | Crowds | Computer animation | Khan Academy",
     "date": "2026-12-28T05:21"
   },
-  "https://www.youtube.com/watch?v=HGoZfzz6dU0  ": {
+  "https://www.youtube.com/watch?v=HGoZfzz6dU0": {
     "title": "Zero factorial or 0! | Probability and combinatorics | Probability and Statistics | Khan Academy",
-    "date": "2026-10-05T07:23"
+    "date": "2026-12-28T05:21"
   },
   "https://www.youtube.com/watch?v=qkvmEe9SYSg": {
     "title": "Can we really do \"-2 choose 5\"? Generalized Binomial Theorem",
@@ -6939,209 +7123,13 @@
     "title": "Permutations, Combinations, and Probability (15 Word Problems)",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Confidence_interval": {
-    "title": "Confidence interval - Wikipedia",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=CN-7SglNP00": {
-    "title": "AP Statistics Unit 6 Summary Review Inference For Proportions Part 1 Confidence Intervals",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=hlM7zdf7zwU": {
-    "title": "Confidence intervals and margin of error | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=Vwv5M-CV3C8": {
-    "title": "AP Statistics: Confidence Intervals for Proportions",
-    "date": "2026-10-18T21:46"
-  },
-  "https://statisticsbyjim.com/hypothesis-testing/statistical-inference/": {
-    "title": "Statistical Inference: Definition, Methods & Example - Statistics By Jim",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=cn4S3QqEBRg": {
-    "title": "Idea behind hypothesis testing",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=_3_6wjycJdk": {
-    "title": "Examples of null and alternative hypotheses | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=iUdXsYqMKys": {
-    "title": "AP Statistics Unit 6 Summary Review Inference for Proportions Part 2 Significance Tests",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=8Aw45HN5lnA": {
-    "title": "P-Value Method For Hypothesis Testing",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=Hdbbx7DIweQ": {
-    "title": "Introduction to Type I and Type II errors | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=9yQm9F2_yIk": {
-    "title": "How To Identify Type I and Type II Errors In Statistics",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=XHPIEp-3yC0": {
-    "title": "One Tailed and Two Tailed Tests, Critical Values, & Significance Level - Inferential Statistics",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=hcUxFwUjCxM": {
-    "title": "Confidence intervals for the difference between two proportions | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=h_ZIMHgKTP0": {
-    "title": "Calculating a confidence interval for the difference of proportions | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://en.wikipedia.org/wiki/Student's_t-distribution": {
-    "title": "Student's t-distribution - Wikipedia",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=a2rd4Qy8yNI": {
-    "title": "Introduction to t statistics | Confidence intervals | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=8CJ-RsoYbg0": {
-    "title": "Hypotheses for a two-sample t test | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=6G3jMjAqNqM": {
-    "title": "Example constructing a t interval for a mean | Confidence intervals | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=gWaA8mVBZQk": {
-    "title": "Confidence interval for a mean with paired data | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://en.wikipedia.org/wiki/Student's_t-test": {
-    "title": "Student's t-test - Wikipedia",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=BJl9WA787-Q": {
-    "title": "Example calculating t statistic for a test about a mean | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://en.wikipedia.org/wiki/Welch's_t-test": {
-    "title": "Welch's t-test - Wikipedia",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=NkGvw18zlGQ": {
-    "title": "Two-sample t test for difference of means | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://www.youtube.com/watch?v=ogFLbvKru8A": {
-    "title": "Conclusion for a two-sample t test using a P-value | AP Statistics | Khan Academy",
-    "date": "2026-10-18T21:46"
-  },
-  "https://en.wikipedia.org/wiki/Simple_linear_regression#Normality_assumption": {
-    "title": "Simple linear regression - Wikipedia",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=Pzglbt9_xCI": {
-    "title": "Introduction to inference about slope in linear regression | AP Statistics | Khan Academy",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=kOQx3LtWHEQ": {
-    "title": "Conditions for inference on slope | More on regression | AP Statistics | Khan Academy",
-    "date": "2026-10-16T19:44"
-  },
-  "https://en.wikipedia.org/wiki/Simple_linear_regression#Confidence_intervals": {
-    "title": "Simple linear regression - Wikipedia",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=8w6EPyEqE9M": {
-    "title": "Confidence interval for the slope of a regression line | AP Statistics | Khan Academy",
-    "date": "2026-10-16T19:44"
-  },
-  "https://en.wikipedia.org/wiki/Student%27s_t-test#Slope_of_a_regression_line": {
-    "title": "Student's t-test - Wikipedia",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=7MAuojBTF-g": {
-    "title": "Calculating t statistic for slope of regression line | AP Statistics | Khan Academy",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=Mpd83AuDTrU": {
-    "title": "Using a P-value to make conclusions in a test about slope | AP Statistics | Khan Academy",
-    "date": "2026-10-16T19:44"
-  },
-  "https://en.wikipedia.org/wiki/Ordinary_least_squares": {
-    "title": "Ordinary least squares - Wikipedia",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=5Fk5vEMsmxc": {
-    "title": "HOW TO READ A COMPUTER OUTPUT FOR REGRESSION AP STATISTICS",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=WSlC50l5uaE": {
-    "title": "Linear Regression: Computer Output, Interpret Slope & r, and Appropriateness",
-    "date": "2026-10-16T19:44"
-  },
-  "https://en.wikipedia.org/wiki/Statistical_inference": {
-    "title": "Statistical inference - Wikipedia",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=rmY0DTu2cJw": {
-    "title": "AP Statistics | How to Choose the Right Inference Procedure (Step-by-Step)",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=cdeZycXB16U": {
-    "title": "Which Test Do I Use? | AP Statistics Inference Guide | Inference Procedures to Score a 5 on the Exam",
-    "date": "2026-10-16T19:44"
-  },
-  "https://www.youtube.com/watch?v=yM6QQsyVhzA": {
-    "title": "AP Stats - Choosing the Correct Inference Procedure",
+  "https://en.wikipedia.org/wiki/Binomial_distribution": {
+    "title": "Binomial distribution - Wikipedia",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Standard_normal_table": {
-    "title": "Standard normal table - Wikipedia",
-    "date": "2026-10-07T22:17"
-  },
-  "https://www.youtube.com/watch?v=xbDnT3NqEIs": {
-    "title": "How to Use a Z Table (Standard Normal Table)",
-    "date": "2026-10-07T22:17"
-  },
-  "https://www.youtube.com/watch?v=CjF_yQ2N638": {
-    "title": "Standard Normal Distribution Tables, Z Scores, Probability & Empirical Rule  - Stats",
-    "date": "2026-10-07T22:17"
-  },
-  "https://en.wikipedia.org/wiki/Student%27s_t-distribution#Table_of_selected_values": {
-    "title": "Student's t-distribution - Wikipedia",
-    "date": "2026-10-07T22:17"
-  },
-  "https://www.youtube.com/watch?v=GBLgARjzXV8": {
-    "title": "t critical value using the t-distribution table",
-    "date": "2026-10-07T22:17"
-  },
-  "https://www.youtube.com/watch?v=s7VE8ldgaCQ": {
-    "title": "Statistics: Degrees of Freedom and Using a T-table",
-    "date": "2026-10-07T22:17"
-  },
-  "https://en.wikipedia.org/wiki/Chi-squared_distribution": {
-    "title": "Chi-squared distribution - Wikipedia",
-    "date": "2026-10-07T22:17"
-  },
-  "https://www.youtube.com/watch?v=EA4P1eRdEhA": {
-    "title": " - YouTube",
+  "https://en.wikipedia.org/wiki/Geometric_distribution": {
+    "title": "Geometric distribution - Wikipedia",
     "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=HwD7ekD5l0g": {
-    "title": "Chi-square tests for count data: Finding the p-value",
-    "date": "2026-10-07T22:17"
-  },
-  "https://en.wikipedia.org/wiki/Statistical_hypothesis_test": {
-    "title": "Statistical hypothesis test - Wikipedia",
-    "date": "2026-10-07T22:17"
-  },
-  "https://www.youtube.com/watch?v=rQsmAg72HDI": {
-    "title": "Find z*  for any confidence level",
-    "date": "2026-10-07T22:17"
-  },
-  "https://www.youtube.com/watch?v=ql93C7tj8E8": {
-    "title": "Find Critical Value Z for Confidence Intervals with Table",
-    "date": "2026-10-07T22:17"
   },
   "https://en.wikipedia.org/wiki/Chain_rule_(probability)": {
     "title": "Chain rule (probability) - Wikipedia",
@@ -7210,10 +7198,6 @@
   "https://www.youtube.com/watch?v=CYyUuIXzGgI": {
     "title": "Game Theory Scene | 21(2008) | Now Playing",
     "date": "2026-12-28T05:21"
-  },
-  "https://www.stat.auckland.ac.nz/~fewster/325/notes/ch8.pdf": {
-    "title": "ch8.pdf",
-    "date": "2026-09-07T06:57"
   },
   "https://en.wikipedia.org/wiki/Markov_chain": {
     "title": "Markov chain - Wikipedia",
@@ -7395,18 +7379,6 @@
     "title": "The Trapezium Rule in 5 minutes",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Stemming": {
-    "title": "Stemming - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Lemmatization": {
-    "title": "Lemmatization - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/HHAilAC3cXw": {
-    "title": "Stemming and Lemmatization: NLP Tutorial For Beginners - S1 E10",
-    "date": "2026-12-28T05:21"
-  },
   "https://en.wikipedia.org/wiki/Integral#Properties": {
     "title": "Integral - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -7571,6 +7543,226 @@
     "title": "Probability Distributions Clearly Explained Visually (PMF, PDF and CDF)",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Normal_distribution": {
+    "title": "Normal distribution - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/rzFX5NWojp0": {
+    "title": "The Normal Distribution, Clearly Explained!!!",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/2tuBREK_mgE": {
+    "title": "Z-Scores, Standardization, and the Standard Normal Distribution (5.3)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/cy8r7WSuT1I": {
+    "title": "Why \u03c0 is in the normal distribution (beyond integral tricks)",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Sampling_distribution": {
+    "title": "Sampling distribution - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Central_limit_theorem": {
+    "title": "Central limit theorem - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)": {
+    "title": "Bootstrapping (statistics) - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Permutation_test": {
+    "title": "Permutation test - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Confidence_interval": {
+    "title": "Confidence interval - Wikipedia",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=CN-7SglNP00": {
+    "title": "AP Statistics Unit 6 Summary Review Inference For Proportions Part 1 Confidence Intervals",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=hlM7zdf7zwU": {
+    "title": "Confidence intervals and margin of error | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=Vwv5M-CV3C8": {
+    "title": "AP Statistics: Confidence Intervals for Proportions",
+    "date": "2026-10-18T21:46"
+  },
+  "https://statisticsbyjim.com/hypothesis-testing/statistical-inference/": {
+    "title": "Statistical Inference: Definition, Methods & Example - Statistics By Jim",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=cn4S3QqEBRg": {
+    "title": "Idea behind hypothesis testing",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=_3_6wjycJdk": {
+    "title": "Examples of null and alternative hypotheses | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=iUdXsYqMKys": {
+    "title": "AP Statistics Unit 6 Summary Review Inference for Proportions Part 2 Significance Tests",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=8Aw45HN5lnA": {
+    "title": "P-Value Method For Hypothesis Testing",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=Hdbbx7DIweQ": {
+    "title": "Introduction to Type I and Type II errors | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=9yQm9F2_yIk": {
+    "title": "How To Identify Type I and Type II Errors In Statistics",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=XHPIEp-3yC0": {
+    "title": "One Tailed and Two Tailed Tests, Critical Values, & Significance Level - Inferential Statistics",
+    "date": "2026-10-18T21:46"
+  },
+  "https://en.wikipedia.org/wiki/Student's_t-distribution": {
+    "title": "Student's t-distribution - Wikipedia",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=a2rd4Qy8yNI": {
+    "title": "Introduction to t statistics | Confidence intervals | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=8CJ-RsoYbg0": {
+    "title": "Hypotheses for a two-sample t test | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=6G3jMjAqNqM": {
+    "title": "Example constructing a t interval for a mean | Confidence intervals | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=gWaA8mVBZQk": {
+    "title": "Confidence interval for a mean with paired data | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://en.wikipedia.org/wiki/Student's_t-test": {
+    "title": "Student's t-test - Wikipedia",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=BJl9WA787-Q": {
+    "title": "Example calculating t statistic for a test about a mean | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://en.wikipedia.org/wiki/Welch's_t-test": {
+    "title": "Welch's t-test - Wikipedia",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=NkGvw18zlGQ": {
+    "title": "Two-sample t test for difference of means | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=ogFLbvKru8A": {
+    "title": "Conclusion for a two-sample t test using a P-value | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=hcUxFwUjCxM": {
+    "title": "Confidence intervals for the difference between two proportions | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://www.youtube.com/watch?v=h_ZIMHgKTP0": {
+    "title": "Calculating a confidence interval for the difference of proportions | AP Statistics | Khan Academy",
+    "date": "2026-10-18T21:46"
+  },
+  "https://en.wikipedia.org/wiki/Simple_linear_regression#Normality_assumption": {
+    "title": "Simple linear regression - Wikipedia",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=Pzglbt9_xCI": {
+    "title": "Introduction to inference about slope in linear regression | AP Statistics | Khan Academy",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=kOQx3LtWHEQ": {
+    "title": "Conditions for inference on slope | More on regression | AP Statistics | Khan Academy",
+    "date": "2026-10-16T19:44"
+  },
+  "https://en.wikipedia.org/wiki/Simple_linear_regression#Confidence_intervals": {
+    "title": "Simple linear regression - Wikipedia",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=8w6EPyEqE9M": {
+    "title": "Confidence interval for the slope of a regression line | AP Statistics | Khan Academy",
+    "date": "2026-10-16T19:44"
+  },
+  "https://en.wikipedia.org/wiki/Student%27s_t-test#Slope_of_a_regression_line": {
+    "title": "Student's t-test - Wikipedia",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=7MAuojBTF-g": {
+    "title": "Calculating t statistic for slope of regression line | AP Statistics | Khan Academy",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=Mpd83AuDTrU": {
+    "title": "Using a P-value to make conclusions in a test about slope | AP Statistics | Khan Academy",
+    "date": "2026-10-16T19:44"
+  },
+  "https://en.wikipedia.org/wiki/Ordinary_least_squares": {
+    "title": "Ordinary least squares - Wikipedia",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=5Fk5vEMsmxc": {
+    "title": "HOW TO READ A COMPUTER OUTPUT FOR REGRESSION AP STATISTICS",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=WSlC50l5uaE": {
+    "title": "Linear Regression: Computer Output, Interpret Slope & r, and Appropriateness",
+    "date": "2026-10-16T19:44"
+  },
+  "https://en.wikipedia.org/wiki/Statistical_inference": {
+    "title": "Statistical inference - Wikipedia",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=rmY0DTu2cJw": {
+    "title": "AP Statistics | How to Choose the Right Inference Procedure (Step-by-Step)",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=cdeZycXB16U": {
+    "title": "Which Test Do I Use? | AP Statistics Inference Guide | Inference Procedures to Score a 5 on the Exam",
+    "date": "2026-10-16T19:44"
+  },
+  "https://www.youtube.com/watch?v=yM6QQsyVhzA": {
+    "title": "AP Stats - Choosing the Correct Inference Procedure",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Pearson's_chi-squared_test#Definition": {
+    "title": "Pearson's chi-squared test - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=jABsbNBPXIk": {
+    "title": "Chi-square statistic for hypothesis testing | AP Statistics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/HKDqlYSLt68?si=T50m3ei3iBe8vZG7z": {
+    "title": "Chi Square Test",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Pearson's_chi-squared_test#Test_for_fit_of_a_distribution": {
+    "title": "Pearson's chi-squared test - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=VjO9hWVlOBo": {
+    "title": "Chi-square goodness-of-fit example | AP Statistics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Pearson's_chi-squared_test#Testing_for_statistical_independence": {
+    "title": "Pearson's chi-squared test - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=zOvUQWOzTlc": {
+    "title": "Chi-square test for association (independence) | AP Statistics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
+  "https://www.youtube.com/watch?v=t_jfTOE44YQ": {
+    "title": "Introduction to the chi-square test for homogeneity | AP Statistics | Khan Academy",
+    "date": "2026-12-28T05:21"
+  },
   "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Map%3A_Physical_Chemistry_for_the_Biosciences_(Chang)/02%3A_Properties_of_Gases/2.06%3A_Kinetic_Theory_of_Gases": {
     "title": "2.6: Kinetic Theory of Gases - Chemistry LibreTexts",
     "date": "2026-12-28T05:21"
@@ -7683,6 +7875,30 @@
     "title": "Thermodynamics: Crash Course Physics #23",
     "date": "2026-12-28T05:21"
   },
+  "https://youtu.be/bRZwzy0xvhM?si=3x5mCkkTCmxbnOwZ": {
+    "title": "Heat Transfer - Conduction, Convection, and Radiation",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Thermal_equilibrium": {
+    "title": "Thermal equilibrium - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://cstephenmurray.com/Acrobatfiles/aphysics/NotesAndExamples/HeatAndThermo/ThermalEquilibriumProblems.pdf": {
+    "title": "ThermalEquilibriumProblems.pdf",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/FSfgxwYJsF4?si=XInkSthIYeYVmtOi": {
+    "title": "thermal equilibrium Example Problem",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Heat_capacity": {
+    "title": "Heat capacity - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/IoHXMaiwT80?si=d9JaFMs3N0fDh153": {
+    "title": "What Is The Difference Between Specific Heat Capacity, Heat Capacity, and Molar Heat Capacity",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Reciprocating_engine": {
     "title": "Reciprocating engine - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -7705,6 +7921,14 @@
   },
   "https://youtu.be/ZQvfHyfgBtA": {
     "title": "How a Car Engine Works",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics": {
+    "title": "Second law of thermodynamics - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Carnot_heat_engine": {
+    "title": "Carnot heat engine - Wikipedia",
     "date": "2026-12-28T05:21"
   },
   "https://en.wikipedia.org/wiki/Integration_by_substitution": {
@@ -7999,6 +8223,18 @@
     "title": "Power Series Practice | MIT 18.01SC Single Variable Calculus, Fall 2010",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Euler%27s_formula": {
+    "title": "Euler's formula - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Fourier_series": {
+    "title": "Fourier series - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Audio_crossover": {
+    "title": "Audio crossover - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Beta_distribution": {
     "title": "Beta distribution - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -8018,78 +8254,6 @@
   "https://www.youtube.com/watch?v=aVCImOiJklM": {
     "title": "The Beta distribution explained in 3 minutes",
     "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Normal_distribution": {
-    "title": "Normal distribution - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/rzFX5NWojp0": {
-    "title": "The Normal Distribution, Clearly Explained!!!",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/2tuBREK_mgE": {
-    "title": "Z-Scores, Standardization, and the Standard Normal Distribution (5.3)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/cy8r7WSuT1I": {
-    "title": "Why \u03c0 is in the normal distribution (beyond integral tricks)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://saxocellphone.github.io/Three/": {
-    "title": "A solids of revolution graphing calculator",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Solid_of_revolution": {
-    "title": "Solid of revolution - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://mathworld.wolfram.com/SolidofRevolution.html": {
-    "title": "Solid of Revolution -- from Wolfram MathWorld",
-    "date": "2026-12-28T05:21"
-  },
-  "https://math.libretexts.org/Courses/Monroe_Community_College/MTH_211_Calculus_II/Chapter_6:_Applications_of_Integration/6.3:_Volumes_of_Revolution:_The_Shell_Method": {
-    "title": "6.3: Volumes of Revolution: The Shell Method - Mathematics LibreTexts",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/QLHJl2_aM5Q": {
-    "title": "Calculating the Volume of a Solid of Revolution by Integration",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/SAHSVg7Jw_A": {
-    "title": "Disk & Washer Method - Calculus",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/R_aqSL-q6_8": {
-    "title": "Solid of Revolution (part 1)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/BeVQKkUJCVg": {
-    "title": "Volume of the Solid of Revolution, the Disc Method!",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/A_vSMlXH3sg": {
-    "title": "Surface Area of Solid of Revolution (about x-axis, formula explained)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/vhMl755vR5Q": {
-    "title": "Solid of revolution between two functions (leading up to the washer method) | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/F2psxMnGdUw": {
-    "title": "Solid of Revolution (part 6)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/Thvc2s9aUP4": {
-    "title": "Generalizing the washer method | Applications of definite integrals | AP Calculus AB | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/NIdqkwocNuE": {
-    "title": "Solid of Revolution (part 5)",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/playlist?list=PLmSVcQyBfnTbrUkROBSzU8t1l0gdxxAAI": {
-    "title": "https://www.youtube.com/playlist?list=PLmSVcQyBfnTbrUkROBSzU8t1l0gdxxAAI",
-    "date": "2026-07-27T07:42"
   },
   "https://en.wikipedia.org/wiki/Multiple_integral": {
     "title": "Multiple integral - Wikipedia",
@@ -8215,6 +8379,18 @@
     "title": "Numerical integration - Wikipedia",
     "date": "2026-12-28T05:21"
   },
+  "https://en.wikipedia.org/wiki/Stemming": {
+    "title": "Stemming - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://en.wikipedia.org/wiki/Lemmatization": {
+    "title": "Lemmatization - Wikipedia",
+    "date": "2026-12-28T05:21"
+  },
+  "https://youtu.be/HHAilAC3cXw": {
+    "title": "Stemming and Lemmatization: NLP Tutorial For Beginners - S1 E10",
+    "date": "2026-12-28T05:21"
+  },
   "https://en.wikipedia.org/wiki/Bayes_classifier": {
     "title": "Bayes classifier - Wikipedia",
     "date": "2026-12-28T05:21"
@@ -8227,280 +8403,52 @@
     "title": "Naive Bayes, Clearly Explained!!!",
     "date": "2026-12-28T05:21"
   },
-  "https://en.wikipedia.org/wiki/Semi-log_plot": {
-    "title": "Semi-log plot - Wikipedia",
-    "date": "2026-10-20T17:25"
-  },
-  "https://en.wikipedia.org/wiki/Log_transformation_(statistics)": {
-    "title": "Log transformation (statistics) - Wikipedia",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=ielmPWcf1M4": {
-    "title": "Exponential Model Regression Transformed Data Example",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=2zDXKhw4OfA": {
-    "title": "Log Transformation Part 1",
-    "date": "2026-10-20T17:25"
-  },
-  "https://en.wikipedia.org/wiki/Log%E2%80%93log_plot": {
-    "title": "Log\u2013log plot - Wikipedia",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=DXJAzt4jF3k": {
-    "title": "Chapter 06.04: Lesson: Power Model Regression Transformed Data Example Part 1 of 2",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=_nTu2e_aBZo": {
-    "title": "Log Transformations with TI-84",
-    "date": "2026-10-20T17:25"
-  },
-  "https://en.wikipedia.org/wiki/Nonlinear_regression": {
-    "title": "Nonlinear regression - Wikipedia",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=A1H4j97paI4": {
-    "title": "Transforming nonlinear data | More on regression | AP Statistics | Khan Academy",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=mA1t3ul1aTQ": {
-    "title": "Exponential & Power Models: Transforming Bivariate Data with Logs",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.codecademy.com/article/log-transformation-in-linear-regression-when-and-how-to-use-it": {
-    "title": "Log Transformation in Linear Regression: When and How to Use It | Codecademy",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=gHrM6E9FgKY": {
-    "title": "Python:  Exponential Regression",
-    "date": "2026-10-20T17:25"
-  },
-  "https://www.youtube.com/watch?v=8cGEs1DIV_I": {
-    "title": "Understanding Log Transformation in Data Science for Beginners",
-    "date": "2026-10-20T17:25"
-  },
-  "https://en.wikipedia.org/wiki/Binomial_distribution": {
-    "title": "Binomial distribution - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Geometric_distribution": {
-    "title": "Geometric distribution - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Pearson's_chi-squared_test#Definition": {
-    "title": "Pearson's chi-squared test - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=jABsbNBPXIk": {
-    "title": "Chi-square statistic for hypothesis testing | AP Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://youtu.be/HKDqlYSLt68?si=T50m3ei3iBe8vZG7z": {
-    "title": "Chi Square Test",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Pearson's_chi-squared_test#Test_for_fit_of_a_distribution": {
-    "title": "Pearson's chi-squared test - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=VjO9hWVlOBo": {
-    "title": "Chi-square goodness-of-fit example | AP Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Pearson's_chi-squared_test#Testing_for_statistical_independence": {
-    "title": "Pearson's chi-squared test - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=zOvUQWOzTlc": {
-    "title": "Chi-square test for association (independence) | AP Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=t_jfTOE44YQ": {
-    "title": "Introduction to the chi-square test for homogeneity | AP Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=HGoZfzz6dU0": {
-    "title": "Zero factorial or 0! | Probability and combinatorics | Probability and Statistics | Khan Academy",
-    "date": "2026-12-28T05:21"
-  },
-  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics": {
-    "title": "CSS styling basics - Learn web development | MDN",
-    "date": "2026-12-28T05:21"
-  },
-  "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting": {
-    "title": "Dynamic scripting with JavaScript - Learn web development | MDN",
-    "date": "2026-12-28T05:21"
-  },
-  "https://css-tricks.com/snippets/css/a-guide-to-flexbox/": {
-    "title": "A Complete Guide to CSS Flexbox | CSS-Tricks",
-    "date": "2026-12-28T05:21"
-  },
-  "https://expressjs.com/en/starter/static-files.html": {
-    "title": "Serving static files in Express \u00b7 Express.js",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Logic_gate": {
-    "title": "Logic gate - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Adder_(electronics)": {
-    "title": "Adder (electronics) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://nandgame.com": {
-    "title": "NandGame - Build a computer from scratch.",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Random_variable": {
-    "title": "Random variable - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Dynamic_programming": {
-    "title": "Dynamic programming - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Longest_common_subsequence": {
-    "title": "Longest common subsequence - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Euler%27s_formula": {
-    "title": "Euler's formula - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Bernoulli%27s_principle": {
-    "title": "Bernoulli's principle - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Fourier_series": {
-    "title": "Fourier series - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Audio_crossover": {
-    "title": "Audio crossover - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.datacamp.com/tutorial/a-star-algorithm": {
-    "title": "https://www.datacamp.com/tutorial/a-star-algorithm"
-  },
-  "https://en.wikipedia.org/wiki/Internet_protocol_suite": {
-    "title": "Internet protocol suite - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Routing": {
-    "title": "Routing - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Domain_Name_System": {
-    "title": "Domain Name System - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://docs.python.org/3/library/ipaddress.html": {
-    "title": "ipaddress \u2014 IPv4/IPv6 manipulation library \u2014 Python 3.15.3 documentation",
-    "date": "2026-12-28T05:21"
-  },
-  "https://users.csc.calpoly.edu/~junrui/3300/notes/20/index.html": {
-    "title": "https://users.csc.calpoly.edu/~junrui/3300/notes/20/index.html"
-  },
-  "https://en.wikipedia.org/wiki/Lagrange_multiplier": {
-    "title": "Lagrange multiplier - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Monte_Carlo_method": {
-    "title": "Monte Carlo method - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Radioactive_decay": {
-    "title": "Radioactive decay - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Nuclear_binding_energy": {
-    "title": "Nuclear binding energy - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Number_theory": {
-    "title": "Number theory - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/RSA_(cryptosystem)": {
-    "title": "RSA cryptosystem - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=OUQVhnuTMVU": {
-    "title": "Closer Look at the Birthday Paradox - Numberphile",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.thoughtco.com/what-is-a-photon-definition-and-properties-2699039": {
-    "title": "https://www.thoughtco.com/what-is-a-photon-definition-and-properties-2699039"
-  },
-  "https://en.wikipedia.org/wiki/Trigonometry": {
-    "title": "Trigonometry - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Law_of_sines": {
-    "title": "Law of sines - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Law_of_cosines": {
-    "title": "Law of cosines - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://zbotic.in/drone-motor-vs-drone-propeller-how-they-work-together/?srsltid=AfmBOorJ5RhrAi1amqkxjtrvfdxlSBE-1dskOVM5UReb3DK1C82V4YjP": {
-    "title": "https://zbotic.in/drone-motor-vs-drone-propeller-how-they-work-together/?srsltid=AfmBOorJ5RhrAi1amqkxjtrvfdxlSBE-1dskOVM5UReb3DK1C82V4YjP"
-  },
-  "https://en.wikipedia.org/wiki/Sampling_distribution": {
-    "title": "Sampling distribution - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Central_limit_theorem": {
-    "title": "Central limit theorem - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Second_law_of_thermodynamics": {
-    "title": "Second law of thermodynamics - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Carnot_heat_engine": {
-    "title": "Carnot heat engine - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://www.youtube.com/watch?v=gt_Ofn95ML0": {
-    "title": "Spur Gear Design 2  - Involute of the circle",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Bootstrapping_(statistics)": {
-    "title": "Bootstrapping (statistics) - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Permutation_test": {
-    "title": "Permutation test - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Special_relativity": {
-    "title": "Special relativity - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model#Crow's_foot_notation": {
-    "title": "Entity\u2013relationship model - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://bplustree.app/": {
-    "title": "B+ Tree Visualization",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Wave_interference": {
-    "title": "Wave interference - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Double-slit_experiment": {
-    "title": "Double-slit experiment - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Diffraction": {
-    "title": "Diffraction - Wikipedia",
-    "date": "2026-12-28T05:21"
-  },
-  "https://en.wikipedia.org/wiki/Doppler_effect": {
-    "title": "Doppler effect - Wikipedia",
-    "date": "2026-12-28T05:21"
+  "https://en.wikipedia.org/wiki/Standard_normal_table": {
+    "title": "Standard normal table - Wikipedia",
+    "date": "2026-10-07T22:17"
+  },
+  "https://www.youtube.com/watch?v=xbDnT3NqEIs": {
+    "title": "How to Use a Z Table (Standard Normal Table)",
+    "date": "2026-10-07T22:17"
+  },
+  "https://www.youtube.com/watch?v=CjF_yQ2N638": {
+    "title": "Standard Normal Distribution Tables, Z Scores, Probability & Empirical Rule  - Stats",
+    "date": "2026-10-07T22:17"
+  },
+  "https://en.wikipedia.org/wiki/Student%27s_t-distribution#Table_of_selected_values": {
+    "title": "Student's t-distribution - Wikipedia",
+    "date": "2026-10-07T22:17"
+  },
+  "https://www.youtube.com/watch?v=GBLgARjzXV8": {
+    "title": "t critical value using the t-distribution table",
+    "date": "2026-10-07T22:17"
+  },
+  "https://www.youtube.com/watch?v=s7VE8ldgaCQ": {
+    "title": "Statistics: Degrees of Freedom and Using a T-table",
+    "date": "2026-10-07T22:17"
+  },
+  "https://en.wikipedia.org/wiki/Chi-squared_distribution": {
+    "title": "Chi-squared distribution - Wikipedia",
+    "date": "2026-10-07T22:17"
+  },
+  "https://www.youtube.com/watch?v=EA4P1eRdEhA": {
+    "title": " - YouTube",
+    "date": "2026-12-28T06:42"
+  },
+  "https://www.youtube.com/watch?v=HwD7ekD5l0g": {
+    "title": "Chi-square tests for count data: Finding the p-value",
+    "date": "2026-10-07T22:17"
+  },
+  "https://en.wikipedia.org/wiki/Statistical_hypothesis_test": {
+    "title": "Statistical hypothesis test - Wikipedia",
+    "date": "2026-10-07T22:17"
+  },
+  "https://www.youtube.com/watch?v=rQsmAg72HDI": {
+    "title": "Find z*  for any confidence level",
+    "date": "2026-10-07T22:17"
+  },
+  "https://www.youtube.com/watch?v=ql93C7tj8E8": {
+    "title": "Find Critical Value Z for Confidence Intervals with Table",
+    "date": "2026-10-07T22:17"
   }
 }
