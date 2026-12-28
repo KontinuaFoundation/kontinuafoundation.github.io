@@ -5,51 +5,33 @@
     "x": -4.417380952665042,
     "y": -41.90312752527103
   },
-  "matter_energy_intro": {
-    "workbook": "01",
-    "prereqs": [],
-    "x": 1.0888931065750285,
-    "y": 47.3396210335555
-  },
-  "conservation_mass_energy": {
-    "workbook": "01",
-    "prereqs": [
-      "matter_energy_intro"
-    ],
-    "x": 22.234786101647018,
-    "y": 12.379347074833518
-  },
   "mass_weight_gravity": {
     "workbook": "01",
-    "prereqs": [
-      "exponents_review",
-      "matter_energy_intro"
-    ],
+    "prereqs": [],
     "x": -38.86324299622563,
     "y": -7.570861392873944
   },
-  "intro_motion": {
-    "workbook": "01",
-    "prereqs": [
-      "functions",
-      "parallel_perpendicular"
-    ],
-    "x": 13.506869367523962,
-    "y": -43.299575024799
-  },
-  "newtons_second_law": {
+  "kinematics": {
     "workbook": "01",
     "prereqs": [
       "mass_weight_gravity"
     ],
-    "x": -20.782186587236964,
-    "y": -64.26770299989067
+    "x": -19.531988049825458,
+    "y": 59.37891435909103
+  },
+  "forces_motion": {
+    "workbook": "01",
+    "prereqs": [
+      "kinematics",
+      "mass_weight_gravity"
+    ],
+    "x": 63.67704520921842,
+    "y": 59.52389056455752
   },
   "friction": {
     "workbook": "01",
     "prereqs": [
-      "conservation_mass_energy",
-      "newtons_second_law"
+      "forces_motion"
     ],
     "x": -46.02251547958064,
     "y": 28.139446079738775
@@ -57,9 +39,8 @@
   "units_conversions": {
     "workbook": "01",
     "prereqs": [
-      "exponents_review",
-      "mass_weight_gravity",
-      "newtons_second_law"
+      "forces_motion",
+      "mass_weight_gravity"
     ],
     "x": -25.043416296170577,
     "y": 29.21022059215946
@@ -70,76 +51,79 @@
     "x": 38.93778542167881,
     "y": -69.76731495803462
   },
-  "atomic_mass": {
+  "matter_energy": {
     "workbook": "02",
     "prereqs": [
-      "matter_energy_intro"
+      "mass_weight_gravity"
     ],
-    "x": 59.45756734054578,
-    "y": -44.07359383198556
+    "x": -2.5121017712857707,
+    "y": -2.547025832417347
   },
-  "chemical_reactions": {
+  "atomic_mass_reactions": {
     "workbook": "02",
     "prereqs": [
-      "matter_energy_intro"
+      "matter_energy"
     ],
-    "x": 14.875959955213418,
-    "y": -56.472217319337545
+    "x": 13.025137028505299,
+    "y": -66.4288217016134
   },
   "buoyancy": {
     "workbook": "02",
     "prereqs": [
-      "falling_bodies",
-      "mass_weight_gravity",
-      "newtons_second_law"
+      "forces_motion",
+      "kinematics",
+      "mass_weight_gravity"
     ],
     "x": 68.57651602490063,
     "y": 30.559251006154682
   },
-  "heat": {
+  "energy_conservation": {
     "workbook": "02",
     "prereqs": [
-      "conservation_mass_energy"
+      "forces_motion",
+      "matter_energy"
     ],
-    "x": -53.11827711340046,
-    "y": 18.66989663010999
+    "x": 36.95731236727475,
+    "y": -21.104621618942318
   },
-  "work_energy": {
+  "work_kinetic_power": {
     "workbook": "02",
     "prereqs": [
-      "matter_energy_intro",
-      "newtons_second_law"
+      "energy_conservation",
+      "forces_motion",
+      "matter_energy"
     ],
-    "x": -27.608166665847676,
-    "y": -0.6983055979406885
+    "x": 28.816567609127034,
+    "y": 0.15617577333463828
   },
   "simple_machines": {
     "workbook": "02",
     "prereqs": [
-      "work_energy"
+      "energy_conservation"
     ],
     "x": -64.75109899251586,
     "y": -60.62688779944405
-  },
-  "basic_statistics": {
-    "workbook": "03",
-    "prereqs": [],
-    "x": 55.06127361426067,
-    "y": -41.47760717333091
-  },
-  "stat_spreadsheets": {
-    "workbook": "03",
-    "prereqs": [
-      "basic_statistics"
-    ],
-    "x": 49.10012710514607,
-    "y": -61.61124193634602
   },
   "intro_python1": {
     "workbook": "03",
     "prereqs": [],
     "x": 42.696124658798794,
     "y": 43.36458770304763
+  },
+  "data_tools": {
+    "workbook": "03",
+    "prereqs": [],
+    "x": 34.79965186457649,
+    "y": 42.60621701068966
+  },
+  "intro_dataviz": {
+    "workbook": "03",
+    "prereqs": [
+      "data_tools",
+      "intro_python1"
+    ],
+    "x": -36.673598447554255,
+    "y": -51.10393544959358
   },
   "sets": {
     "workbook": "03",
@@ -158,10 +142,10 @@
   "dc1": {
     "workbook": "03",
     "prereqs": [
-      "basic_statistics",
+      "data_tools",
+      "energy_conservation",
       "greek",
-      "units_conversions",
-      "work_energy"
+      "units_conversions"
     ],
     "x": -5.870497406806223,
     "y": 47.36718250330652
@@ -170,36 +154,20 @@
     "workbook": "03",
     "prereqs": [
       "dc1",
-      "work_energy"
+      "energy_conservation"
     ],
     "x": 38.70682143258131,
     "y": -69.62896424923278
   },
-  "fertilizer": {
+  "materials": {
     "workbook": "04",
     "prereqs": [
-      "matter_energy_intro"
+      "atomic_mass_reactions",
+      "energy_conservation",
+      "matter_energy"
     ],
-    "x": -25.3193388410859,
-    "y": 49.20781558521159
-  },
-  "concrete": {
-    "workbook": "04",
-    "prereqs": [
-      "matter_energy_intro"
-    ],
-    "x": -12.254064549245584,
-    "y": 21.590146866691853
-  },
-  "metals": {
-    "workbook": "04",
-    "prereqs": [
-      "atomic_mass",
-      "matter_energy_intro",
-      "work_energy"
-    ],
-    "x": -48.400474482290335,
-    "y": 6.844993700815877
+    "x": 18.8536408409215,
+    "y": 6.1332517585585435
   },
   "intro_python2": {
     "workbook": "04",
@@ -210,50 +178,56 @@
     "x": 41.10937736053181,
     "y": 5.5147602055584315
   },
-  "angles": {
+  "matplotlib": {
     "workbook": "04",
+    "prereqs": [
+      "intro_python2"
+    ],
+    "x": -54.61720421959514,
+    "y": -31.138848418179357
+  },
+  "sorting": {
+    "workbook": "04",
+    "prereqs": [
+      "matplotlib"
+    ],
+    "x": -68.83799616211839,
+    "y": -29.740196321229327
+  },
+  "testing_debugging": {
+    "workbook": "04",
+    "prereqs": [
+      "intro_python2"
+    ],
+    "x": 48.11144442590356,
+    "y": 63.74203890542691
+  },
+  "version_control": {
+    "workbook": "04",
+    "prereqs": [
+      "intro_python1"
+    ],
+    "x": 60.6220267859552,
+    "y": -3.494238195060859
+  },
+  "triangles_angles_parallels": {
+    "workbook": "05",
     "prereqs": [],
-    "x": 41.30689435392567,
-    "y": -25.32192026798458
-  },
-  "triangles": {
-    "workbook": "04",
-    "prereqs": [
-      "angles"
-    ],
-    "x": 38.95543181012705,
-    "y": 8.454185750762747
-  },
-  "pythagorean_theorem": {
-    "workbook": "04",
-    "prereqs": [
-      "triangles"
-    ],
-    "x": -0.6890360867978842,
-    "y": 38.48019157506995
+    "x": -21.94270323703889,
+    "y": -59.99211810052656
   },
   "congruence": {
     "workbook": "05",
     "prereqs": [
-      "angles",
-      "triangles"
+      "triangles_angles_parallels"
     ],
     "x": -54.75030504504339,
     "y": -13.494903029886999
   },
-  "parallel_perpendicular": {
-    "workbook": "05",
-    "prereqs": [
-      "angles",
-      "pythagorean_theorem"
-    ],
-    "x": -6.247748693547123,
-    "y": -23.91639179561588
-  },
   "circles": {
     "workbook": "05",
     "prereqs": [
-      "angles"
+      "triangles_angles_parallels"
     ],
     "x": 10.269211530959382,
     "y": -8.127688551091275
@@ -266,21 +240,47 @@
     "x": -8.638378814642536,
     "y": -60.99412194630024
   },
-  "transforms": {
+  "inverses_transformations": {
     "workbook": "05",
     "prereqs": [
       "congruence",
       "functions"
     ],
-    "x": 27.787343993466393,
-    "y": -31.105299904801498
+    "x": 60.9623564860222,
+    "y": 29.525995935099488
+  },
+  "solving_quadratics": {
+    "workbook": "05",
+    "prereqs": [
+      "functions"
+    ],
+    "x": 23.831844274670445,
+    "y": 44.742782176593124
+  },
+  "number_theory": {
+    "workbook": "05",
+    "prereqs": [
+      "intro_python2",
+      "inverses_transformations",
+      "proofs"
+    ],
+    "x": 7.237658778692875,
+    "y": -21.005721703366248
+  },
+  "right_triangle_trig": {
+    "workbook": "06",
+    "prereqs": [
+      "congruence",
+      "triangles_angles_parallels"
+    ],
+    "x": 38.57940445787645,
+    "y": -69.32557271452559
   },
   "trig_functions": {
     "workbook": "06",
     "prereqs": [
-      "angles",
       "functions",
-      "pythagorean_theorem"
+      "triangles_angles_parallels"
     ],
     "x": -67.88170472236301,
     "y": -61.608738697547935
@@ -288,28 +288,26 @@
   "trig_identities": {
     "workbook": "06",
     "prereqs": [
-      "pythagorean_theorem",
-      "triangles",
+      "triangles_angles_parallels",
       "trig_functions"
     ],
     "x": 58.827109715920386,
     "y": -5.5996403809569415
   },
-  "volume_solids": {
+  "volumes": {
     "workbook": "06",
     "prereqs": [
-      "angles",
       "circles",
-      "triangles",
+      "triangles_angles_parallels",
       "trig_functions"
     ],
-    "x": 63.40719039841565,
-    "y": -20.329347351762898
+    "x": 61.77927547426006,
+    "y": 35.36363197803705
   },
   "conic_sections": {
     "workbook": "06",
     "prereqs": [
-      "volume_solids"
+      "volumes"
     ],
     "x": 0.10520783379782017,
     "y": -36.79398610669928
@@ -317,109 +315,87 @@
   "vectors": {
     "workbook": "06",
     "prereqs": [
-      "angles",
       "intro_python2",
-      "parallel_perpendicular",
-      "pythagorean_theorem"
+      "right_triangle_trig",
+      "triangles_angles_parallels",
+      "trig_functions"
     ],
     "x": -1.7828529878199788,
     "y": 4.459523904007881
   },
-  "falling_bodies": {
+  "inclined_planes": {
     "workbook": "07",
     "prereqs": [
-      "conic_sections",
-      "intro_python1",
-      "matter_energy_intro",
-      "newtons_second_law"
+      "forces_motion",
+      "friction",
+      "right_triangle_trig",
+      "vectors"
     ],
-    "x": -31.10762419246401,
-    "y": 0.7520968447098824
-  },
-  "kinematics": {
-    "workbook": "07",
-    "prereqs": [
-      "falling_bodies",
-      "newtons_second_law"
-    ],
-    "x": -19.531988049825458,
-    "y": 59.37891435909103
+    "x": 32.316379293903694,
+    "y": -33.85486649401805
   },
   "projectiles": {
     "workbook": "07",
     "prereqs": [
-      "angles",
       "kinematics",
       "mass_weight_gravity",
+      "triangles_angles_parallels",
       "trig_functions"
     ],
     "x": 44.3865255131868,
     "y": -18.17998523197859
   },
-  "free_body_diagrams": {
-    "workbook": "07",
-    "prereqs": [
-      "conservation_mass_energy",
-      "newtons_second_law",
-      "vectors"
-    ],
-    "x": 12.334866552968222,
-    "y": -53.391953926795416
-  },
-  "inclines": {
-    "workbook": "07",
-    "prereqs": [
-      "angles",
-      "free_body_diagrams",
-      "friction",
-      "newtons_second_law",
-      "simple_machines",
-      "triangles",
-      "trig_functions"
-    ],
-    "x": 11.6485483304036,
-    "y": 20.12677481962541
-  },
   "momentum": {
     "workbook": "07",
     "prereqs": [
-      "conservation_mass_energy",
+      "energy_conservation",
       "mass_weight_gravity",
-      "vectors",
-      "work_energy"
+      "vectors"
     ],
     "x": -35.13838346044231,
     "y": -42.935398552501745
   },
-  "boats": {
-    "workbook": "08",
+  "boats_sailing": {
+    "workbook": "07",
     "prereqs": [
       "buoyancy",
-      "matter_energy_intro",
-      "newtons_second_law"
+      "forces_motion",
+      "mass_weight_gravity"
     ],
-    "x": -33.47621948827926,
-    "y": 68.98136606766985
+    "x": 40.71463051824425,
+    "y": 67.32976552767303
   },
-  "sailing": {
-    "workbook": "08",
+  "fluid_flow": {
+    "workbook": "07",
     "prereqs": [
-      "boats"
+      "buoyancy",
+      "energy_conservation"
     ],
-    "x": -48.58446109525735,
-    "y": 50.94960726776854
+    "x": 38.63258180227824,
+    "y": 3.893898516266674
   },
-  "airplanes": {
-    "workbook": "08",
+  "flight": {
+    "workbook": "07",
     "prereqs": [
-      "boats",
-      "falling_bodies",
-      "newtons_second_law",
-      "sailing",
+      "boats_sailing",
+      "forces_motion",
+      "kinematics",
       "vectors"
     ],
-    "x": -55.57602327266975,
-    "y": 48.7739820428487
+    "x": -27.55287544834355,
+    "y": 56.48937645664971
+  },
+  "rotorcraft_rockets": {
+    "workbook": "07",
+    "prereqs": [
+      "boats_sailing",
+      "flight",
+      "forces_motion",
+      "kinematics",
+      "vectors"
+    ],
+    "x": 5.675391139320496,
+    "y": -25.94572166917453
   },
   "pandas": {
     "workbook": "08",
@@ -429,36 +405,19 @@
     "x": 36.259547672177845,
     "y": -28.07649702283034
   },
-  "rotorcraft": {
+  "atmopressure": {
     "workbook": "08",
     "prereqs": [
-      "airplanes",
-      "newtons_second_law"
-    ],
-    "x": -16.797523561516655,
-    "y": -56.12762532579529
-  },
-  "atmopressure": {
-    "workbook": "09",
-    "prereqs": [
       "buoyancy",
-      "matter_energy_intro",
-      "newtons_second_law",
-      "work_energy"
+      "energy_conservation",
+      "forces_motion",
+      "matter_energy"
     ],
     "x": 48.47533453061155,
     "y": -56.513554194970055
   },
-  "solving_quadratics": {
-    "workbook": "09",
-    "prereqs": [
-      "conic_sections"
-    ],
-    "x": 23.831844274670445,
-    "y": 44.742782176593124
-  },
   "complex_numbers": {
-    "workbook": "09",
+    "workbook": "08",
     "prereqs": [
       "solving_quadratics"
     ],
@@ -466,60 +425,33 @@
     "y": -8.44371578947424
   },
   "sequences": {
-    "workbook": "09",
+    "workbook": "08",
     "prereqs": [],
     "x": -67.24455938852294,
     "y": 67.75377892059029
   },
-  "exponents_review": {
-    "workbook": "10",
+  "exponentials_logarithms": {
+    "workbook": "08",
     "prereqs": [
-      "functions"
+      "data_tools",
+      "functions",
+      "intro_python2"
     ],
-    "x": -54.27338909458839,
-    "y": 59.93266518226824
-  },
-  "compound_interest": {
-    "workbook": "10",
-    "prereqs": [
-      "exponents_review",
-      "stat_spreadsheets"
-    ],
-    "x": -58.856928335918155,
-    "y": -22.583838447368997
-  },
-  "logs": {
-    "workbook": "10",
-    "prereqs": [
-      "exponents_review",
-      "intro_python2",
-      "stat_spreadsheets"
-    ],
-    "x": 45.663235960949066,
-    "y": -43.12553271647512
-  },
-  "exponential_decay": {
-    "workbook": "10",
-    "prereqs": [
-      "compound_interest",
-      "exponents_review",
-      "stat_spreadsheets"
-    ],
-    "x": -20.313000829454744,
-    "y": 43.84644451554372
+    "x": 54.357870100346375,
+    "y": 14.244915437587977
   },
   "inv_trig_functions": {
-    "workbook": "10",
+    "workbook": "09",
     "prereqs": [
       "functions",
-      "pythagorean_theorem",
+      "triangles_angles_parallels",
       "trig_functions"
     ],
     "x": 0.9795644980363534,
     "y": -30.45609300358972
   },
   "paradoxes": {
-    "workbook": "10",
+    "workbook": "09",
     "prereqs": [
       "intro_python2",
       "pandas",
@@ -529,29 +461,37 @@
     "x": 37.94745468497959,
     "y": 57.210102308708045
   },
-  "intro_dataviz": {
-    "workbook": "11",
+  "monte_carlo": {
+    "workbook": "09",
     "prereqs": [
-      "compound_interest",
-      "functions",
       "intro_python2",
-      "stat_spreadsheets"
+      "matplotlib",
+      "paradoxes"
     ],
-    "x": -36.673598447554255,
-    "y": -51.10393544959358
+    "x": -41.6241224055581,
+    "y": -23.227767113603022
   },
   "num_methods": {
-    "workbook": "11",
+    "workbook": "09",
     "prereqs": [
       "intro_dataviz",
-      "intro_python1",
-      "pylists"
+      "intro_python1"
     ],
     "x": 24.946479812500016,
     "y": 33.814930902496386
   },
+  "shape_position": {
+    "workbook": "09",
+    "prereqs": [
+      "intro_dataviz",
+      "intro_python1",
+      "num_methods"
+    ],
+    "x": 62.488965436395915,
+    "y": 2.546365315837548
+  },
   "graphs": {
-    "workbook": "11",
+    "workbook": "09",
     "prereqs": [
       "intro_dataviz",
       "intro_python2"
@@ -559,80 +499,117 @@
     "x": -55.80478290862341,
     "y": 51.10427987125192
   },
-  "dot": {
-    "workbook": "11",
-    "prereqs": [
-      "inv_trig_functions",
-      "parallel_perpendicular",
-      "trig_functions",
-      "vectors"
-    ],
-    "x": -3.0648287103637415,
-    "y": -63.703057621659916
-  },
   "manufacturing": {
-    "workbook": "11",
+    "workbook": "10",
     "prereqs": [
-      "metals"
+      "materials"
     ],
     "x": 9.820287935690871,
     "y": -10.622723628404025
   },
   "intro_waves": {
-    "workbook": "11",
+    "workbook": "10",
     "prereqs": [
-      "parallel_perpendicular",
+      "triangles_angles_parallels",
       "trig_functions"
     ],
     "x": -48.75279858127277,
     "y": 12.524513225315843
   },
   "sound": {
-    "workbook": "11",
+    "workbook": "10",
     "prereqs": [
-      "matter_energy_intro",
+      "matter_energy",
       "trig_functions"
     ],
     "x": 40.48907214697654,
     "y": -6.557083171025248
   },
   "num_methods_2": {
-    "workbook": "11",
+    "workbook": "10",
     "prereqs": [
+      "data_tools",
       "intro_dataviz",
       "intro_python2",
-      "num_methods",
-      "stat_spreadsheets"
+      "num_methods"
     ],
     "x": -11.352311621387273,
     "y": 51.74799395996165
   },
+  "regression_line": {
+    "workbook": "10",
+    "prereqs": [
+      "data_tools",
+      "intro_dataviz",
+      "intro_python2",
+      "num_methods",
+      "num_methods_2"
+    ],
+    "x": -57.648145154448905,
+    "y": 16.15217261572589
+  },
   "jamovi": {
-    "workbook": "11",
-    "prereqs": [],
+    "workbook": "10",
+    "prereqs": [
+      "data_tools",
+      "regression_line"
+    ],
     "x": 40.25418506051338,
     "y": -53.1775953742098
   },
-  "charge": {
-    "workbook": "12",
+  "log_transform": {
+    "workbook": "10",
     "prereqs": [
-      "conservation_mass_energy",
+      "exponentials_logarithms",
+      "regression_line"
+    ],
+    "x": -35.578938807656364,
+    "y": 59.038013816347814
+  },
+  "charge": {
+    "workbook": "11",
+    "prereqs": [
       "dc1",
-      "exponents_review",
+      "energy_conservation",
+      "exponentials_logarithms",
+      "forces_motion",
       "greek",
       "mass_weight_gravity",
-      "matter_energy_intro",
-      "newtons_second_law",
-      "vectors",
-      "work_energy"
+      "matter_energy",
+      "vectors"
     ],
     "x": -7.542723356910358,
     "y": -61.298457896950545
   },
-  "ac": {
-    "workbook": "12",
+  "electric_potential": {
+    "workbook": "11",
     "prereqs": [
-      "basic_statistics",
+      "charge",
+      "dc1",
+      "energy_conservation",
+      "exponentials_logarithms",
+      "forces_motion",
+      "greek",
+      "mass_weight_gravity",
+      "matter_energy",
+      "vectors"
+    ],
+    "x": 11.613669645114413,
+    "y": 42.23964864227156
+  },
+  "magnetism": {
+    "workbook": "11",
+    "prereqs": [
+      "charge",
+      "vectors"
+    ],
+    "x": -39.09907841900937,
+    "y": -36.39930278648744
+  },
+  "ac": {
+    "workbook": "11",
+    "prereqs": [
+      "data_tools",
       "dc1",
       "trig_functions"
     ],
@@ -640,7 +617,7 @@
     "y": -56.3454638231773
   },
   "induction": {
-    "workbook": "12",
+    "workbook": "11",
     "prereqs": [
       "ac",
       "charge"
@@ -649,7 +626,7 @@
     "y": -47.34427621855316
   },
   "electric_motors_generators": {
-    "workbook": "12",
+    "workbook": "11",
     "prereqs": [
       "induction"
     ],
@@ -657,12 +634,10 @@
     "y": -4.071658772271974
   },
   "drag": {
-    "workbook": "12",
+    "workbook": "11",
     "prereqs": [
-      "airplanes",
-      "falling_bodies",
-      "free_body_diagrams",
-      "newtons_second_law",
+      "forces_motion",
+      "kinematics",
       "projectiles",
       "trig_functions"
     ],
@@ -670,79 +645,90 @@
     "y": 40.01522473518598
   },
   "emwaves": {
-    "workbook": "13",
+    "workbook": "12",
     "prereqs": [
       "sound"
     ],
     "x": 53.635604227709024,
     "y": -20.338217369936388
   },
-  "reflection": {
-    "workbook": "13",
+  "waves_interference": {
+    "workbook": "12",
+    "prereqs": [
+      "emwaves",
+      "intro_waves",
+      "sound",
+      "trig_identities"
+    ],
+    "x": 42.60462388308514,
+    "y": -50.76858454140014
+  },
+  "optics": {
+    "workbook": "12",
     "prereqs": [
       "conic_sections",
       "emwaves",
-      "pythagorean_theorem",
-      "work_energy"
+      "energy_conservation"
     ],
-    "x": 51.78331367517181,
-    "y": -41.115649101647094
+    "x": 1.332116714094795,
+    "y": 19.797572855011722
   },
-  "refraction": {
-    "workbook": "13",
+  "photons": {
+    "workbook": "12",
     "prereqs": [
-      "reflection"
+      "emwaves",
+      "energy_conservation"
     ],
-    "x": 44.12630918495012,
-    "y": -7.283878501960146
+    "x": 30.132175423355505,
+    "y": -60.67917439511143
   },
-  "lens": {
-    "workbook": "13",
+  "special_relativity": {
+    "workbook": "12",
     "prereqs": [
-      "reflection",
-      "refraction"
+      "emwaves",
+      "exponentials_logarithms",
+      "photons",
+      "triangles_angles_parallels"
     ],
-    "x": -30.677043543290587,
-    "y": 1.4575680809794846
+    "x": -8.509808236860287,
+    "y": 41.88601922748127
+  },
+  "nuclear_physics": {
+    "workbook": "12",
+    "prereqs": [
+      "atomic_mass_reactions",
+      "exponentials_logarithms",
+      "special_relativity"
+    ],
+    "x": -30.127333955623577,
+    "y": -59.745011489572605
   },
   "biases1": {
-    "workbook": "14",
+    "workbook": "13",
     "prereqs": [],
     "x": 8.318698328609827,
     "y": 43.65845766941507
   },
-  "long_lat_dist": {
-    "workbook": "14",
-    "prereqs": [
-      "angles",
-      "circles",
-      "inv_trig_functions",
-      "trig_functions"
-    ],
-    "x": -55.981611948885714,
-    "y": 7.063099794197555
-  },
   "sampling": {
-    "workbook": "14",
+    "workbook": "13",
     "prereqs": [
+      "data_tools",
       "intro_python2",
       "num_methods",
-      "pandas",
-      "stat_spreadsheets"
+      "pandas"
     ],
     "x": 32.55706896952243,
     "y": 8.753591801669657
   },
   "sql_1": {
-    "workbook": "14",
+    "workbook": "13",
     "prereqs": [],
     "x": 36.17183575942114,
     "y": -6.221652490809674
   },
   "sql_2": {
-    "workbook": "14",
+    "workbook": "13",
     "prereqs": [
-      "hexbinary",
       "sets",
       "sql_1"
     ],
@@ -750,196 +736,117 @@
     "y": -7.594277978346277
   },
   "diodes": {
-    "workbook": "14",
+    "workbook": "13",
     "prereqs": [
       "ac",
       "dc1",
-      "matter_energy_intro"
+      "matter_energy"
     ],
     "x": 22.633946506760836,
     "y": -59.476153469411486
   },
   "camera": {
-    "workbook": "15",
+    "workbook": "13",
     "prereqs": [
       "emwaves",
-      "lens",
-      "reflection"
+      "optics",
+      "photons"
     ],
     "x": -52.80722719313198,
     "y": -58.970185222212976
   },
   "eye": {
-    "workbook": "15",
+    "workbook": "13",
     "prereqs": [
       "camera",
-      "reflection"
+      "photons"
     ],
     "x": -50.39172820069984,
     "y": -4.251069275522454
   },
   "py_images": {
-    "workbook": "15",
+    "workbook": "14",
     "prereqs": [
       "camera"
     ],
     "x": 30.745953708611125,
     "y": -38.91797539643211
   },
-  "hexbinary": {
-    "workbook": "15",
+  "polynomials_1": {
+    "workbook": "14",
     "prereqs": [
-      "camera"
+      "functions",
+      "intro_python1"
     ],
-    "x": 37.15755016062998,
-    "y": 35.79098668620618
-  },
-  "floating": {
-    "workbook": "15",
-    "prereqs": [
-      "exponents_review",
-      "hexbinary"
-    ],
-    "x": 46.9344074531228,
-    "y": 0.058146947845528985
-  },
-  "polynomials_intro": {
-    "workbook": "16",
-    "prereqs": [
-      "functions"
-    ],
-    "x": 68.96430396746851,
-    "y": -34.56788511707255
+    "x": -68.19794577352995,
+    "y": 10.483614472607144
   },
   "pylists": {
-    "workbook": "16",
+    "workbook": "14",
     "prereqs": [
-      "polynomials_intro"
+      "polynomials_1"
     ],
     "x": -18.28982783946028,
     "y": -37.561251729047044
   },
-  "add_subtract_polynomials": {
-    "workbook": "16",
-    "prereqs": [
-      "polynomials_intro",
-      "pylists"
-    ],
-    "x": 30.923439745263266,
-    "y": 36.41597433478829
-  },
-  "multiplying_polynomials": {
-    "workbook": "16",
-    "prereqs": [
-      "polynomials_intro"
-    ],
-    "x": -8.34857275194772,
-    "y": 30.280162440246812
-  },
-  "pymultpoly": {
-    "workbook": "16",
-    "prereqs": [
-      "multiplying_polynomials"
-    ],
-    "x": -1.2546568201113502,
-    "y": -15.006448961933472
-  },
-  "differentiating_polynomials": {
-    "workbook": "16",
-    "prereqs": [
-      "add_subtract_polynomials",
-      "polynomials_intro"
-    ],
-    "x": -55.05960123869201,
-    "y": 10.038262467009162
-  },
   "classes": {
-    "workbook": "16",
+    "workbook": "14",
     "prereqs": [
-      "differentiating_polynomials"
+      "intro_python2",
+      "pylists"
     ],
     "x": 29.52854891549883,
     "y": -40.773215085918196
   },
-  "common_products_polynomials": {
-    "workbook": "16",
+  "polynomials_2": {
+    "workbook": "14",
     "prereqs": [
-      "multiplying_polynomials",
-      "polynomials_intro"
+      "functions",
+      "polynomials_1"
     ],
-    "x": 21.33822373249967,
-    "y": -37.63686829379073
-  },
-  "factoring_polynomials": {
-    "workbook": "16",
-    "prereqs": [
-      "common_products_polynomials"
-    ],
-    "x": 57.55321562107801,
-    "y": -48.32190960857655
-  },
-  "practice_polynomials": {
-    "workbook": "16",
-    "prereqs": [
-      "common_products_polynomials",
-      "factoring_polynomials",
-      "multiplying_polynomials",
-      "polynomials_intro",
-      "solving_quadratics"
-    ],
-    "x": -49.29201213919559,
-    "y": 1.5796286148276693
-  },
-  "graphs_polynomials": {
-    "workbook": "17",
-    "prereqs": [
-      "factoring_polynomials",
-      "multiplying_polynomials",
-      "polynomials_intro"
-    ],
-    "x": 32.99768719781294,
-    "y": -43.5843242447728
-  },
-  "interpolating_polynomials": {
-    "workbook": "17",
-    "prereqs": [
-      "factoring_polynomials",
-      "polynomials_intro"
-    ],
-    "x": 46.522073605897376,
-    "y": -19.881108430790782
+    "x": 50.3553604094099,
+    "y": 5.415676854060408
   },
   "rational_functions": {
-    "workbook": "17",
+    "workbook": "14",
     "prereqs": [
-      "functions"
+      "functions",
+      "polynomials_1",
+      "polynomials_2"
     ],
     "x": 54.74376379904288,
     "y": 17.19864750469992
   },
-  "partial_frac": {
-    "workbook": "17",
+  "polynomials_3": {
+    "workbook": "14",
     "prereqs": [
-      "polynomials_intro",
-      "rational_functions"
+      "polynomials_1",
+      "polynomials_2"
     ],
-    "x": -33.11554039134605,
-    "y": -37.97109976927966
+    "x": 7.354680890746522,
+    "y": -52.2971571096579
   },
   "limits": {
-    "workbook": "17",
+    "workbook": "15",
     "prereqs": [
-      "basic_statistics",
+      "data_tools",
       "functions",
       "rational_functions"
     ],
     "x": 13.943408208183484,
     "y": -63.32950112388134
   },
-  "parametric": {
-    "workbook": "17",
+  "limit_laws_ivt": {
+    "workbook": "15",
     "prereqs": [
-      "differentiating_polynomials",
+      "limits"
+    ],
+    "x": -40.84350531108681,
+    "y": 45.239103394317766
+  },
+  "parametric": {
+    "workbook": "15",
+    "prereqs": [
       "functions",
       "intro_python2",
       "solving_quadratics",
@@ -948,72 +855,77 @@
     "x": -61.21100767383322,
     "y": 38.10565429133966
   },
-  "vector_functions": {
-    "workbook": "17",
-    "prereqs": [
-      "differentiating_polynomials",
-      "drag",
-      "parametric",
-      "vectors"
-    ],
-    "x": 3.927714173942306,
-    "y": -65.66196712884626
-  },
-  "circular": {
-    "workbook": "17",
+  "circular_motion": {
+    "workbook": "15",
     "prereqs": [
       "circles",
-      "conservation_mass_energy",
-      "projectiles"
+      "energy_conservation",
+      "projectiles",
+      "triangles_angles_parallels"
     ],
-    "x": 27.27519300253668,
-    "y": -48.29002966302695
+    "x": 48.36212349067381,
+    "y": 47.58476785674898
+  },
+  "circular_motion_2": {
+    "workbook": "15",
+    "prereqs": [
+      "circular_motion",
+      "energy_conservation",
+      "forces_motion"
+    ],
+    "x": 16.04410488955115,
+    "y": -66.44606341637791
+  },
+  "rotational_motion": {
+    "workbook": "15",
+    "prereqs": [
+      "circular_motion"
+    ],
+    "x": 35.80492219205155,
+    "y": -24.353386158350958
+  },
+  "rotational_motion_2": {
+    "workbook": "15",
+    "prereqs": [
+      "energy_conservation",
+      "momentum",
+      "rotational_motion"
+    ],
+    "x": -17.059866137361205,
+    "y": -63.56399533085889
   },
   "oscillations": {
-    "workbook": "17",
+    "workbook": "16",
     "prereqs": [
-      "basic_statistics",
-      "differentiating_polynomials",
+      "data_tools",
+      "energy_conservation",
       "parametric",
-      "trig_functions",
-      "work_energy"
+      "trig_functions"
     ],
     "x": -30.10777985913161,
     "y": -11.633175900085753
   },
-  "orbits": {
-    "workbook": "18",
+  "pendulums": {
+    "workbook": "16",
     "prereqs": [
-      "circular",
-      "falling_bodies",
+      "oscillations"
+    ],
+    "x": -5.57727641839891,
+    "y": 66.52045087841725
+  },
+  "orbits": {
+    "workbook": "16",
+    "prereqs": [
+      "circular_motion",
+      "kinematics",
       "mass_weight_gravity",
-      "reflection"
+      "optics"
     ],
     "x": -64.95587962789126,
     "y": -48.105551040964215
   },
-  "circular_2": {
-    "workbook": "18",
-    "prereqs": [
-      "angles",
-      "circles",
-      "circular"
-    ],
-    "x": -30.70169927746393,
-    "y": -24.822295415059493
-  },
-  "rocketry": {
-    "workbook": "18",
-    "prereqs": [
-      "airplanes",
-      "newtons_second_law",
-      "orbits"
-    ],
-    "x": -19.896984120117793,
-    "y": -69.95578289877817
-  },
   "vector_sim": {
-    "workbook": "18",
+    "workbook": "16",
     "prereqs": [
       "intro_python2",
       "mass_weight_gravity",
@@ -1025,122 +937,176 @@
     "y": 69.27746898128183
   },
   "tides": {
-    "workbook": "18",
+    "workbook": "16",
     "prereqs": [
-      "circular",
+      "circular_motion",
       "orbits"
     ],
     "x": 66.74787970144595,
     "y": -56.68399927323787
   },
   "polar_coord": {
-    "workbook": "18",
+    "workbook": "16",
     "prereqs": [
-      "angles",
-      "circular",
+      "circular_motion",
       "functions",
       "inv_trig_functions",
       "parametric",
+      "triangles_angles_parallels",
       "trig_identities"
     ],
     "x": -16.93351919357692,
     "y": 9.137834564546594
   },
-  "differentiability": {
-    "workbook": "19",
-    "prereqs": [
-      "limits"
-    ],
-    "x": 12.391962868850229,
-    "y": -11.960685682231912
-  },
   "derivative_definition": {
-    "workbook": "19",
+    "workbook": "16",
     "prereqs": [
-      "differentiability",
-      "differentiating_polynomials",
       "limits"
     ],
     "x": -59.65666677341568,
     "y": 57.7683354385903
   },
-  "derivative_rules": {
-    "workbook": "19",
+  "differentiating_polynomials": {
+    "workbook": "17",
     "prereqs": [
-      "differentiability",
+      "polynomials_1"
+    ],
+    "x": -55.05960123869201,
+    "y": 10.038262467009162
+  },
+  "derivative_rules": {
+    "workbook": "17",
+    "prereqs": [
+      "derivative_definition",
       "differentiating_polynomials"
     ],
     "x": 9.023802171842945,
     "y": 39.830041903686705
   },
-  "deriv_graphshape": {
-    "workbook": "19",
+  "derivative_applications": {
+    "workbook": "17",
     "prereqs": [
-      "differentiating_polynomials",
-      "graphs_polynomials"
+      "derivative_definition",
+      "derivative_rules",
+      "differentiating_polynomials"
+    ],
+    "x": -40.2320920662671,
+    "y": 18.511716039313626
+  },
+  "deriv_graphshape": {
+    "workbook": "17",
+    "prereqs": [
+      "derivative_rules",
+      "polynomials_3"
     ],
     "x": -12.785787173334008,
     "y": -41.01417852674822
   },
+  "vector_functions": {
+    "workbook": "17",
+    "prereqs": [
+      "derivative_rules",
+      "drag",
+      "parametric",
+      "vectors"
+    ],
+    "x": 3.927714173942306,
+    "y": -65.66196712884626
+  },
   "experiments": {
-    "workbook": "19",
+    "workbook": "17",
     "prereqs": [
       "sampling"
     ],
     "x": 42.95271943740538,
     "y": -56.82549392000591
   },
+  "experimental_designs": {
+    "workbook": "17",
+    "prereqs": [
+      "experiments"
+    ],
+    "x": -11.395423676581196,
+    "y": -48.534958998678796
+  },
   "optimization": {
-    "workbook": "20",
+    "workbook": "18",
     "prereqs": [
       "deriv_graphshape",
+      "derivative_rules",
       "differentiating_polynomials"
     ],
     "x": -11.686748514165856,
     "y": 1.7048161470759453
   },
   "implicit_diff": {
-    "workbook": "20",
+    "workbook": "18",
     "prereqs": [
-      "derivative_rules",
-      "differentiability"
+      "derivative_definition",
+      "derivative_rules"
     ],
     "x": 31.675230253865607,
     "y": 6.878293028196822
   },
   "related_rates": {
-    "workbook": "20",
+    "workbook": "18",
     "prereqs": [
-      "differentiability",
+      "derivative_definition",
       "implicit_diff"
     ],
     "x": -53.17891076226213,
     "y": 60.71040044497556
   },
   "multiv_func": {
-    "workbook": "20",
+    "workbook": "18",
     "prereqs": [
-      "differentiability",
-      "differentiating_polynomials"
+      "derivative_definition",
+      "derivative_rules"
     ],
     "x": 30.838009331291047,
     "y": 29.551468990479634
   },
-  "partial_deriv_grad": {
-    "workbook": "20",
+  "partial_derivatives": {
+    "workbook": "18",
     "prereqs": [
       "derivative_rules",
-      "dot",
-      "multiv_func"
+      "multiv_func",
+      "vectors"
     ],
-    "x": -62.534097008206246,
-    "y": -64.22851402448758
+    "x": 15.480821290178696,
+    "y": 58.750204489870384
+  },
+  "gradients_optimization": {
+    "workbook": "18",
+    "prereqs": [
+      "partial_derivatives"
+    ],
+    "x": -55.09874721499042,
+    "y": 52.42102012991286
+  },
+  "gradient_optimization": {
+    "workbook": "18",
+    "prereqs": [
+      "partial_derivatives"
+    ],
+    "x": -20.701486150177075,
+    "y": 59.41492932596995
+  },
+  "lagrange_multipliers": {
+    "workbook": "19",
+    "prereqs": [
+      "exponentials_logarithms",
+      "multiv_func",
+      "optimization",
+      "partial_derivatives"
+    ],
+    "x": 44.14527636134724,
+    "y": 37.08222589648901
   },
   "linear_algebra_intro": {
-    "workbook": "21",
+    "workbook": "19",
     "prereqs": [
       "camera",
-      "dot",
       "py_images",
       "vector_functions",
       "vectors"
@@ -1149,9 +1115,8 @@
     "y": 67.0292508701383
   },
   "vectors_matrices": {
-    "workbook": "21",
+    "workbook": "19",
     "prereqs": [
-      "dot",
       "linear_algebra_intro",
       "vectors"
     ],
@@ -1159,37 +1124,27 @@
     "y": -9.762602865680506
   },
   "linear_combo": {
-    "workbook": "21",
+    "workbook": "19",
     "prereqs": [
       "linear_algebra_intro"
     ],
     "x": -28.24234565648316,
     "y": -63.469568581590316
   },
-  "systems_matrices": {
-    "workbook": "21",
+  "matrices_systems": {
+    "workbook": "19",
     "prereqs": [
-      "vectors_matrices"
-    ],
-    "x": -60.25599672192085,
-    "y": -0.8946302270536819
-  },
-  "matrices_applications": {
-    "workbook": "21",
-    "prereqs": [
-      "dot",
       "linear_combo",
       "vectors_matrices"
     ],
-    "x": -47.66499116563218,
-    "y": 6.999389373190411
+    "x": 4.048450659050005,
+    "y": -12.488863083389127
   },
   "dependence": {
-    "workbook": "21",
+    "workbook": "19",
     "prereqs": [
       "linear_combo",
-      "matrices_applications",
-      "systems_matrices",
+      "matrices_systems",
       "vectors",
       "vectors_matrices"
     ],
@@ -1197,48 +1152,35 @@
     "y": 29.91966468894229
   },
   "subspaces": {
-    "workbook": "21",
+    "workbook": "19",
     "prereqs": [
       "dependence",
-      "systems_matrices"
+      "matrices_systems"
     ],
     "x": 17.146798576121782,
     "y": 16.333959033692878
   },
-  "span": {
-    "workbook": "22",
+  "lines_planes_3d": {
+    "workbook": "20",
     "prereqs": [
-      "dependence",
-      "linear_combo",
-      "subspaces"
+      "vectors"
     ],
-    "x": -16.21124044085297,
-    "y": 42.44189038960286
+    "x": 10.261176966833531,
+    "y": 0.18643927011639505
   },
   "determinants_inverse": {
-    "workbook": "22",
+    "workbook": "20",
     "prereqs": [
       "dependence",
       "linear_combo",
-      "systems_matrices"
+      "matrices_systems"
     ],
     "x": 55.0648364336775,
     "y": 69.88550453560515
   },
-  "cross": {
-    "workbook": "22",
-    "prereqs": [
-      "determinants_inverse",
-      "dot",
-      "span"
-    ],
-    "x": -24.7911412879797,
-    "y": -33.53534449139055
-  },
   "transformations": {
-    "workbook": "22",
+    "workbook": "20",
     "prereqs": [
-      "congruence",
       "determinants_inverse",
       "vectors_matrices"
     ],
@@ -1246,10 +1188,9 @@
     "y": -11.858041981435662
   },
   "eigen": {
-    "workbook": "22",
+    "workbook": "20",
     "prereqs": [
       "determinants_inverse",
-      "dot",
       "linear_combo",
       "transformations",
       "vectors"
@@ -1258,16 +1199,15 @@
     "y": -66.00931936921249
   },
   "projections": {
-    "workbook": "22",
+    "workbook": "20",
     "prereqs": [
-      "dot",
       "vectors"
     ],
     "x": 6.24345992880103,
     "y": -51.738748113414815
   },
   "gram-schmidt": {
-    "workbook": "23",
+    "workbook": "20",
     "prereqs": [
       "projections",
       "vectors"
@@ -1276,7 +1216,7 @@
     "y": 45.534981590801124
   },
   "decomposition": {
-    "workbook": "23",
+    "workbook": "20",
     "prereqs": [
       "eigen"
     ],
@@ -1284,15 +1224,38 @@
     "y": -41.38924404014975
   },
   "positive-semidefinite": {
-    "workbook": "23",
+    "workbook": "21",
     "prereqs": [
       "vectors_matrices"
     ],
     "x": 52.26825064027979,
     "y": 19.348311789426788
   },
+  "data_representation": {
+    "workbook": "21",
+    "prereqs": [
+      "camera",
+      "exponentials_logarithms",
+      "greek",
+      "num_methods"
+    ],
+    "x": 68.94527072997587,
+    "y": 43.42949875295331
+  },
+  "floating_point": {
+    "workbook": "21",
+    "prereqs": [
+      "camera",
+      "data_representation",
+      "exponentials_logarithms",
+      "greek",
+      "num_methods"
+    ],
+    "x": -24.267082973349254,
+    "y": -19.926665174446484
+  },
   "intro_c": {
-    "workbook": "23",
+    "workbook": "21",
     "prereqs": [
       "intro_python2"
     ],
@@ -1300,56 +1263,47 @@
     "y": -9.964223444598176
   },
   "linked_list_c": {
-    "workbook": "23",
+    "workbook": "21",
     "prereqs": [
-      "hexbinary",
+      "data_representation",
       "intro_c"
     ],
     "x": -52.45535308754187,
     "y": -61.43434358004629
   },
   "bitmap": {
-    "workbook": "23",
+    "workbook": "21",
     "prereqs": [
-      "hexbinary"
+      "data_representation"
     ],
     "x": -10.733381712517676,
     "y": -1.8839229543530962
   },
-  "stacks": {
-    "workbook": "24",
+  "stacks_queues": {
+    "workbook": "21",
     "prereqs": [
       "intro_c",
       "linked_list_c"
     ],
-    "x": -4.348515011976218,
-    "y": 44.625192972719745
-  },
-  "queues": {
-    "workbook": "24",
-    "prereqs": [
-      "intro_c"
-    ],
-    "x": 38.41438341755993,
-    "y": -28.255317011525847
-  },
-  "priority_queues": {
-    "workbook": "24",
-    "prereqs": [
-      "intro_python1",
-      "intro_python2"
-    ],
-    "x": 3.072700766846367,
-    "y": -36.19168116995802
+    "x": -34.76147632515204,
+    "y": 16.95160580659625
   },
   "hash_tables": {
-    "workbook": "24",
+    "workbook": "22",
     "prereqs": [],
     "x": -63.45904190213987,
     "y": 9.451030407215782
   },
+  "recursion": {
+    "workbook": "22",
+    "prereqs": [
+      "intro_python2"
+    ],
+    "x": 29.322669766481482,
+    "y": 12.605905436058876
+  },
   "trees": {
-    "workbook": "24",
+    "workbook": "22",
     "prereqs": [
       "graphs",
       "intro_python2",
@@ -1359,18 +1313,17 @@
     "y": 25.61325954491963
   },
   "tree_traversal": {
-    "workbook": "24",
+    "workbook": "22",
     "prereqs": [
       "intro_python2",
-      "queues",
-      "stacks",
+      "stacks_queues",
       "trees"
     ],
     "x": 20.664924817833352,
     "y": 32.481265815747676
   },
   "shortest_path": {
-    "workbook": "24",
+    "workbook": "22",
     "prereqs": [
       "graphs",
       "tree_traversal"
@@ -1378,8 +1331,26 @@
     "x": 3.2371182271447907,
     "y": 43.96871579594584
   },
+  "priority_queues": {
+    "workbook": "22",
+    "prereqs": [
+      "intro_python1",
+      "intro_python2"
+    ],
+    "x": 3.072700766846367,
+    "y": -36.19168116995802
+  },
+  "dynamic_programming": {
+    "workbook": "22",
+    "prereqs": [
+      "intro_python2",
+      "shortest_path"
+    ],
+    "x": -67.95480472704507,
+    "y": -12.716669428050942
+  },
   "graph_algorithms": {
-    "workbook": "24",
+    "workbook": "23",
     "prereqs": [
       "graphs",
       "intro_python2",
@@ -1391,175 +1362,123 @@
     "x": 46.62420961943744,
     "y": 4.3646695754173095
   },
-  "http": {
-    "workbook": "25",
+  "internet": {
+    "workbook": "23",
     "prereqs": [
-      "json_xml"
+      "intro_python2",
+      "number_theory",
+      "shortest_path"
     ],
-    "x": 26.863713768521436,
-    "y": -58.3612661485347
-  },
-  "api": {
-    "workbook": "25",
-    "prereqs": [
-      "http"
-    ],
-    "x": -9.062162602063154,
-    "y": 39.94986016315404
-  },
-  "decompression": {
-    "workbook": "25",
-    "prereqs": [
-      "discrete_probability",
-      "hexbinary",
-      "logs",
-      "num_methods"
-    ],
-    "x": 52.91613092605522,
-    "y": -1.7361889048953856
-  },
-  "json_xml": {
-    "workbook": "25",
-    "prereqs": [],
-    "x": -68.27838854951312,
-    "y": -8.65751325971761
+    "x": 9.844695145396642,
+    "y": 3.615780932829196
   },
   "html": {
-    "workbook": "26",
-    "prereqs": [
-      "http"
-    ],
+    "workbook": "23",
+    "prereqs": [],
     "x": -22.943305326604957,
     "y": 11.700319973724504
   },
-  "intro_text": {
-    "workbook": "26",
-    "prereqs": [
-      "hexbinary"
-    ],
-    "x": -49.12465588077218,
-    "y": 13.285052950450677
+  "web_apis": {
+    "workbook": "23",
+    "prereqs": [],
+    "x": 39.24432938213414,
+    "y": 24.636924757233373
   },
-  "accents_scripts": {
-    "workbook": "27",
+  "building_apis": {
+    "workbook": "23",
     "prereqs": [
-      "greek",
-      "intro_text"
+      "web_apis"
     ],
-    "x": -60.56836134287113,
-    "y": -13.298960820390107
+    "x": 26.346570484233737,
+    "y": -4.028940716048368
   },
-  "matplotlib": {
-    "workbook": "27",
+  "css_js": {
+    "workbook": "23",
     "prereqs": [
-      "intro_python1",
-      "pylists"
+      "building_apis",
+      "data_representation",
+      "html"
     ],
-    "x": -54.61720421959514,
-    "y": -31.138848418179357
+    "x": -47.36097002364751,
+    "y": -31.184461565177692
   },
-  "geocoding": {
-    "workbook": "27",
+  "digital_logic": {
+    "workbook": "23",
     "prereqs": [
-      "api",
-      "http",
-      "json_xml",
-      "long_lat_dist"
+      "data_representation",
+      "diodes",
+      "sets"
     ],
-    "x": -37.1417291779098,
-    "y": -65.42593189611604
+    "x": -20.997190628501578,
+    "y": -56.9495755255469
   },
-  "making_a_map": {
-    "workbook": "28",
+  "maps_location": {
+    "workbook": "24",
     "prereqs": [
+      "circles",
       "intro_python2",
-      "long_lat_dist"
+      "inv_trig_functions",
+      "triangles_angles_parallels",
+      "trig_functions",
+      "web_apis"
     ],
-    "x": -20.04123770643271,
-    "y": -50.61112359952504
+    "x": 35.08399611927648,
+    "y": -47.30585123448461
   },
-  "discrete_probability": {
-    "workbook": "28",
+  "discrete_probability_counting": {
+    "workbook": "24",
     "prereqs": [
-      "basic_statistics",
-      "functions",
-      "pylists"
-    ],
-    "x": -20.847127653322794,
-    "y": -10.847756611069727
-  },
-  "combinatorics": {
-    "workbook": "28",
-    "prereqs": [
-      "common_products_polynomials",
-      "discrete_probability",
-      "exponents_review",
-      "polynomials_intro",
-      "power_series",
-      "series",
-      "series_tests"
-    ],
-    "x": -3.5278821415881936,
-    "y": -6.111950600538179
-  },
-  "permutations": {
-    "workbook": "28",
-    "prereqs": [
-      "combinatorics",
+      "data_tools",
       "functions",
       "intro_python2",
+      "pylists"
+    ],
+    "x": 20.145929433791764,
+    "y": -25.667486100858333
+  },
+  "counting": {
+    "workbook": "24",
+    "prereqs": [
+      "data_tools",
+      "discrete_probability_counting",
+      "exponentials_logarithms",
+      "functions",
+      "intro_python2",
+      "polynomials_1",
+      "pylists",
       "vectors_matrices"
     ],
-    "x": -55.1353381620779,
-    "y": 54.84447372138371
+    "x": -33.39660469438947,
+    "y": -52.94174908009245
   },
-  "inferences_proportion": {
-    "workbook": "28",
+  "binomial_geometric": {
+    "workbook": "24",
     "prereqs": [
-      "normal_t",
-      "num_methods",
-      "pop_prop",
-      "sampling"
+      "counting",
+      "discrete_probability_counting",
+      "exponentials_logarithms"
     ],
-    "x": 58.42854186567496,
-    "y": 46.346988477109576
+    "x": -45.77843921516312,
+    "y": 9.387626724425374
   },
-  "inferences_means": {
-    "workbook": "28",
+  "poisson_exponential": {
+    "workbook": "24",
     "prereqs": [
-      "inferences_proportion",
-      "normal_t",
-      "num_methods"
+      "discrete_probability_counting"
     ],
-    "x": -69.73025476430116,
-    "y": 64.24723131539889
-  },
-  "inferences_slopes": {
-    "workbook": "28",
-    "prereqs": [
-      "inferences_means",
-      "inferences_proportion",
-      "num_methods_2"
-    ],
-    "x": 41.88843717035803,
-    "y": -39.99878702259464
-  },
-  "stat_tables": {
-    "workbook": "28",
-    "prereqs": [],
-    "x": -48.409433057894375,
-    "y": -12.691962341284949
+    "x": 33.456515153280094,
+    "y": -39.471694039132274
   },
   "conditional_prob": {
-    "workbook": "29",
+    "workbook": "24",
     "prereqs": [
-      "discrete_probability"
+      "discrete_probability_counting"
     ],
     "x": 14.959930036465451,
     "y": -19.759618526547918
   },
   "bayes": {
-    "workbook": "29",
+    "workbook": "25",
     "prereqs": [
       "conditional_prob"
     ],
@@ -1567,29 +1486,29 @@
     "y": -8.779358227987913
   },
   "intro_markov": {
-    "workbook": "29",
+    "workbook": "25",
     "prereqs": [
       "conditional_prob",
-      "discrete_probability",
+      "discrete_probability_counting",
       "eigen",
       "graphs",
       "limits",
-      "matrices_applications",
+      "matrices_systems",
       "vectors_matrices"
     ],
     "x": -16.05668829748238,
     "y": 19.12853992569302
   },
   "antiderivatives": {
-    "workbook": "29",
+    "workbook": "25",
     "prereqs": [
-      "differentiating_polynomials"
+      "derivative_rules"
     ],
     "x": 65.66950493037592,
     "y": 51.741058365797485
   },
   "riemann_sums": {
-    "workbook": "29",
+    "workbook": "25",
     "prereqs": [
       "antiderivatives",
       "intro_python2"
@@ -1597,16 +1516,16 @@
     "x": -14.420809297432626,
     "y": -9.663764181023957
   },
-  "stemming_lemmatization": {
-    "workbook": "29",
+  "riemann_python": {
+    "workbook": "25",
     "prereqs": [
-      "intro_markov"
+      "riemann_sums"
     ],
-    "x": 11.877285139138834,
-    "y": 65.4311434602777
+    "x": 33.336571182682704,
+    "y": -16.984656153273818
   },
   "definite_integral": {
-    "workbook": "30",
+    "workbook": "26",
     "prereqs": [
       "antiderivatives",
       "riemann_sums"
@@ -1615,90 +1534,224 @@
     "y": 0.07844680168140883
   },
   "ftc": {
-    "workbook": "30",
+    "workbook": "26",
     "prereqs": [
       "antiderivatives",
       "definite_integral",
       "derivative_rules",
-      "differentiating_polynomials",
       "limits"
     ],
     "x": -54.778755698700685,
     "y": 33.17299802570412
   },
   "arc_length": {
-    "workbook": "30",
+    "workbook": "26",
     "prereqs": [
       "definite_integral",
-      "pythagorean_theorem"
+      "triangles_angles_parallels"
     ],
     "x": 3.554381999091774,
     "y": -3.3354241571828567
   },
-  "cdf_uniform": {
-    "workbook": "30",
+  "continuous_distributions": {
+    "workbook": "26",
     "prereqs": [
-      "bayes",
-      "conditional_prob",
+      "data_tools",
       "definite_integral",
-      "discrete_probability"
+      "discrete_probability_counting"
     ],
-    "x": -48.977378393030676,
-    "y": 6.758498845479664
+    "x": 23.39530262564739,
+    "y": 8.248710450718619
   },
-  "gas": {
-    "workbook": "31",
+  "normal_distribution": {
+    "workbook": "26",
+    "prereqs": [
+      "continuous_distributions",
+      "data_tools"
+    ],
+    "x": -39.88257700894348,
+    "y": -1.2956456030817236
+  },
+  "sampling_clt": {
+    "workbook": "26",
+    "prereqs": [
+      "binomial_geometric",
+      "matplotlib",
+      "normal_distribution"
+    ],
+    "x": 48.632985417761105,
+    "y": -51.096313048272734
+  },
+  "simulation_inference": {
+    "workbook": "26",
+    "prereqs": [
+      "matplotlib",
+      "sampling_clt"
+    ],
+    "x": 10.358952634342714,
+    "y": -14.239986978418877
+  },
+  "inferences_proportion": {
+    "workbook": "27",
+    "prereqs": [
+      "normal_distribution",
+      "sampling",
+      "shape_position"
+    ],
+    "x": 58.42854186567496,
+    "y": 46.346988477109576
+  },
+  "inferences_means": {
+    "workbook": "27",
+    "prereqs": [
+      "inferences_proportion",
+      "normal_distribution",
+      "num_methods"
+    ],
+    "x": -69.73025476430116,
+    "y": 64.24723131539889
+  },
+  "inference_two_means": {
+    "workbook": "27",
+    "prereqs": [
+      "inferences_means",
+      "inferences_proportion",
+      "normal_distribution",
+      "num_methods"
+    ],
+    "x": -36.283265219545385,
+    "y": -17.367683388101575
+  },
+  "inference_two_proportions": {
+    "workbook": "27",
+    "prereqs": [
+      "inferences_proportion",
+      "sampling_clt"
+    ],
+    "x": 41.22145707896914,
+    "y": 4.513403709553202
+  },
+  "regression_slope_basics": {
+    "workbook": "27",
+    "prereqs": [
+      "inferences_means",
+      "inferences_proportion",
+      "num_methods_2",
+      "regression_line"
+    ],
+    "x": 30.543575490712726,
+    "y": -68.47966993788971
+  },
+  "inferences_slopes": {
+    "workbook": "27",
+    "prereqs": [
+      "regression_slope_basics"
+    ],
+    "x": 41.88843717035803,
+    "y": -39.99878702259464
+  },
+  "lin_reg_r2_anova": {
+    "workbook": "27",
+    "prereqs": [
+      "regression_line",
+      "regression_slope_basics"
+    ],
+    "x": -6.24444217391877,
+    "y": -52.516922076086914
+  },
+  "chi_square": {
+    "workbook": "27",
+    "prereqs": [
+      "inferences_proportion",
+      "num_methods",
+      "sampling"
+    ],
+    "x": -32.54086640696942,
+    "y": -17.10044041002346
+  },
+  "gases_heat": {
+    "workbook": "28",
     "prereqs": [
       "atmopressure",
-      "atomic_mass",
-      "basic_statistics",
-      "cdf_uniform",
-      "matter_energy_intro",
-      "newtons_second_law",
-      "work_energy"
+      "atomic_mass_reactions",
+      "continuous_distributions",
+      "data_tools",
+      "energy_conservation",
+      "forces_motion",
+      "matter_energy"
     ],
-    "x": -0.11448365433156482,
-    "y": 13.391257326675628
+    "x": -23.175448082914265,
+    "y": 33.787618314074265
   },
-  "temp_kinetic": {
-    "workbook": "31",
+  "heat_phases": {
+    "workbook": "28",
     "prereqs": [
-      "gas"
+      "atmopressure",
+      "atomic_mass_reactions",
+      "continuous_distributions",
+      "data_tools",
+      "energy_conservation",
+      "forces_motion",
+      "gases_heat",
+      "matter_energy"
     ],
-    "x": 30.476927510232272,
-    "y": -47.55849181936003
-  },
-  "phase_change": {
-    "workbook": "31",
-    "prereqs": [
-      "temp_kinetic"
-    ],
-    "x": -45.93632496540647,
-    "y": 35.24548127957571
+    "x": -9.22553833299606,
+    "y": 27.942622808862836
   },
   "engine": {
-    "workbook": "31",
+    "workbook": "28",
     "prereqs": [
-      "gas",
-      "rocketry"
+      "gases_heat",
+      "rotorcraft_rockets"
     ],
     "x": 31.230660811694207,
     "y": -61.43665723238181
   },
+  "second_law": {
+    "workbook": "28",
+    "prereqs": [
+      "counting",
+      "energy_conservation",
+      "engine",
+      "exponentials_logarithms",
+      "gases_heat",
+      "heat_phases"
+    ],
+    "x": 4.672798942722238,
+    "y": 16.70429616289377
+  },
   "u-substitution": {
-    "workbook": "32",
+    "workbook": "28",
     "prereqs": [
       "antiderivatives",
       "definite_integral",
-      "differentiability"
+      "derivative_definition"
     ],
     "x": 46.54578487055315,
     "y": 52.12710586634448
   },
-  "polar_calc": {
-    "workbook": "32",
+  "int_methods": {
+    "workbook": "28",
     "prereqs": [
-      "circular",
+      "definite_integral",
+      "u-substitution"
+    ],
+    "x": 53.159617037179146,
+    "y": -15.945501306651927
+  },
+  "integration_by_parts": {
+    "workbook": "28",
+    "prereqs": [
+      "definite_integral",
+      "u-substitution"
+    ],
+    "x": 14.395259935619194,
+    "y": -45.5747535728674
+  },
+  "polar_calc": {
+    "workbook": "29",
+    "prereqs": [
+      "circular_motion",
       "inv_trig_functions",
       "parametric",
       "polar_coord",
@@ -1708,24 +1761,33 @@
     "y": -13.699084579910675
   },
   "diff_eqs": {
-    "workbook": "32",
+    "workbook": "29",
     "prereqs": [
-      "compound_interest",
-      "partial_deriv_grad"
+      "exponentials_logarithms",
+      "partial_derivatives"
     ],
     "x": -30.159339473040966,
     "y": -36.90787087839098
   },
   "slope_fields": {
-    "workbook": "32",
+    "workbook": "29",
     "prereqs": [
       "diff_eqs"
     ],
     "x": 38.434025173528624,
     "y": -52.08740412692685
   },
+  "root_finding": {
+    "workbook": "29",
+    "prereqs": [
+      "derivative_rules",
+      "limit_laws_ivt"
+    ],
+    "x": 66.01736527730537,
+    "y": -29.88316131470914
+  },
   "euler_method": {
-    "workbook": "33",
+    "workbook": "29",
     "prereqs": [
       "diff_eqs"
     ],
@@ -1733,10 +1795,10 @@
     "y": -51.83337803275745
   },
   "seq_calc": {
-    "workbook": "33",
+    "workbook": "29",
     "prereqs": [
-      "compound_interest",
-      "derivative_definition",
+      "derivative_applications",
+      "exponentials_logarithms",
       "intro_python2",
       "limits",
       "sequences"
@@ -1745,7 +1807,7 @@
     "y": -35.510059424605394
   },
   "series": {
-    "workbook": "33",
+    "workbook": "30",
     "prereqs": [
       "seq_calc",
       "sequences"
@@ -1754,7 +1816,7 @@
     "y": 9.158169859898791
   },
   "series_tests": {
-    "workbook": "33",
+    "workbook": "30",
     "prereqs": [
       "seq_calc",
       "series"
@@ -1762,8 +1824,16 @@
     "x": 27.68831215351861,
     "y": 41.29764033461058
   },
+  "series_ratio_root": {
+    "workbook": "30",
+    "prereqs": [
+      "series_tests"
+    ],
+    "x": -55.06858228135857,
+    "y": 21.300920766520846
+  },
   "power_series": {
-    "workbook": "34",
+    "workbook": "30",
     "prereqs": [
       "series",
       "series_tests"
@@ -1771,87 +1841,110 @@
     "x": -8.76769289928233,
     "y": 11.057727692023562
   },
+  "taylor_series": {
+    "workbook": "30",
+    "prereqs": [
+      "power_series"
+    ],
+    "x": 60.01016128543844,
+    "y": -20.657797949635736
+  },
+  "euler_formula": {
+    "workbook": "30",
+    "prereqs": [
+      "complex_numbers",
+      "polar_coord",
+      "taylor_series",
+      "trig_identities"
+    ],
+    "x": -39.102792067320344,
+    "y": 27.578177020146867
+  },
+  "fourier_series": {
+    "workbook": "31",
+    "prereqs": [
+      "euler_formula",
+      "taylor_series",
+      "trig_functions",
+      "trig_identities"
+    ],
+    "x": -14.795194441873797,
+    "y": -5.025985966656066
+  },
   "pop_prop": {
-    "workbook": "34",
+    "workbook": "31",
     "prereqs": [
       "bayes",
-      "combinatorics",
-      "conditional_prob"
+      "conditional_prob",
+      "discrete_probability_counting"
     ],
     "x": 54.57078450754918,
     "y": -28.363284117608423
   },
-  "normal_t": {
-    "workbook": "34",
-    "prereqs": [
-      "basic_statistics",
-      "cdf_uniform"
-    ],
-    "x": -12.813792063070991,
-    "y": -14.54636066168343
-  },
   "change_var": {
-    "workbook": "34",
+    "workbook": "31",
     "prereqs": [
-      "basic_statistics",
-      "cdf_uniform"
+      "continuous_distributions",
+      "data_tools"
     ],
     "x": 28.721961686750873,
     "y": 4.88591540640121
   },
-  "volume_single_integral": {
-    "workbook": "34",
-    "prereqs": [
-      "definite_integral",
-      "volume_solids"
-    ],
-    "x": 61.203055074472616,
-    "y": 30.69427472713592
-  },
   "volume_double_integral": {
-    "workbook": "35",
+    "workbook": "31",
     "prereqs": [
       "definite_integral",
       "multiv_func",
-      "volume_single_integral"
+      "volumes"
     ],
     "x": 53.476926231500514,
     "y": -14.068357690840877
   },
   "double_int_regions": {
-    "workbook": "35",
+    "workbook": "31",
     "prereqs": [
       "volume_double_integral"
     ],
     "x": -0.4827468724394066,
     "y": 43.99216428372938
   },
-  "double_int_applications": {
-    "workbook": "35",
+  "double_int_polar": {
+    "workbook": "32",
     "prereqs": [
       "double_int_regions"
     ],
-    "x": -48.282250902670654,
-    "y": 64.10734874739865
+    "x": -48.306215063498826,
+    "y": -56.32799797592678
   },
-  "multiv_dist": {
-    "workbook": "35",
+  "double_int_mass_center": {
+    "workbook": "32",
     "prereqs": [
-      "multiv_func"
+      "double_int_regions"
     ],
-    "x": 61.4155243177901,
-    "y": -53.07868088388037
+    "x": 3.5183975054174397,
+    "y": 53.59822703387984
   },
-  "multiv_normal": {
-    "workbook": "36",
+  "double_int_moments_average": {
+    "workbook": "32",
     "prereqs": [
-      "normal_t"
+      "double_int_mass_center"
     ],
-    "x": 4.2243055876387245,
-    "y": -52.359394707448175
+    "x": -58.73860061056654,
+    "y": 69.30312088654094
+  },
+  "multivariate_distributions": {
+    "workbook": "32",
+    "prereqs": [
+      "continuous_distributions",
+      "multiv_func",
+      "normal_distribution",
+      "vectors_matrices"
+    ],
+    "x": -63.91566910623523,
+    "y": 26.77425842471925
   },
   "numerical_multi_int": {
-    "workbook": "36",
+    "workbook": "32",
     "prereqs": [
       "double_int_regions",
       "multiv_func",
@@ -1860,14 +1953,207 @@
     "x": -56.48743066738045,
     "y": 69.18699847832329
   },
+  "triple_integrals": {
+    "workbook": "32",
+    "prereqs": [
+      "double_int_regions"
+    ],
+    "x": 37.470606479338755,
+    "y": 19.197519801898366
+  },
+  "classification_regression": {
+    "workbook": "33",
+    "prereqs": [
+      "data_tools",
+      "intro_python1"
+    ],
+    "x": 0.49839859507966366,
+    "y": 68.00397133798927
+  },
+  "train_val_test": {
+    "workbook": "33",
+    "prereqs": [
+      "classification_regression"
+    ],
+    "x": 2.9161305940179147,
+    "y": 21.69611678913148
+  },
+  "standardization": {
+    "workbook": "33",
+    "prereqs": [
+      "classification_regression",
+      "shape_position",
+      "train_val_test"
+    ],
+    "x": -14.09199313997928,
+    "y": 39.9973949063139
+  },
+  "least_squares": {
+    "workbook": "33",
+    "prereqs": [
+      "classification_regression",
+      "derivative_rules",
+      "linear_algebra_intro",
+      "standardization",
+      "train_val_test"
+    ],
+    "x": 6.100182661515191,
+    "y": 22.199132170531456
+  },
+  "lin_reg_gradient_descent": {
+    "workbook": "33",
+    "prereqs": [
+      "least_squares",
+      "partial_derivatives",
+      "standardization"
+    ],
+    "x": 64.93665034527478,
+    "y": 9.985559882410783
+  },
+  "logistic_regr": {
+    "workbook": "34",
+    "prereqs": [
+      "exponentials_logarithms",
+      "least_squares",
+      "lin_reg_gradient_descent"
+    ],
+    "x": -25.87253969605812,
+    "y": -8.147917514847315
+  },
+  "confusion": {
+    "workbook": "34",
+    "prereqs": [
+      "conditional_prob",
+      "logistic_regr"
+    ],
+    "x": 65.78262125615296,
+    "y": -12.823472347601324
+  },
+  "knn_classifier": {
+    "workbook": "34",
+    "prereqs": [
+      "confusion",
+      "standardization",
+      "train_val_test"
+    ],
+    "x": 8.66060823598626,
+    "y": -48.4837120958843
+  },
+  "stemming_lemmatization": {
+    "workbook": "34",
+    "prereqs": [
+      "classification_regression"
+    ],
+    "x": 11.877285139138834,
+    "y": 65.4311434602777
+  },
   "bayes_classifier": {
-    "workbook": "36",
+    "workbook": "34",
     "prereqs": [
       "bayes",
       "conditional_prob",
-      "multiv_normal"
+      "continuous_distributions",
+      "stemming_lemmatization",
+      "train_val_test"
     ],
     "x": 65.97454362899691,
     "y": -51.59685344456807
+  },
+  "bayesian_networks": {
+    "workbook": "34",
+    "prereqs": [
+      "bayes",
+      "bayes_classifier",
+      "conditional_prob"
+    ],
+    "x": -26.247798527023313,
+    "y": -44.47484267980241
+  },
+  "decision_trees_classification": {
+    "workbook": "35",
+    "prereqs": [
+      "classification_regression",
+      "exponentials_logarithms",
+      "train_val_test"
+    ],
+    "x": 42.2964847026622,
+    "y": 7.805665321351242
+  },
+  "bagging_random_forest": {
+    "workbook": "35",
+    "prereqs": [
+      "binomial_geometric",
+      "decision_trees_classification",
+      "simulation_inference"
+    ],
+    "x": 35.83860238633703,
+    "y": -43.0812794057838
+  },
+  "boosting": {
+    "workbook": "35",
+    "prereqs": [
+      "bagging_random_forest",
+      "exponentials_logarithms",
+      "lin_reg_gradient_descent"
+    ],
+    "x": 49.75203294295035,
+    "y": -43.103598431650525
+  },
+  "glm": {
+    "workbook": "35",
+    "prereqs": [
+      "lin_reg_r2_anova",
+      "logistic_regr",
+      "poisson_exponential"
+    ],
+    "x": -2.537492925219425,
+    "y": -22.397986560975852
+  },
+  "clustering_k-means": {
+    "workbook": "35",
+    "prereqs": [
+      "classification_regression",
+      "standardization",
+      "vectors"
+    ],
+    "x": -60.48748824669986,
+    "y": 41.323227789012634
+  },
+  "nn_regression": {
+    "workbook": "36",
+    "prereqs": [
+      "least_squares",
+      "lin_reg_gradient_descent",
+      "standardization",
+      "train_val_test"
+    ],
+    "x": -14.414623788398679,
+    "y": 10.625471442130817
+  },
+  "nn_classification": {
+    "workbook": "36",
+    "prereqs": [
+      "confusion",
+      "logistic_regr",
+      "nn_regression"
+    ],
+    "x": -39.41394019294869,
+    "y": 67.28054062720952
+  },
+  "deep_learning": {
+    "workbook": "36",
+    "prereqs": [
+      "derivative_rules",
+      "lin_reg_gradient_descent",
+      "nn_classification"
+    ],
+    "x": -28.472051360483533,
+    "y": 31.715927049111727
+  },
+  "stat_tables": {
+    "workbook": "36",
+    "prereqs": [],
+    "x": -48.409433057894375,
+    "y": -12.691962341284949
   }
 }
