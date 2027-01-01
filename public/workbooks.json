@@ -783,6 +783,10 @@
               {
                 "url": "https://manoa.hawaii.edu/exploringourfluidearth/chemical/chemistry-and-seawater/atoms-molecules-and-compounds",
                 "title": "Atoms, Molecules, and Compounds | manoa.hawaii.edu/ExploringOurFluidEarth"
+              },
+              {
+                "url": "https://htwins.net/scale2/",
+                "title": "The Scale of the Universe 2"
               }
             ]
           },
@@ -1254,6 +1258,10 @@
               {
                 "url": "https://en.wikipedia.org/wiki/Conservation_of_energy",
                 "title": "Conservation of energy - Wikipedia"
+              },
+              {
+                "url": "https://phet.colorado.edu/en/simulations/energy-skate-park",
+                "title": "Energy Skate Park | Thermal Energy • Energy • Conservation of Energy | PhET Simulations"
               }
             ]
           },
@@ -1287,7 +1295,12 @@
           {
             "id": "friction_intro",
             "desc": "Define the basics of Friction",
-            "videos": [],
+            "videos": [
+              {
+                "url": "https://www.youtube.com/watch?v=gOWt_Hq3yrE",
+                "title": "What is Entropy and Why is it Predicted to Cause the Heat Death of the Universe?"
+              }
+            ],
             "references": [
               {
                 "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
